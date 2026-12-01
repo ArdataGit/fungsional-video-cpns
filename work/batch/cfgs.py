@@ -92,3 +92,58 @@ V['tkp'] = dict(
  cap="Soal TKP Adaptasi Perkembangan TIK HOTS CPNS 2026 (update) + trik skor 5! 🔥 Rekan menempelkan data pribadi warga ke AI publik, apa sikap terbaikmu? Latihan soal TKP studi kasus dengan skor tiap opsi, lengkap pembahasan dan trik cari skor 5. Tulis jawabanmu di komentar! 👇 Mau latihan soal CPNS lebih banyak? Beli paket soal CPNS di fungsional.id",
  tags="#soaltkp #tkpcpns #adaptasiteknologi #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikskor5 #fungsionalid",
  ytags=["soal TKP","TKP CPNS 2026","adaptasi teknologi TKP","SKD CPNS 2026","latihan soal CPNS","soal HOTS TKP","trik skor 5 TKP","contoh soal TKP"])
+
+V['sample'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q="Mau latihan soal TIU HOTS lainnya?",
+ hook=("SILOGISME • TIU", "3 PREMIS, 1 NEGASI", "KESIMPULAN VALID?", "Soal HOTS CPNS 2026: awas jebakan kuantor!",
+       [("Premis 1","Semua",'BLUE'),("Premis 2","Tidak ada",'RED'),("Premis 3","Sebagian",'PINK')]),
+ n_hook="Soal TIU silogisme tiga premis dan negasi. Kesimpulan mana yang valid? Awas jebakan kuantor! Coba jawab dulu!",
+ n_soal="Premis satu: semua pegawai yang lulus diklat memiliki sertifikat. Premis dua: tidak ada pegawai bersertifikat yang ditempatkan di bagian arsip. Premis tiga: sebagian pegawai honorer ditempatkan di bagian arsip. Kesimpulan yang pasti benar adalah apa? Waktumu lima belas detik!",
+ qtext="P1: Semua pegawai yang lulus diklat memiliki sertifikat. P2: Tidak ada pegawai bersertifikat yang ditempatkan di bagian arsip. P3: Sebagian pegawai honorer ditempatkan di bagian arsip. Kesimpulan yang PASTI benar:",
+ opts=[('A',"Semua pegawai honorer tidak lulus diklat"),('B',"Sebagian pegawai honorer lulus diklat"),('C',"Sebagian pegawai honorer tidak lulus diklat"),('D',"Semua pegawai bersertifikat ditempatkan di arsip"),('E',"Sebagian pegawai lulus diklat ditempatkan di arsip")], ans='C',
+ bahas_title="BACA PREMIS SATU PER SATU", ans_text="JAWABAN: C",
+ intro="Pembahasan.",
+ items=[('1',"P1: Lulus diklat masuk lingkaran Bersertifikat",'n',None,"Pertama, premis satu, semua yang lulus diklat berada di dalam lingkaran bersertifikat."),
+        ('2',"P2: Bersertifikat dan Arsip tidak beririsan",'n',None,"Kedua, premis dua, lingkaran bersertifikat dan arsip tidak bersinggungan."),
+        ('3',"Jadi Lulus diklat pasti bukan di Arsip",'k',None,"Jadi, yang lulus diklat pasti tidak berada di arsip."),
+        ('4',"P3: Sebagian Honorer di Arsip = bukan Lulus",'n',None,"Premis tiga, sebagian honorer ada di arsip, berarti bagian itu pasti tidak lulus diklat."),
+        ('A·D',"Kuantor 'Semua' terlalu kuat / melanggar P2",'x',None,"Opsi A dan D salah, kata semua terlalu kuat dan melanggar premis."),
+        ('B·E',"Bertentangan dengan P1 dan P2",'x',None,"Opsi B dan E salah, keduanya bertentangan dengan premis satu dan dua.")],
+ n_ans="Jadi jawaban yang tepat adalah C.",
+ trik=[("Gambar lingkaran, mulai dari premis TIDAK ADA",[]),("Kuantor kesimpulan tidak boleh lebih kuat dari premis SEBAGIAN",[])],
+ n_trik=["Trik cepat!","Satu, gambar lingkaran, mulai dari premis tidak ada.","Dua, kesimpulan tidak boleh lebih kuat dari premis sebagian, jadi coret opsi berkata semua.","Jawabannya C, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Silogisme HOTS CPNS 2026 + Trik Cepat | 3 Premis & Negasi",
+ cap="x", tags="x", ytags=["soal TIU"])
+
+V['samplefig'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q="Mau latihan soal TIU HOTS lainnya?",
+ hook=("FIGURAL • TIU", "MATRIKS 3x3", "GAMBAR APA?", "Soal HOTS CPNS 2026: cari pola baris dan kolom!",
+       [("Bentuk","tiap baris",'BLUE'),("Jumlah","tiap kolom",'PINK'),("Warna","tiap baris",'GREEN')]),
+ n_hook="Soal TIU penalaran matriks figural. Gambar apa yang melengkapi? Cari pola baris dan kolom! Coba jawab dulu!",
+ n_soal="Perhatikan matriks tiga kali tiga. Setiap baris punya bentuk dan warna sendiri, dan jumlah bentuk bertambah ke kanan. Gambar mana yang melengkapi sel yang kosong? Waktumu lima belas detik!",
+ qtext="Pilih gambar yang melengkapi sel bertanda tanya:",
+ fig=dict(kind='matrix',
+   cells=[('circle','BLUE',0,1),('circle','BLUE',0,2),('circle','BLUE',0,3),
+          ('square','PINK',0,1),('square','PINK',0,2),('square','PINK',0,3),
+          ('tri','GREEN',0,1),('tri','GREEN',0,2)],
+   opts=[('tri','GREEN',0,3),('tri','GREEN',0,2),('tri','BLUE',0,3),('square','GREEN',0,3),('circle','GREEN',0,3)]),
+ opts=[('A',"-"),('B',"-"),('C',"-"),('D',"-"),('E',"-")], ans='A',
+ bahas_title="CARI POLA BARIS & KOLOM", ans_text="JAWABAN: A",
+ intro="Pembahasan.",
+ items=[('1',"Baris 1: lingkaran biru, jumlah 1, 2, 3",'n',None,"Pertama, baris satu berisi lingkaran biru dengan jumlah satu, dua, tiga."),
+        ('2',"Baris 2: persegi merah muda, jumlah 1, 2, 3",'n',None,"Baris dua berisi persegi merah muda dengan jumlah yang sama, satu, dua, tiga."),
+        ('3',"Baris 3: segitiga hijau, jumlah 1, 2, lalu 3",'k',None,"Baris tiga berisi segitiga hijau, jumlahnya satu, dua, jadi sel kosong berisi tiga."),
+        ('B',"Jumlahnya 2, polanya naik jadi 3",'x',None,"Opsi B salah, jumlahnya dua, padahal harus naik jadi tiga."),
+        ('C·D·E',"Warna atau bentuk tidak sesuai baris",'x',None,"Opsi C, D, dan E salah, warna atau bentuknya tidak sesuai dengan baris tiga.")],
+ n_ans="Jadi jawaban yang tepat adalah A.",
+ trik=[("Satu baris = satu bentuk dan warna. Cek per BARIS",[]),("Lalu hitung jumlah: naik 1, 2, 3 ke kanan",[])],
+ n_trik=["Trik cepat!","Satu, satu baris sama dengan satu bentuk dan warna, jadi cek per baris.","Dua, lalu hitung jumlah, naik satu, dua, tiga ke kanan.","Jawabannya A, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Penalaran Matriks Figural HOTS CPNS 2026 + Trik Cepat",
+ cap="x", tags="x", ytags=["soal TIU"])
+
+import copy as _c
+V['sampleser'] = _c.deepcopy(V['samplefig'])
+V['sampleser']['hook'] = ("FIGURAL • TIU", "SERIAL GAMBAR", "BERIKUTNYA?", "Soal HOTS CPNS 2026: pola rotasi bertahap!", [("Rotasi","tiap langkah",'BLUE'),("Warna","bergantian",'PINK')])
+V['sampleser']['fig'] = dict(kind='series', cells=[('arrow','BLUE',0,1),('arrow','PINK',90,1),('arrow','BLUE',180,1),('arrow','PINK',270,1)],
+   opts=[('arrow','BLUE',0,1),('arrow','PINK',0,1),('arrow','BLUE',90,1),('arrow','PINK',180,1),('diamond','BLUE',0,1)])
+V['sampleser']['ans']='A'

@@ -33,3 +33,12 @@ Sheet Drive "Daftar Ide Video Singkat Soal SKD CPNS 2026 (HOTS)". Ide terpakai d
 
 ## Referensi tampilan
 Gambar `referensi/analitis_contoh.jpg` (TIU) dan `referensi/tkp_contoh.jpg` (TKP, dengan pil skor) menunjukkan urutan adegan yang benar: hook, soal + hitung mundur, pembahasan, trik cepat, CTA. Gaya visual ditentukan sepenuhnya oleh kode di `work/` (jangan diubah); tugas harian hanya mengisi teks di `cfgs.py`. Jaga panjang teks: judul hook maks ±22 karakter, tiap baris pembahasan maks ±50 karakter, 5-6 item pembahasan, 2-4 kartu trik.
+
+## Soal figural (gambar)
+Untuk ide figural (Penalaran Matriks, Serial & Analogi Gambar) tambahkan kunci `fig` di entri `cfgs.py`; `qtext` diisi kalimat perintah singkat (1 baris), `opts` diisi placeholder `[('A','-'),...,('E','-')]`, `ans` tetap huruf jawaban.
+- `fig=dict(kind='matrix', cells=[8 sel], opts=[5 pilihan])` untuk matriks 3x3 (sel ke-9 otomatis tanda tanya).
+- `fig=dict(kind='series', cells=[4-5 sel], opts=[5 pilihan])` untuk serial gambar (sel terakhir otomatis tanda tanya).
+- Satu sel = `(bentuk, warna, rotasi_derajat, jumlah)` atau `(..., False)` untuk garis tanpa isi.
+  Bentuk: circle, square, tri, diamond, plus, star, arrow. Warna: BLUE, PINK, GREEN, RED, AMBER, NAVY, GREY. Jumlah 1-3.
+- Contoh jadi: kunci `samplefig` (matriks) dan `sampleser` (serial) di `cfgs.py`. Pembahasan tetap berupa baris teks (`items`) yang menyebut pola baris/kolom/rotasi; jawaban benar otomatis ditampilkan di kotak hijau.
+- Rancang pola yang tegas dan hanya SATU opsi yang benar; hindari pola ambigu.

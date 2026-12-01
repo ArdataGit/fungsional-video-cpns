@@ -12,6 +12,71 @@ DA, DB, DC = [dur_of(f'{AUD}/{name}_{k}.mp3') for k in 'ABC']
 OFF = 0.3
 COL = dict(BLUE=BLUE, PINK=PINK, GREEN=GREEN, RED=RED, AMBER=AMBER)
 
+
+# ---------- FIGURAL: spec = (bentuk, warna, rotasi_derajat, jumlah[, isi=True]) atau None untuk "?" ----------
+COL2 = dict(COL, NAVY=NAVY, GREY=GREY)
+def _shape(ctx, name, r):
+    if name == 'circle': ctx.new_path(); ctx.arc(0, 0, r, 0, 2*math.pi)
+    elif name == 'square': ctx.new_path(); ctx.rectangle(-r*0.85, -r*0.85, r*1.7, r*1.7)
+    elif name == 'tri':
+        ctx.new_path(); ctx.move_to(0, -r); ctx.line_to(r*0.95, r*0.8); ctx.line_to(-r*0.95, r*0.8); ctx.close_path()
+    elif name == 'diamond':
+        ctx.new_path(); ctx.move_to(0, -r); ctx.line_to(r*0.8, 0); ctx.line_to(0, r); ctx.line_to(-r*0.8, 0); ctx.close_path()
+    elif name == 'plus':
+        a = r*0.32; ctx.new_path()
+        for p in [(-a,-r),(a,-r),(a,-a),(r,-a),(r,a),(a,a),(a,r),(-a,r),(-a,a),(-r,a),(-r,-a),(-a,-a)]: ctx.line_to(*p)
+        ctx.close_path()
+    elif name == 'star':
+        ctx.new_path()
+        for i in range(10):
+            ang = -math.pi/2 + i*math.pi/5; rr = r if i % 2 == 0 else r*0.45; ctx.line_to(rr*math.cos(ang), rr*math.sin(ang))
+        ctx.close_path()
+    elif name == 'arrow':
+        ctx.new_path()
+        for p in [(0,-r),(r*0.8,0),(r*0.3,0),(r*0.3,r),(-r*0.3,r),(-r*0.3,0),(-r*0.8,0)]: ctx.line_to(*p)
+        ctx.close_path()
+def draw_fig(ctx, spec, cx, cy, size):
+    """gambar satu sel figur berukuran size x size berpusat di (cx, cy)"""
+    if spec is None:
+        text(ctx, "?", cx, cy + size*0.3, int(size*0.8), AMBER, True, 'c'); return
+    name, col, rot, n = spec[:4]; fill = spec[4] if len(spec) > 4 else True
+    r = size*0.30 if n == 1 else size*0.19 if n == 2 else size*0.135
+    gap = r*2.3
+    for i in range(n):
+        x = cx + (i - (n-1)/2)*gap
+        ctx.save(); ctx.translate(x, cy); ctx.rotate(math.radians(rot)); _shape(ctx, name, r)
+        if fill: ctx.set_source_rgb(*COL2[col]); ctx.fill()
+        else: ctx.set_source_rgb(*COL2[col]); ctx.set_line_width(max(4, size*0.045)); ctx.stroke()
+        ctx.restore()
+FIG = P.get('fig')
+def fig_question(ctx, p):
+    rrect(ctx, 50, 280, W - 100, 540, 28); ctx.set_source_rgba(1, 1, 1, p); ctx.fill_preserve()
+    ctx.set_source_rgba(*BLUE, 0.25*p); ctx.set_line_width(3); ctx.stroke()
+    para(ctx, P['qtext'], 85, 335, 33, 640, NAVY, False, 1.3, p, 'l')
+    cells = FIG['cells']; n = len(cells) + 1
+    if FIG['kind'] == 'matrix':
+        cs = 112
+        for i in range(9):
+            r_, c_ = divmod(i, 3); x = W/2 + (c_-1)*(cs+14); y = 462 + r_*(cs+14)
+            rrect(ctx, x - cs/2, y - cs/2, cs, cs, 14); ctx.set_source_rgba(0.95, 0.96, 0.99, p); ctx.fill()
+            draw_fig(ctx, cells[i] if i < 8 else None, x, y, cs)
+    else:
+        cs = 150 if n <= 5 else 125
+        for i in range(n):
+            x = W/2 + (i - (n-1)/2)*(cs+12); y = 590
+            rrect(ctx, x - cs/2, y - cs/2, cs, cs, 16); ctx.set_source_rgba(0.95, 0.96, 0.99, p); ctx.fill()
+            draw_fig(ctx, cells[i] if i < n-1 else None, x, y, cs)
+def fig_opts(ctx, t, base=0.6, step=0.3):
+    k = len(FIG['opts']); cw = (W - 100 - (k-1)*12)/k
+    for i, spec in enumerate(FIG['opts']):
+        x = 50 + cw/2 + i*(cw + 12); y = 850
+        ctx.save(); a = pop(ctx, t, base + i*step, x, y + 110)
+        rrect(ctx, x - cw/2, y, cw, 220, 22); ctx.set_source_rgba(1, 1, 1, a); ctx.fill_preserve()
+        ctx.set_source_rgba(*BLUE, 0.3*a); ctx.set_line_width(3); ctx.stroke()
+        draw_fig(ctx, spec, x, y + 85, cw*0.8)
+        ctx.new_path(); ctx.arc(x, y + 180, 26, 0, 2*math.pi); ctx.set_source_rgba(*AMBER, a); ctx.fill()
+        text(ctx, "ABCDE"[i], x, y + 190, 30, NAVY, True, 'c', a); ctx.restore()
+
 class C(Cfg):
     header = P['header']; qtext = P['qtext']; opts = P['opts']; ans = P['ans']; paket = P['paket']; cta_q = P['cta_q']
 
@@ -58,12 +123,15 @@ CD0 = DA - HOOK_N + 0.3; COUNT = 15
 def s_soal(ctx, t):
     background(ctx, C)
     p = ease_out(prog(t, 0, 0.4))
-    rrect(ctx, 50, 280, W - 100, 440, 28); ctx.set_source_rgba(1, 1, 1, p); ctx.fill_preserve()
-    ctx.set_source_rgba(*BLUE, 0.25*p); ctx.set_line_width(3); ctx.stroke()
-    para(ctx, C.qtext, 85, 340, 33, 800, NAVY, False, 1.36, p, 'l')
-    for i, (k, s) in enumerate(C.opts):
-        y = 740 + i*126
-        ctx.save(); a = pop(ctx, t, 0.6 + i*0.3, W/2, y + 56); opt_card(ctx, k, s, y, a); ctx.restore()
+    if FIG:
+        fig_question(ctx, p); fig_opts(ctx, t)
+    else:
+        rrect(ctx, 50, 280, W - 100, 440, 28); ctx.set_source_rgba(1, 1, 1, p); ctx.fill_preserve()
+        ctx.set_source_rgba(*BLUE, 0.25*p); ctx.set_line_width(3); ctx.stroke()
+        para(ctx, C.qtext, 85, 340, 33, 800, NAVY, False, 1.36, p, 'l')
+        for i, (k, s) in enumerate(C.opts):
+            y = 740 + i*126
+            ctx.save(); a = pop(ctx, t, 0.6 + i*0.3, W/2, y + 56); opt_card(ctx, k, s, y, a); ctx.restore()
     if t > CD0:
         rem = clamp(1 - (t - CD0)/COUNT)
         cx, cy, r = 960, 330, 56
@@ -121,8 +189,12 @@ def s_bahas(ctx, t):
         ctx.save(); a = pop(ctx, t, TB[-1], W/2, 1380, 0.5)
         rrect(ctx, 100, 1300, W - 200, 130, 36); ctx.set_source_rgba(*GREEN, a); ctx.fill()
         txt = P['ans_text']; font(ctx, 62); fs = 62
-        while ctx.text_extents(txt).x_advance > W - 280: fs -= 2; font(ctx, fs)
-        text(ctx, txt, W/2, 1300 + 65 + fs*0.36, fs, WHITE, True, 'c', a); ctx.restore()
+        while ctx.text_extents(txt).x_advance > W - (480 if FIG else 280): fs -= 2; font(ctx, fs)
+        text(ctx, txt, W/2 - (110 if FIG else 0), 1300 + 65 + fs*0.36, fs, WHITE, True, 'c', a)
+        if FIG:
+            rrect(ctx, W - 100 - 150, 1315, 130, 100, 18); ctx.set_source_rgba(1, 1, 1, a); ctx.fill()
+            draw_fig(ctx, FIG['opts']["ABCDE".index(P['ans'])], W - 100 - 85, 1365, 96)
+        ctx.restore()
 s_bahas.dur = DB + OFF + 0.8
 s_bahas.ev = [(TB[0], 'pop')] + [(TB[1 + i], 'buzz' if it[2] == 'x' else ('ding' if it[2] in 'kv' else 'pop')) for i, it in enumerate(items)] + [(TB[-1], 'tada')]
 
