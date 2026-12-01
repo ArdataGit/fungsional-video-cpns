@@ -30,3 +30,6 @@ Generator video pembahasan soal CPNS (9:16, 1080x1920, ±2 menit) untuk fungsion
 
 ## Sumber ide
 Sheet Drive "Daftar Ide Video Singkat Soal SKD CPNS 2026 (HOTS)". Ide terpakai dicatat di `IDEAS_USED.md`; cek juga judul di Zernio `posts_list` agar tidak dobel.
+
+## Referensi tampilan
+Gambar `referensi/analitis_contoh.jpg` (TIU) dan `referensi/tkp_contoh.jpg` (TKP, dengan pil skor) menunjukkan urutan adegan yang benar: hook, soal + hitung mundur, pembahasan, trik cepat, CTA. Gaya visual ditentukan sepenuhnya oleh kode di `work/` (jangan diubah); tugas harian hanya mengisi teks di `cfgs.py`. Jaga panjang teks: judul hook maks ±22 karakter, tiap baris pembahasan maks ±50 karakter, 5-6 item pembahasan, 2-4 kartu trik.
