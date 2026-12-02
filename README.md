@@ -43,3 +43,11 @@ Untuk ide figural (Penalaran Matriks, Serial & Analogi Gambar) tambahkan kunci `
   Bentuk: circle, square, tri, diamond, plus, star, arrow. Warna: BLUE, PINK, GREEN, RED, AMBER, NAVY, GREY. Jumlah 1-3.
 - Contoh jadi: kunci `samplefig` (matriks) dan `sampleser` (serial) di `cfgs.py`. Pembahasan tetap berupa baris teks (`items`) yang menyebut pola baris/kolom/rotasi; jawaban benar otomatis ditampilkan di kotak hijau.
 - Rancang pola yang tegas dan hanya SATU opsi yang benar; hindari pola ambigu.
+
+## Seri INFO (berita CPNS) — `work/info/`
+Template gaya berita untuk video info resmi (bukan soal): latar navy dengan garis bergerak, label merah "INFO CPNS" berkedip, ticker "TERKINI" berjalan di bawah, sumber dicantumkan.
+- `news.py`: 7 adegan (hook angka » rincian » sebaran » jadwal » tahapan » persiapan » CTA). Ganti teks/angka di tiap fungsi `s1..s7` dan `TICK`; waktu muncul tiap elemen disamakan dengan timestamp kata dari voice over.
+- Voice over: ElevenLabs voice **Rudolf Dethu** (`wsRnoo4tH74gfS12wcqx`, pria Indonesia, gaya berita), model `eleven_v4`, satu narasi per adegan, simpan `vo/vo<i>.mp3`, durasi ke `vo_durs.json` (adegan tanpa VO = 0).
+- Render: `python3 news.py scene <i>` (i=0..6) » gabung concat » `audio.py` (musik+SFX dari events) » mix VO dengan adelay per adegan (+0.3 dtk).
+- CTA: "Lagi siapin diri untuk formasi [instansi]? Belajar langsung bareng Tim ASN [instansi]. Kunjungi www.fungsional.id".
+- Contoh pertama: CPNS Kemdiktisaintek 2026 (10.456 formasi), tayang 2 Des 2026 di TikTok, YouTube Short, IG @fungsional.id.
