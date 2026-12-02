@@ -26,6 +26,7 @@ Generator video pembahasan soal CPNS (9:16, 1080x1920, ±2 menit) untuk fungsion
 05.00, 10.00, 15.00, 18.30. Per hari: TIU x2, TWK x1, TKP x1. Selang minimal 45 menit antar postingan.
 - TikTok (akun fungsionalindonesia, Zernio id 6b0ea65fcf1de181bf770ad0) dan YouTube Short (fungsionalasn, 6b0ea4bc72553f102b34f97e) lewat **Zernio** (`schedule_minutes`).
 - Fanspage Facebook "Fungsional Indonesia - CAT CPNS Ujikom Rekrumen" (Tebar id ad94ed82-da14-4ff7-81de-c8a4d9a5faef) lewat **Tebar** `create_post`: `media_urls` = URL publik media.zernio.com, `facebook.video_as = "video"` (video >90 dtk, bukan Reel), `scheduled_at`.
+- Instagram @fungsional.id (Tebar id ed4586c4-06a6-4f6a-a64f-c30db32ba8e1) lewat **Tebar** `create_post` bersama akun Facebook: video tunggal otomatis menjadi Reel; opsi `instagram: {"share_to_feed": true, "thumb_offset_ms": 1500}`; caption panjang yang sama (maks 2200 karakter, maks 30 hashtag).
 - Tidak bisa diotomatisasi: Story TikTok, opsi "tampilkan beranda" Facebook.
 
 ## Sumber ide
