@@ -8,3 +8,7 @@
 - #11 TWK Bela Negara vs Nasionalisme -> 3 Des 10.00
 - #9 TIU Figural Serial & Analogi Gambar (rotasi, jumlah, warna) -> 3 Des 15.00
 - #16 TKP Anti Radikalisme (grup kantor) -> 3 Des 18.30
+- #2 TIU Figural Penalaran Matriks (3 pola: warna kolom, jumlah baris, bentuk Latin) -> 4 Des 05.00
+- #12 TWK Integritas (gratifikasi terselubung) -> 4 Des 10.00
+- #3 TIU Silogisme (3 premis & negasi) -> 4 Des 15.00
+- #17 TKP Pelayanan Publik (warga marah di loket) -> BELUM JADI: kuota ElevenLabs habis; entri d04_tkp sudah ada di cfgs.py, tinggal buat narasi C (trik) lalu render, jadwalkan 4 Des 18.30
