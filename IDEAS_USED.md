@@ -12,3 +12,7 @@
 - #12 TWK Integritas (gratifikasi terselubung) -> 4 Des 10.00
 - #3 TIU Silogisme (3 premis & negasi) -> 4 Des 15.00
 - #17 TKP Pelayanan Publik (warga marah di loket) -> BELUM JADI: kuota ElevenLabs habis; entri d04_tkp sudah ada di cfgs.py, tinggal buat narasi C (trik) lalu render, jadwalkan 4 Des 18.30
+- #5 TIU Deret Angka (pola 2 larik: ganjil x2, genap +3) -> 5 Des 05.00
+- #13 TWK Bahasa Indonesia (kalimat efektif) -> 5 Des 10.00
+- #6 TIU Perbandingan Kuantitatif (x kuadrat vs x, jebakan pecahan & negatif) -> 5 Des 15.00
+- #18 TKP Profesionalisme (deadline vs acara keluarga) -> 5 Des 18.30
