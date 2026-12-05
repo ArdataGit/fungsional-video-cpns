@@ -16,3 +16,7 @@
 - #13 TWK Bahasa Indonesia (kalimat efektif) -> 5 Des 10.00
 - #6 TIU Perbandingan Kuantitatif (x kuadrat vs x, jebakan pecahan & negatif) -> 5 Des 15.00
 - #18 TKP Profesionalisme (deadline vs acara keluarga) -> 5 Des 18.30
+- [BARU] TIU Soal Cerita: Untung Rugi (naik 25% lalu diskon 20% = impas) -> 6 Des 05.00
+- #14 TWK Nasionalisme (hoaks antar suku, persatuan vs primordialisme) -> 6 Des 10.00
+- [BARU] TIU Soal Cerita: Himpunan (irisan, tidak bisa keduanya) -> 6 Des 15.00
+- #19 TKP Jejaring Kerja (data lintas instansi) -> 6 Des 18.30
