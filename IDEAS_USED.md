@@ -20,3 +20,7 @@
 - #14 TWK Nasionalisme (hoaks antar suku, persatuan vs primordialisme) -> 6 Des 10.00
 - [BARU] TIU Soal Cerita: Himpunan (irisan, tidak bisa keduanya) -> 6 Des 15.00
 - #19 TKP Jejaring Kerja (data lintas instansi) -> 6 Des 18.30
+- [BARU] TIU Soal Cerita: Jarak-Kecepatan (rata-rata pergi-pulang, bukan rata-rata biasa) -> 7 Des 05.00
+- [BARU] TWK Otonomi Daerah (6 urusan absolut pemerintah pusat) -> 7 Des 10.00
+- [BARU] TIU Soal Cerita: Umur (ayah-anak, persamaan bertingkat) -> 7 Des 15.00
+- #20 TKP Sosial Budaya (upacara adat di daerah baru) -> 7 Des 18.30 (sheet #1-#20 sekarang semua terpakai)

@@ -1,3 +1,6 @@
 # Ide tambahan (sheet habis untuk kategori terkait)
 - TIU | Soal Cerita: Untung Rugi & Persen Bertingkat | Naik 25% lalu diskon 20% = impas; jebakan mengurangkan persen langsung. (dipakai 6 Des 05.00, d06_tiu1)
 - TIU | Soal Cerita: Himpunan / Diagram Venn | Irisan dengan unsur "tidak keduanya"; jebakan lupa yang tidak termasuk. (dipakai 6 Des 15.00, d06_tiu2)
+- TIU | Soal Cerita: Jarak, Kecepatan & Waktu | Rata-rata kecepatan pergi-pulang = 2ab/(a+b); jebakan rata-rata biasa 50. (dipakai 7 Des 05.00, d07_tiu1)
+- TWK | Otonomi Daerah & Pembagian Urusan Pemerintahan | 6 urusan absolut pusat vs urusan konkuren daerah (UU 23/2014). (dipakai 7 Des 10.00, d07_twk)
+- TIU | Soal Cerita: Umur & Persamaan Linear | Dua kondisi waktu berbeda, permisalan lalu cek opsi. (dipakai 7 Des 15.00, d07_tiu2)
