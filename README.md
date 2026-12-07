@@ -64,3 +64,14 @@ Satu video berisi BEBERAPA soal sampai total **minimal 10 menit** (±1 menit per
 - Caption: judul YouTube <=100 karakter (`yt_title`), deskripsi + **chapter dari `chapters.txt`** + hashtag; plus caption panjang SEO untuk IG/FB/TikTok (`cap` + `tags`).
 - Unggah: YouTube channel fungsionalasn lewat Zernio (`posts_create`, akun 6b0ea4bc72553f102b34f97e) sebagai video biasa (bukan #Shorts). File >25 MB: unggah lewat presigned URL seperti biasa. Thumbnail 1280x720 boleh dibuat dari still intro.
 - Soal tidak boleh sama dengan yang sudah tayang (cek `IDEAS_USED.md` dan `posts_list`); catat topik video panjang di `IDEAS_USED.md` dengan awalan "YT:".
+
+## Seri SOAL PER FORMASI CPNS 2026-2027 — `work/formasi/`
+Input dari Ardi: **topik formasi + platform** (`short` = 9:16, 1 soal; `yt` = 16:9, beberapa soal, minimal 10 menit). Soal = **teknis formasi** (HOTS, label "Soal CPNS", bukan SKB).
+- Alur video: (1) sapaan "Halo, Sahabat Fungsional!" + penjelasan singkat formasi (pendidikan, penempatan, 3-4 tugas utama) » (2) pembahasan soal (soal + hitung mundur » pembahasan 5 langkah + trik + jawaban) » (3) penutup + CTA "ratusan soal + pembahasan terbaru Soal CPNS formasi [X]" di fungsional.id (tanpa harga). YouTube menambah kunci jawaban semua soal di penutup.
+- Info formasi: riset umum dari topik yang diberikan (tugas jabatan, kualifikasi pendidikan dari sumber resmi KemenPAN-RB/BKN/instansi pembina). Jangan sebut angka formasi/jadwal kecuali sudah resmi.
+- Isi `work/formasi/cfgs_formasi.py` -> `F['nama']` (format & contoh: `contoh_prakom_short`). Nama file: `<formasi>_<short|yt>_<tanggal>`.
+- VO hemat (ElevenLabs voice Nara, sama seperti seri pendek): hanya `_buka` (sapaan + formasi), `_q1.._qN` (baca teks soal saja, opsi TIDAK dibaca), `_tutup` (CTA). Pembahasan tanpa VO (teks + SFX). `python3 formasi.py info <nama>` mencetak semua narasi + total karakter. Simpan mp3 ke `/home/claude/work/formasi/aud/<nama>_buka.mp3` dst. Short ±750 karakter, YouTube ±3.000-4.000 karakter.
+- Render: `bash setup.sh`; `cd /home/claude/work/formasi && python3 formasi.py info <nama>` » `stills <nama>` » `all <nama>` -> `<nama>/<nama>.mp4` (+ `chapters.txt` untuk YouTube). Hitung mundur mulai setelah VO soal selesai.
+- Durasi: short ±1,5-2 menit; YouTube ±70 dtk/soal dengan VO, jadi 9-11 soal untuk >= 10,5 menit (kurang dari itu ditolak).
+- Caption wajib dua versi seperti seri lain; YouTube panjang: judul <=100 karakter + deskripsi + chapter + hashtag, diunggah sebagai video biasa (bukan #Shorts).
+- Catat formasi + topik soal yang sudah dibuat di `IDEAS_USED.md` dengan awalan "FORMASI:" agar tidak dobel.
