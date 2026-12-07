@@ -281,3 +281,119 @@ F['pembina_kamtib_yt_20261207'] = dict(
              ("Kamar hunian » terjebak api", 'r'), ("Rumah warga/bebas » kehilangan kendali", 'n'),
              ("Area terbuka dalam Lapas yang terkendali", 'n')], res="Area terbuka dalam Lapas"),
     ])
+
+# 7 Des 2026 - YouTube: Analis Perkara Peradilan (Calon Hakim) Peradilan Agama
+F['app_hakim_pa_yt_20261207'] = dict(
+    platform='yt', formasi="Analis Perkara Peradilan (Calon Hakim) Peradilan Agama", singkat="APP Calon Hakim PA",
+    info=dict(pendidikan="S-1 Syariah/Hukum Islam (Hukum Keluarga Islam, Muamalah, dll.) sesuai pengumuman",
+              instansi="Pengadilan Agama & Mahkamah Syar'iyah - Mahkamah Agung RI",
+              tugas=["Menganalisis & menelaah berkas perkara", "Mendukung administrasi & manajemen perkara",
+                     "Perkara keluarga, waris & ekonomi syariah", "Mengikuti pendidikan calon hakim"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Perkara Peradilan, calon hakim Peradilan Agama, di Mahkamah Agung. "
+           "Formasi ini untuk lulusan S1 syariah atau hukum Islam sesuai kualifikasi di pengumuman resmi, dan ditempatkan di Pengadilan Agama dan Mahkamah Syar'iyah. "
+           "Tugasnya menganalisis dan menelaah berkas perkara, mendukung manajemen perkara, lalu mengikuti pendidikan calon hakim untuk diangkat menjadi hakim. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Analis Perkara Peradilan calon hakim, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Kompetensi Absolut",
+      q="Rahmat, nasabah muslim, digugat Bank Syariah Amanah karena wanprestasi akad murabahah pembiayaan rumah. "
+        "Akadnya tidak memuat klausul arbitrase. Pengadilan yang berwenang memeriksa perkara ini adalah ...",
+      opts=["Pengadilan Negeri", "Pengadilan Agama", "Badan Arbitrase Syariah Nasional (wajib)",
+            "Pengadilan Tata Usaha Negara", "Otoritas Jasa Keuangan"],
+      ans=1, trik="Akad syariah = Pengadilan Agama",
+      steps=[("Kata kunci: akad murabahah = ekonomi syariah", 'k'), ("UU 3/2006: ekonomi syariah wewenang PA", 'n'),
+             ("Putusan MK 93/PUU-X/2012 menegaskan PA", 'n'), ("Basyarnas hanya jika ada klausul arbitrase", 'r'),
+             ("Jebakan: sengketa bank » Pengadilan Negeri", 'r')], res="Pengadilan Agama"),
+ dict(cat="Kompetensi Relatif",
+      q="Siti tinggal di Semarang, suaminya Andi tinggal di Surabaya, dan mereka dulu menikah di Solo. "
+        "Siti hendak mengajukan cerai gugat. Gugatan diajukan ke ...",
+      opts=["PA Surabaya", "PA Solo", "PA Semarang", "PA mana saja yang dipilih Siti", "Pengadilan Tinggi Agama Jawa Tengah"],
+      ans=2, trik="Cerai gugat = PA tempat tinggal ISTRI",
+      steps=[("Cerai gugat = istri sebagai penggugat", 'k'), ("Pasal 73 UU 7/1989: PA kediaman penggugat", 'n'),
+             ("Jebakan: asas umum » domisili tergugat (Surabaya)", 'r'), ("Tempat menikah tidak menentukan", 'r'),
+             ("Istri di Semarang » PA Semarang", 'n')], res="PA Semarang"),
+ dict(cat="Kompetensi Relatif",
+      q="Budi tinggal di Bandung dan hendak mengajukan cerai talak terhadap istrinya, Rina, yang tinggal di Bogor. "
+        "Rina tidak pernah meninggalkan kediaman bersama tanpa izin. Permohonan diajukan ke ...",
+      opts=["PA Bogor", "PA Bandung", "PA tempat akad nikah", "PA Jakarta Pusat", "Bebas, sesuai kesepakatan"],
+      ans=0, trik="Talak maupun gugat: ikut kediaman istri",
+      steps=[("Cerai talak = suami sebagai pemohon", 'k'), ("Pasal 66 UU 7/1989: PA kediaman termohon", 'n'),
+             ("Termohon = istri (Rina) di Bogor", 'n'), ("Kecuali istri pergi tanpa izin » PA suami", 'r'),
+             ("Jebakan: pemohon di Bandung » PA Bandung", 'r')], res="PA Bogor"),
+ dict(cat="Mediasi Perma 1/2016",
+      q="Menurut Perma Nomor 1 Tahun 2016, perkara berikut yang WAJIB lebih dulu menempuh mediasi adalah ...",
+      n_soal="Menurut Peraturan Mahkamah Agung nomor satu tahun dua ribu enam belas, perkara berikut yang wajib lebih dulu menempuh mediasi adalah?",
+      opts=["Perkara yang tergugatnya tidak hadir meski dipanggil patut", "Permohonan pembatalan perkawinan",
+            "Gugatan rekonvensi (gugatan balik)", "Cerai gugat yang kedua pihaknya hadir", "Gugatan sederhana"],
+      ans=3, trik="Kedua pihak hadir = wajib mediasi",
+      steps=[("Asas: sengketa perdata wajib mediasi", 'k'), ("Pengecualian: pihak tak hadir (verstek)", 'r'),
+             ("Pengecualian: pembatalan/pengesahan perkawinan", 'r'), ("Pengecualian: rekonvensi & gugatan sederhana", 'r'),
+             ("Cerai gugat, para pihak hadir » wajib", 'n')], res="Cerai gugat, pihak hadir"),
+ dict(cat="Hitungan Waris",
+      q="Pak Hasan wafat meninggalkan seorang istri, seorang anak laki-laki, dan seorang anak perempuan. Harta warisan "
+        "setelah dikurangi utang dan wasiat Rp240 juta. Menurut KHI, bagian anak perempuan adalah ...",
+      n_soal="Pak Hasan wafat meninggalkan seorang istri, seorang anak laki-laki, dan seorang anak perempuan. Harta warisan "
+             "setelah dikurangi utang dan wasiat dua ratus empat puluh juta rupiah. Menurut K H I, bagian anak perempuan adalah?",
+      opts=["Rp80 juta", "Rp60 juta", "Rp105 juta", "Rp120 juta", "Rp70 juta"],
+      ans=4, trik="Istri dulu, sisanya 2 : 1",
+      steps=[("Ada anak » istri 1/8 = Rp30 juta", 'n'), ("Sisa (ashabah) = 240 - 30 = Rp210 juta", 'k'),
+             ("Laki : perempuan = 2 : 1 » 3 bagian", 'n'), ("Perempuan = 1/3 x 210 = Rp70 juta", 'n'),
+             ("Jebakan: 240 : 3 = Rp80 juta (istri lupa)", 'r')], res="Rp70 juta"),
+ dict(cat="Hitungan Waris",
+      q="Ahmad wafat tanpa anak, meninggalkan istri, ayah, dan ibu. Harta warisan bersih Rp120 juta. "
+        "Menurut Pasal 178 KHI, bagian ibu adalah ...",
+      n_soal="Ahmad wafat tanpa anak, meninggalkan istri, ayah, dan ibu. Harta warisan bersih seratus dua puluh juta rupiah. "
+             "Menurut pasal seratus tujuh puluh delapan K H I, bagian ibu adalah?",
+      opts=["Rp40 juta", "Rp20 juta", "Rp30 juta", "Rp60 juta", "Rp45 juta"],
+      ans=2, trik="Ibu + ayah + pasangan = 1/3 SISA",
+      steps=[("Tanpa anak » istri 1/4 = Rp30 juta", 'n'), ("Sisa = 120 - 30 = Rp90 juta", 'n'),
+             ("Bersama ayah & janda: ibu 1/3 dari SISA", 'k'), ("Ibu = 1/3 x 90 = Rp30 juta", 'n'),
+             ("Jebakan: 1/3 x 120 = Rp40 juta", 'r')], res="Rp30 juta"),
+ dict(cat="Masa Iddah",
+      q="Seorang istri ditinggal mati suaminya dan tidak dalam keadaan hamil. Menurut Kompilasi Hukum Islam, "
+        "masa iddahnya adalah ...",
+      opts=["90 hari", "100 hari", "120 hari", "130 hari", "3 kali suci"],
+      ans=3, trik="Cerai mati = 130, cerai hidup = min 90",
+      steps=[("Kata kunci: cerai MATI, tidak hamil", 'k'), ("Pasal 153 KHI: cerai mati = 130 hari", 'n'),
+             ("Jebakan: 90 hari » cerai hidup, masih haid", 'r'), ("Jebakan: 3 kali suci » juga cerai hidup", 'r'),
+             ("Jika hamil » sampai melahirkan", 'n')], res="130 hari"),
+ dict(cat="Upaya Hukum",
+      q="Tergugat tidak pernah hadir meski dipanggil patut, sehingga gugatan dikabulkan dengan verstek. "
+        "Setelah putusan diberitahukan, upaya hukum yang tepat bagi tergugat adalah ...",
+      opts=["Banding", "Kasasi", "Perlawanan (verzet)", "Peninjauan kembali", "Perlawanan pihak ketiga (derden verzet)"],
+      ans=2, trik="Verstek dilawan dengan verzet",
+      steps=[("Kata kunci: putusan VERSTEK", 'k'), ("Upaya hukum terhadap verstek = verzet", 'n'),
+             ("Diajukan 14 hari setelah pemberitahuan", 'n'), ("Banding/kasasi bukan langkah pertamanya", 'r'),
+             ("Jebakan: derden verzet » pihak ketiga", 'r')], res="Verzet"),
+ dict(cat="Tenggang Waktu Banding",
+      q="Putusan cerai gugat diucapkan pada 5 Maret dan dihadiri kedua pihak. Batas akhir pengajuan permohonan banding "
+        "(14 hari) jatuh pada tanggal ...",
+      n_soal="Putusan cerai gugat diucapkan pada tanggal lima Maret dan dihadiri kedua pihak. Batas akhir pengajuan permohonan banding, "
+             "empat belas hari, jatuh pada tanggal berapa?",
+      opts=["19 Maret", "18 Maret", "20 Maret", "26 Maret", "5 April"],
+      ans=0, trik="Hari pertama = esok hari setelah putusan",
+      steps=[("Para pihak hadir » dihitung sejak diucapkan", 'k'), ("Hari ke-1 = 6 Maret", 'n'),
+             ("Hari ke-14 = 6 + 13 = 19 Maret", 'n'), ("Jebakan: 5 + 14 dihitung dari 5 Maret", 'r'),
+             ("Jebakan: 5 April » itu tenggang 30 hari", 'r')], res="19 Maret"),
+ dict(cat="Integritas Aparatur",
+      q="Seorang pihak berperkara datang membawa bingkisan untuk Anda dan meminta agar berkas perkaranya didahulukan "
+        "untuk segera disidangkan. Sikap Anda ...",
+      opts=["Menerima bingkisan tetapi tetap memproses sesuai urutan", "Menolak keras lalu mengusirnya",
+            "Menerima dan mendahulukan berkasnya", "Menyarankan ia memberikan bingkisan ke panitera",
+            "Menolak dengan sopan, menjelaskan prosedur, dan melapor ke atasan"],
+      ans=4, scores=[2, 3, 1, 1, 5], trik="Tolak sopan, jelaskan, laporkan",
+      steps=[("Hadiah terkait perkara = gratifikasi", 'k'), ("Menerima » melanggar integritas peradilan", 'r'),
+             ("Mendahulukan » perlakuan tidak adil", 'r'), ("Menolak tetap dengan pelayanan yang sopan", 'n'),
+             ("Laporkan upaya itu ke atasan/SIWAS", 'n')], res="Tolak & laporkan"),
+ dict(cat="Analisis Kinerja Perkara",
+      q="Pada awal tahun, sebuah Pengadilan Agama memiliki sisa 120 perkara. Selama setahun masuk 480 perkara dan "
+        "berhasil diputus 540 perkara. Rasio penyelesaian perkaranya adalah ...",
+      n_soal="Pada awal tahun, sebuah Pengadilan Agama memiliki sisa seratus dua puluh perkara. Selama setahun masuk empat ratus delapan puluh perkara, "
+             "dan berhasil diputus lima ratus empat puluh perkara. Rasio penyelesaian perkaranya adalah?",
+      opts=["80%", "90%", "112,5%", "88,9%", "10%"],
+      ans=1, trik="Beban = sisa awal + masuk",
+      steps=[("Beban perkara = 120 + 480 = 600", 'k'), ("Rasio = diputus : beban = 540 : 600", 'n'),
+             ("540 : 600 = 0,9 = 90%", 'n'), ("Jebakan: 540 : 480 = 112,5% (lupa sisa)", 'r'),
+             ("Sisa akhir tahun = 600 - 540 = 60", 'n')], res="90%"),
+    ])
