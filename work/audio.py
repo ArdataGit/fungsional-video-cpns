@@ -3,7 +3,9 @@ ev, total = ast.literal_eval(open('events.txt').read())
 SR=44100; N=int(total*SR)+SR; out=np.zeros(N)
 t=lambda d: np.arange(int(d*SR))/SR
 def add(sig,at,g=1.0):
-    i=int(at*SR); j=min(N,i+len(sig)); out[i:j]+=sig[:j-i]*g
+    i=int(at*SR)
+    if i<0: sig=sig[-i:]; i=0
+    j=min(N,i+len(sig)); out[i:j]+=sig[:j-i]*g
 def env(d,a=0.005,r=None):
     x=t(d); e=np.minimum(1,x/a); 
     return e*np.exp(-x/(r or d/4))

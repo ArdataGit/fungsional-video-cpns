@@ -89,8 +89,11 @@ class Video:
             font(ctx, 30); bw = ctx.text_extents(self.C['badge']).x_advance
             pill(ctx, self.C['badge'], 60 + lw + 48 + 20 + 20 + bw/2, 60, 30, AMBER, NAVY, padx=20, pady=14)
         if idx is not None:
-            pill(ctx, f"SOAL {idx+1}/{self.N}", W/2 + 40, 60, 32, NAVY, WHITE, padx=26, pady=14)
-            text(ctx, sub or self.S[idx]['cat'], W/2 + 190, 71, 30, GREY, True, 'l')
+            end = 60 + lw + 48
+            if self.C.get('badge'): end += 20 + bw + 40
+            sx = max(W/2 + 40, end + 30 + 95)
+            pill(ctx, f"SOAL {idx+1}/{self.N}", sx, 60, 32, NAVY, WHITE, padx=26, pady=14)
+            text(ctx, sub or self.S[idx]['cat'], sx + 150, 71, 30, GREY, True, 'l')
         text(ctx, BRAND, W - 60, 72, 30, GREY, True, 'r')
         if idx is not None:
             bw = W - 120

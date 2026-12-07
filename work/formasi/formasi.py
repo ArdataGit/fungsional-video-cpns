@@ -275,12 +275,14 @@ class FVid(yt.Video):
             yb = 220 + rows*(bs + 16) + 70
             a = ease_out(prog(t, 2.4, 0.4))
             text(ctx, f"Mau latihan Soal CPNS formasi {C['singkat']} lebih banyak?", W/2, yb, 46, WHITE, True, 'c', a)
-            items = [f"Ratusan soal teknis {C['singkat']}", "Pembahasan lengkap & terbaru", "Tryout CAT seperti ujian asli",
-                     "Update formasi CPNS 2026-2027"]
+            items = [f"Ratusan soal teknis {C['singkat']}" if len(C['singkat']) <= 20 else "Ratusan soal teknis formasi ini",
+                     "Pembahasan lengkap & terbaru", "Tryout CAT seperti ujian asli", "Update formasi CPNS 2026-2027"]
             for k, s in enumerate(items):
                 x = 250 + (k % 2)*790; y = yb + 90 + (k // 2)*70
                 ctx.save(); pop(ctx, t, 3.0 + k*0.3, x, y); check(ctx, x, y, 22, GREEN); ctx.restore()
-                text(ctx, s, x + 40, y + 12, 34, WHITE, True, 'l', ease_out(prog(t, 3.0 + k*0.3, 0.3)))
+                fs = 34; font(ctx, fs)
+                while ctx.text_extents(s).x_advance > 700 and fs > 24: fs -= 2; font(ctx, fs)
+                text(ctx, s, x + 40, y + 12, fs, WHITE, True, 'l', ease_out(prog(t, 3.0 + k*0.3, 0.3)))
             ctx.save(); a = pop(ctx, t, 4.6, W/2, 920, 0.5)
             pill(ctx, "Dapatkan di fungsional.id", W/2, 920, 54, AMBER, NAVY, padx=50, pady=28, alpha=a,
                  scale=1 + 0.03*math.sin(max(0, t - 5.1)*5)); ctx.restore()
