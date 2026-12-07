@@ -1,6 +1,6 @@
 # fungsional-video-cpns
 
-Generator video pembahasan soal CPNS (9:16, 1080x1920, ±2 menit) untuk fungsional.id. Faceless, animasi, musik + SFX prosedural, voice-over ElevenLabs.
+Generator video pembahasan soal CPNS untuk fungsional.id: versi **Short** (9:16, 1080x1920, ±2 menit) dan versi **YouTube panjang** (16:9, 1920x1080, minimal 10 menit, lihat bagian bawah). Faceless, animasi, musik + SFX prosedural, voice-over ElevenLabs.
 
 ## Alur (satu video)
 1. Tambah entri di `work/batch/cfgs.py` -> `V['nama'] = dict(...)` (contoh: 4 entri yang ada).
@@ -51,3 +51,16 @@ Template gaya berita untuk video info resmi (bukan soal): latar navy dengan gari
 - Render: `python3 news.py scene <i>` (i=0..6) » gabung concat » `audio.py` (musik+SFX dari events) » mix VO dengan adelay per adegan (+0.3 dtk).
 - CTA: "Lagi siapin diri untuk formasi [instansi]? Belajar langsung bareng Tim ASN [instansi]. Kunjungi www.fungsional.id".
 - Contoh pertama: CPNS Kemdiktisaintek 2026 (10.456 formasi), tayang 2 Des 2026 di TikTok, YouTube Short, IG @fungsional.id.
+
+## Versi YouTube panjang (16:9) — `work/yt/`
+Satu video berisi BEBERAPA soal sampai total **minimal 10 menit** (±1 menit per soal, jadi biasanya 10-12 soal). Gaya, warna, musik + SFX, dan CTA sama dengan versi Short.
+- Struktur: intro (judul + daftar topik) » tiap soal: soal + hitung mundur (sesuai waktu baca, maks 15 dtk) » pembahasan 5 langkah (biru biasa, kuning kunci, merah jebakan) + trik + kotak jawaban hijau » outro: kunci jawaban semua soal + CTA beli paket soal CPNS di fungsional.id (tanpa harga) + ajakan like/subscribe.
+- Isi soal di `work/yt/cfgs_yt.py` -> `Y['nama'] = dict(label, badge, sub, judul, soals=[...], yt_title, yt_desc, cap, tags)`. Format soal & contoh lengkap: `Y['contoh_tiu10']` (sudah tayang 2 Des 2026, jangan dipakai ulang). Satu video boleh satu materi (TIU/TWK/TKP) atau campuran SKD (label "SKD CPNS 2026").
+- TKP: tambah `scores=[...]` (skor 1-5 tiap opsi, jawaban = skor 5); skor tampil sebagai pil di pembahasan.
+- Soal figural belum didukung di versi ini; pakai soal teks.
+- Jalankan: `bash setup.sh`, lalu `cd /home/claude/work/yt && python3 yt.py info <nama>` (cek durasi + chapter) » `python3 yt.py stills <nama>` (cek tata letak) » `python3 yt.py all <nama>` -> `/home/claude/work/yt/<nama>/<nama>.mp4` + `chapters.txt`. Render ±10 menit untuk 10 soal.
+- Durasi < 10,5 menit ditolak otomatis (jeda pembahasan dipanjangkan dulu sampai 8 dtk/langkah); kalau masih kurang, tambah soal.
+- Tanpa voice over (musik + SFX saja), kecuali diminta.
+- Caption: judul YouTube <=100 karakter (`yt_title`), deskripsi + **chapter dari `chapters.txt`** + hashtag; plus caption panjang SEO untuk IG/FB/TikTok (`cap` + `tags`).
+- Unggah: YouTube channel fungsionalasn lewat Zernio (`posts_create`, akun 6b0ea4bc72553f102b34f97e) sebagai video biasa (bukan #Shorts). File >25 MB: unggah lewat presigned URL seperti biasa. Thumbnail 1280x720 boleh dibuat dari still intro.
+- Soal tidak boleh sama dengan yang sudah tayang (cek `IDEAS_USED.md` dan `posts_list`); catat topik video panjang di `IDEAS_USED.md` dengan awalan "YT:".

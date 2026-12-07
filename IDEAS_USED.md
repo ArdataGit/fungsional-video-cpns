@@ -24,3 +24,4 @@
 - [BARU] TWK Otonomi Daerah (6 urusan absolut pemerintah pusat) -> 7 Des 10.00
 - [BARU] TIU Soal Cerita: Umur (ayah-anak, persamaan bertingkat) -> 7 Des 15.00
 - #20 TKP Sosial Budaya (upacara adat di daerah baru) -> 7 Des 18.30 (sheet #1-#20 sekarang semua terpakai)
+- YT: 2 Des 2026 — 10 Soal HOTS TIU (deret angka, deret loncat, aritmetika sosial naik-turun persen, kecepatan rata-rata PP, perbandingan kerja, silogisme kontraposisi, posisi duduk, umur ayah-anak, analogi dokter:stetoskop, peluang dadu jumlah 7)
