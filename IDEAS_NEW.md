@@ -4,3 +4,7 @@
 - TIU | Soal Cerita: Jarak, Kecepatan & Waktu | Rata-rata kecepatan pergi-pulang = 2ab/(a+b); jebakan rata-rata biasa 50. (dipakai 7 Des 05.00, d07_tiu1)
 - TWK | Otonomi Daerah & Pembagian Urusan Pemerintahan | 6 urusan absolut pusat vs urusan konkuren daerah (UU 23/2014). (dipakai 7 Des 10.00, d07_twk)
 - TIU | Soal Cerita: Umur & Persamaan Linear | Dua kondisi waktu berbeda, permisalan lalu cek opsi. (dipakai 7 Des 15.00, d07_tiu2)
+- TIU | Soal Cerita: Kadar Larutan (Pengenceran) | Zat terlarut tetap, hanya volume bertambah; jebakan menambah kadar langsung. (8 Des 05.00, d08_tiu1)
+- TIU | Deret Huruf dengan Selisih Bertingkat | Selisih naik 1 dan hurufnya berputar setelah Z (kurangi 26). (8 Des 15.00, d08_tiu2)
+- TWK | Lembaga Negara: Wewenang MK vs MA | UU vs UUD = MK; aturan di bawah UU vs UU = MA. (8 Des 10.00, d08_twk)
+- TKP | Kerja Sama Tim: Rekan Telat Setor Laporan | Komunikasi dulu + bantu + sepakati solusi = skor 5. (8 Des 18.30, d08_tkp)
