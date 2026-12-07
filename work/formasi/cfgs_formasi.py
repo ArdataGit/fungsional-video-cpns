@@ -158,3 +158,126 @@ F['pengaman_pas_yt_20261207'] = dict(
              ("Ubah angka » manipulasi laporan", 'r'), ("Cek izin berobat, sidang, atau pemindahan", 'n'),
              ("Tetap selisih » lapor atasan & siaga", 'n')], res="Hitung ulang & cek data"),
     ])
+
+# 7 Des 2026 - YouTube: Pembina Keamanan Pemasyarakatan Ahli Pertama
+F['pembina_kamtib_yt_20261207'] = dict(
+    platform='yt', formasi="Pembina Keamanan Pemasyarakatan Ahli Pertama", singkat="Pembina Keamanan Pas",
+    info=dict(pendidikan="S1/D4 (jenjang Ahli Pertama, golongan III/a), prodi sesuai pengumuman",
+              instansi="Lapas, Rutan, LPKA & Kanwil - Kementerian Imigrasi dan Pemasyarakatan",
+              tugas=["Pencegahan: deteksi dini & pemetaan risiko kamtib", "Penindakan gangguan keamanan & ketertiban",
+                     "Pemulihan situasi pasca gangguan kamtib", "Menyusun rencana pengamanan & kontinjensi"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Pembina Keamanan Pemasyarakatan Ahli Pertama. "
+           "Formasi ini untuk lulusan S1 atau D4 sesuai kualifikasi di pengumuman resmi, dan ditempatkan di Lapas, Rutan, L P K A, serta kantor wilayah "
+           "Kementerian Imigrasi dan Pemasyarakatan. Tugasnya melakukan pembinaan keamanan dan ketertiban: pencegahan lewat deteksi dini dan pemetaan risiko, "
+           "penindakan gangguan, sampai pemulihan situasi. Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Pembina Keamanan Pemasyarakatan, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Lingkup Tugas Kamtib",
+      q="Setelah kerusuhan di blok hunian berhasil dikendalikan, petugas memperbaiki pintu yang rusak, menata ulang penempatan "
+        "warga binaan, dan mengembalikan jadwal kegiatan seperti semula. Rangkaian kegiatan ini termasuk tahap ...",
+      opts=["Pencegahan", "Penindakan", "Pemulihan", "Pengamatan", "Pembinaan kepribadian"],
+      ans=2, trik="Setelah terkendali = pemulihan",
+      steps=[("Tugas kamtib: pencegahan, penindakan, pemulihan", 'k'), ("Pencegahan » sebelum gangguan terjadi", 'n'),
+             ("Penindakan » saat gangguan berlangsung", 'r'), ("Kata kunci: SETELAH berhasil dikendalikan", 'k'),
+             ("Kembalikan kondisi normal = Pemulihan", 'n')], res="Pemulihan"),
+ dict(cat="Deteksi Dini",
+      q="Seorang warga binaan diam-diam memberi informasi bahwa beberapa penghuni blok C merencanakan pelarian minggu depan. "
+        "Informasi itu belum didukung bukti lain. Langkah Anda yang paling tepat ...",
+      opts=["Mengabaikan karena belum ada bukti", "Langsung memindahkan seluruh penghuni blok C",
+            "Mengumumkan rencana itu agar penghuni takut", "Verifikasi info, tingkatkan pengawasan tertutup, lapor pimpinan",
+            "Menginterogasi keras semua penghuni blok C"],
+      ans=3, scores=[1, 3, 1, 5, 2], trik="Info intelijen: verifikasi dulu, jangan bocor",
+      steps=[("Info dari satu sumber = belum terverifikasi", 'k'), ("Mengabaikan » kehilangan peringatan dini", 'r'),
+             ("Diumumkan » pelaku tahu, rencana berubah", 'r'), ("Pindah massal/interogasi » berlebihan", 'n'),
+             ("Verifikasi + awasi tertutup + lapor pimpinan", 'n')], res="Verifikasi & awasi tertutup"),
+ dict(cat="Rasio Pengamanan",
+      q="Sebuah Rutan dihuni 1.200 tahanan. Terdapat 60 petugas pengamanan yang dibagi rata ke dalam 4 regu jaga, dan setiap saat "
+        "hanya satu regu yang bertugas. Rasio petugas terhadap penghuni pada saat bertugas adalah ...",
+      n_soal="Sebuah Rutan dihuni seribu dua ratus tahanan. Terdapat enam puluh petugas pengamanan yang dibagi rata ke dalam empat regu jaga, "
+             "dan setiap saat hanya satu regu yang bertugas. Rasio petugas terhadap penghuni pada saat bertugas adalah?",
+      opts=["1 : 20", "1 : 40", "1 : 60", "1 : 80", "1 : 300"],
+      ans=3, trik="Hitung petugas yang BERTUGAS saja",
+      steps=[("Kunci: hanya 1 regu yang bertugas", 'k'), ("Petugas per regu = 60 : 4 = 15 orang", 'n'),
+             ("Rasio = 1.200 : 15 = 80", 'n'), ("Jebakan: 1.200 : 60 = 20 (semua regu)", 'r'),
+             ("Jawaban: 1 petugas : 80 penghuni", 'n')], res="1 : 80"),
+ dict(cat="Pemetaan Risiko",
+      q="Skor risiko = kemungkinan x dampak (skala 1-5). Pelarian: 2 x 5. Peredaran HP: 5 x 3. Perkelahian: 4 x 3. "
+        "Kebakaran: 1 x 5. Penyelundupan narkoba: 3 x 4. Gangguan yang harus diprioritaskan pertama adalah ...",
+      n_soal="Skor risiko sama dengan kemungkinan dikali dampak, skala satu sampai lima. Pelarian: dua kali lima. Peredaran H P: lima kali tiga. "
+             "Perkelahian: empat kali tiga. Kebakaran: satu kali lima. Penyelundupan narkoba: tiga kali empat. Gangguan yang harus diprioritaskan pertama adalah?",
+      opts=["Pelarian", "Peredaran HP", "Perkelahian", "Kebakaran", "Penyelundupan narkoba"],
+      ans=1, trik="Kalikan dulu, baru bandingkan",
+      steps=[("Pelarian 10, Kebakaran 5", 'n'), ("Perkelahian 12, Narkoba 12", 'n'),
+             ("Peredaran HP = 5 x 3 = 15 (tertinggi)", 'k'), ("Jebakan: pilih dampak terbesar (pelarian)", 'r'),
+             ("Prioritas = skor terbesar » Peredaran HP", 'n')], res="Peredaran HP"),
+ dict(cat="Penilaian Risiko",
+      q="Hasil asesmen menunjukkan seorang narapidana berisiko tinggi: pernah mencoba melarikan diri, aktif menghasut penghuni lain, "
+        "dan menolak mengikuti program pembinaan. Rekomendasi penempatan yang paling tepat ...",
+      opts=["Blok umum agar cepat berbaur", "Kamar bersama narapidana yang kooperatif",
+            "Lapas terbuka agar termotivasi", "Dibiarkan di tempat lama sambil menunggu",
+            "Lapas dengan tingkat pengamanan tinggi sesuai hasil asesmen"],
+      ans=4, trik="Tingkat risiko = tingkat pengamanan",
+      steps=[("Penempatan mengikuti hasil asesmen risiko", 'k'), ("Risiko tinggi: kabur + menghasut + menolak", 'n'),
+             ("Blok umum/kamar bersama » hasutan menyebar", 'r'), ("Lapas terbuka » untuk risiko rendah", 'r'),
+             ("Risiko tinggi » pengamanan tinggi", 'n')], res="Pengamanan tinggi"),
+ dict(cat="Evaluasi Razia",
+      q="Dalam tiga bulan, razia kamar selalu nihil temuan, padahal sinyal telepon dari dalam blok terus terdeteksi. "
+        "Razia selama ini digelar setiap Jumat pagi oleh regu yang sama. Analisis dan langkah paling tepat ...",
+      opts=["Razia sudah efektif, tidak perlu diubah", "Menambah frekuensi razia tetap setiap Jumat",
+            "Pola razia bocor: buat jadwal acak, tim gabungan, dan rahasia", "Memasang pengumuman larangan HP lebih banyak",
+            "Menghentikan razia karena tidak ada hasil"],
+      ans=2, scores=[1, 2, 5, 3, 1], trik="Nihil terus + pola tetap = bocor",
+      steps=[("Fakta: sinyal ada, temuan nihil", 'k'), ("Jadwal & regu tetap » mudah ditebak", 'n'),
+             ("Kesimpulan: informasi razia diduga bocor", 'k'), ("Tetap Jumat/berhenti razia » masalah tetap", 'r'),
+             ("Acak waktu, tim gabungan, rahasiakan", 'n')], res="Razia acak & rahasia"),
+ dict(cat="Hitungan Evaluasi",
+      q="Setelah program razia terpadu, temuan barang terlarang turun dari 80 kasus pada triwulan I menjadi 60 kasus pada triwulan II. "
+        "Persentase penurunan temuan tersebut adalah ...",
+      n_soal="Setelah program razia terpadu, temuan barang terlarang turun dari delapan puluh kasus pada triwulan satu menjadi enam puluh kasus "
+             "pada triwulan dua. Persentase penurunan temuan tersebut adalah?",
+      opts=["20%", "25%", "33,3%", "40%", "75%"],
+      ans=1, trik="Selisih dibagi nilai AWAL",
+      steps=[("Selisih = 80 - 60 = 20 kasus", 'n'), ("Bagi dengan nilai awal: 20 : 80", 'k'),
+             ("20 : 80 = 0,25 = 25%", 'n'), ("Jebakan: 20 : 60 = 33,3% (pembagi akhir)", 'r'),
+             ("Jebakan: 60 : 80 = 75% (itu sisa)", 'r')], res="25%"),
+ dict(cat="Pemulihan Pasca Gangguan",
+      q="Kericuhan di aula kunjungan baru saja berhasil diredam. Beberapa warga binaan sempat berlarian ke berbagai arah. "
+        "Langkah pertama yang paling tepat setelah situasi terkendali ...",
+      opts=["Langsung membuka kembali layanan kunjungan", "Menghitung dan mencocokkan jumlah penghuni serta cek korban",
+            "Mencari dan menghukum provokator saat itu juga", "Membuat rilis berita untuk media",
+            "Memulangkan seluruh petugas yang kelelahan"],
+      ans=1, scores=[1, 5, 3, 2, 1], trik="Pertama: pastikan semua penghuni ada",
+      steps=[("Penghuni sempat berlarian » risiko kabur", 'k'), ("Prioritas: jumlah penghuni cocok + korban", 'n'),
+             ("Buka layanan lagi » situasi belum pulih", 'r'), ("Hukum provokator » perlu pemeriksaan dulu", 'r'),
+             ("Hitung, cek korban, amankan lokasi", 'n')], res="Hitung penghuni & cek korban"),
+ dict(cat="UU Pemasyarakatan",
+      q="Menurut UU Nomor 22 Tahun 2022 tentang Pemasyarakatan, berikut ini yang BUKAN termasuk fungsi pemasyarakatan adalah ...",
+      n_soal="Menurut Undang-Undang nomor dua puluh dua tahun dua ribu dua puluh dua tentang Pemasyarakatan, "
+             "berikut ini yang bukan termasuk fungsi pemasyarakatan adalah?",
+      opts=["Pelayanan", "Pengamatan", "Pengamanan", "Pembimbingan Kemasyarakatan", "Penyidikan"],
+      ans=4, trik="Penyidikan = ranah penegak hukum lain",
+      steps=[("Fungsi: pelayanan, pembinaan, pembimbingan", 'n'), ("+ perawatan, pengamanan, pengamatan", 'n'),
+             ("Jebakan: pengamatan mirip, tapi termasuk", 'r'), ("Penyidikan » tahap sistem peradilan pidana", 'k'),
+             ("Bukan fungsi pemasyarakatan: Penyidikan", 'n')], res="Penyidikan"),
+ dict(cat="Analisis Kerawanan",
+      q="Data enam bulan terakhir: sebagian besar insiden penyelundupan terjadi pada pukul 06.45-07.15 dan 18.45-19.15, "
+        "yaitu saat pergantian regu jaga. Rekomendasi pengamanan yang paling tepat ...",
+      n_soal="Data enam bulan terakhir: sebagian besar insiden penyelundupan terjadi sekitar pukul tujuh pagi dan pukul tujuh malam, "
+             "yaitu saat pergantian regu jaga. Rekomendasi pengamanan yang paling tepat apa?",
+      opts=["Menambah CCTV di seluruh blok", "Serah terima tumpang tindih di pos, ada yang tetap mengawasi",
+            "Menghapus pergantian regu jaga", "Menambah hukuman bagi penyelundup",
+            "Mempercepat apel serah terima jadi 5 menit"],
+      ans=1, scores=[3, 5, 1, 2, 2], trik="Atasi celah di jam rawan",
+      steps=[("Pola: insiden di jam pergantian jaga", 'k'), ("Penyebab: pengawasan kosong saat serah terima", 'n'),
+             ("Tambah CCTV/hukuman » tidak menutup celah", 'r'), ("Hapus pergantian/apel kilat » tidak realistis", 'r'),
+             ("Overlap: regu lama awasi sampai regu baru siap", 'n')], res="Serah terima overlap"),
+ dict(cat="Rencana Kontinjensi",
+      q="Saat menyusun rencana kontinjensi kebakaran di Lapas, titik kumpul evakuasi warga binaan paling tepat ditetapkan di ...",
+      opts=["Area terbuka di dalam lingkungan Lapas yang terkendali", "Luar tembok Lapas agar paling aman dari api",
+            "Kamar hunian masing-masing", "Rumah warga terdekat", "Lokasi bebas, sesuai pilihan warga binaan"],
+      ans=0, scores=[5, 2, 1, 1, 1], trik="Aman dari api + tetap dalam pengamanan",
+      steps=[("Dua syarat: selamat dari api & tetap terkendali", 'k'), ("Luar tembok » risiko pelarian massal", 'r'),
+             ("Kamar hunian » terjebak api", 'r'), ("Rumah warga/bebas » kehilangan kendali", 'n'),
+             ("Area terbuka dalam Lapas yang terkendali", 'n')], res="Area terbuka dalam Lapas"),
+    ])
