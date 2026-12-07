@@ -397,3 +397,130 @@ F['app_hakim_pa_yt_20261207'] = dict(
              ("540 : 600 = 0,9 = 90%", 'n'), ("Jebakan: 540 : 480 = 112,5% (lupa sisa)", 'r'),
              ("Sisa akhir tahun = 600 - 540 = 60", 'n')], res="90%"),
     ])
+
+# 7 Des 2026 - YouTube: Pengadministrasi Perkantoran
+F['pengadm_perkantoran_yt_20261207'] = dict(
+    platform='yt', formasi="Pengadministrasi Perkantoran", singkat="Pengadministrasi Perkantoran",
+    info=dict(pendidikan="SLTA/SMA/SMK sederajat (jabatan pelaksana)",
+              instansi="Instansi pemerintah pusat & daerah (PNS dan PPPK)",
+              tugas=["Mengelola surat masuk, surat keluar & disposisi", "Menata dan menyimpan arsip kantor",
+                     "Mengurus perlengkapan & jadwal kegiatan kantor", "Pelayanan publik / customer service"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Pengadministrasi Perkantoran. "
+           "Formasi ini terbuka untuk lulusan S M A atau S M K sederajat, dan dibutuhkan hampir di semua instansi pemerintah, pusat maupun daerah. "
+           "Tugasnya mendukung administrasi perkantoran: mengelola surat dan disposisi, menata arsip, mengurus perlengkapan dan jadwal kantor, sampai melayani masyarakat. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Pengadministrasi Perkantoran, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Alur Surat Masuk",
+      q="Perhatikan kegiatan berikut: (P) mencatat di buku agenda, (Q) menerima surat, (R) mendistribusikan ke unit tujuan, "
+        "(S) menyortir surat, (T) meminta disposisi pimpinan. Urutan penanganan surat masuk yang tepat adalah ...",
+      n_soal="Perhatikan kegiatan berikut. P, mencatat di buku agenda. Q, menerima surat. R, mendistribusikan ke unit tujuan. "
+             "S, menyortir surat. T, meminta disposisi pimpinan. Urutan penanganan surat masuk yang tepat adalah?",
+      opts=["Q - P - S - T - R", "Q - S - P - T - R", "S - Q - P - R - T", "Q - S - T - P - R", "Q - P - T - S - R"],
+      ans=1, trik="Terima, pilah, catat, disposisi, kirim",
+      steps=[("Langkah pertama pasti menerima (Q)", 'n'), ("Disortir dulu (S) baru dicatat (P)", 'k'),
+             ("Jebakan: dicatat sebelum disortir", 'r'), ("Disposisi (T) sebelum didistribusikan (R)", 'n'),
+             ("Urutan: Q - S - P - T - R", 'n')], res="Q - S - P - T - R"),
+ dict(cat="Surat Rahasia",
+      q="Anda menerima surat beramplop tertutup bercap RAHASIA yang ditujukan langsung kepada Kepala Dinas. "
+        "Pimpinan sedang dinas luar dua hari. Tindakan paling tepat ...",
+      opts=["Membuka surat agar isinya bisa segera ditindaklanjuti", "Menyerahkan ke sekretaris untuk dibuka dan dibaca",
+            "Mencatat data dari luar amplop, tidak dibuka, simpan aman dan kabari pimpinan", "Menyimpan di meja pimpinan tanpa dicatat",
+            "Memfoto amplop lalu mengirimnya ke grup kantor"],
+      ans=2, scores=[1, 2, 5, 3, 1], trik="Rahasia = tidak dibuka",
+      steps=[("Surat RAHASIA hanya dibuka oleh yang dituju", 'k'), ("Membuka/menyerahkan ke orang lain » bocor", 'r'),
+             ("Disebar ke grup » melanggar kerahasiaan", 'r'), ("Tetap dicatat dari data di luar amplop", 'n'),
+             ("Simpan aman + informasikan ke pimpinan", 'n')], res="Catat, simpan aman, kabari"),
+ dict(cat="Sistem Penyimpanan Arsip",
+      q="Bagian kepegawaian ingin berkas setiap pegawai mudah ditemukan dan tidak tertukar meskipun ada pegawai bernama sama. "
+        "Berkas lalu disusun berurutan berdasarkan NIP. Sistem penyimpanan arsip yang digunakan adalah ...",
+      n_soal="Bagian kepegawaian ingin berkas setiap pegawai mudah ditemukan dan tidak tertukar, meskipun ada pegawai bernama sama. "
+             "Berkas lalu disusun berurutan berdasarkan N I P. Sistem penyimpanan arsip yang digunakan adalah?",
+      opts=["Sistem abjad", "Sistem pokok soal (subjek)", "Sistem wilayah", "Sistem nomor", "Sistem tanggal (kronologis)"],
+      ans=3, trik="Kode angka unik = sistem nomor",
+      steps=[("Kata kunci: disusun berdasarkan NIP (angka)", 'k'), ("Abjad » rawan tertukar bila nama sama", 'r'),
+             ("Wilayah » berdasarkan daerah/lokasi", 'n'), ("Tanggal » berdasarkan waktu surat", 'n'),
+             ("Kode angka unik tiap berkas = sistem nomor", 'n')], res="Sistem nomor"),
+ dict(cat="Jadwal Retensi Arsip",
+      q="Menurut Jadwal Retensi Arsip, sebuah berkas memiliki masa aktif 2 tahun yang dihitung mulai 1 Januari 2022, "
+        "lalu masa inaktif 3 tahun, dengan keterangan musnah. Berkas itu paling cepat dapat diusulkan musnah pada tahun ...",
+      n_soal="Menurut Jadwal Retensi Arsip, sebuah berkas memiliki masa aktif dua tahun yang dihitung mulai satu Januari dua ribu dua puluh dua, "
+             "lalu masa inaktif tiga tahun, dengan keterangan musnah. Berkas itu paling cepat dapat diusulkan musnah pada tahun berapa?",
+      opts=["2024", "2025", "2026", "2027", "2028"],
+      ans=3, trik="Aktif + inaktif habis, tahun berikutnya",
+      steps=[("Aktif 2 tahun: 2022 dan 2023", 'n'), ("Inaktif 3 tahun: 2024, 2025, 2026", 'n'),
+             ("Total retensi 5 tahun berakhir akhir 2026", 'k'), ("Jebakan: 2022 + 3 = 2025 (lupa masa aktif)", 'r'),
+             ("Diusulkan musnah mulai 2027", 'n')], res="2027"),
+ dict(cat="Pelayanan Publik",
+      q="Seorang warga marah-marah di meja layanan karena sudah menunggu satu jam, padahal berkasnya ternyata kurang "
+        "satu dokumen. Antrean di belakangnya masih panjang. Sikap Anda ...",
+      opts=["Meminta satpam membawanya keluar", "Mendengarkan dengan tenang, minta maaf atas lamanya antrean, jelaskan dokumen yang kurang",
+            "Langsung memproses berkasnya walau dokumen kurang", "Menjelaskan bahwa itu kesalahannya sendiri",
+            "Mendahulukan antrean lain sampai ia tenang"],
+      ans=1, scores=[1, 5, 2, 2, 3], trik="Dengar, empati, beri solusi jelas",
+      steps=[("Inti: warga kecewa + syarat belum lengkap", 'k'), ("Proses walau kurang » melanggar prosedur", 'r'),
+             ("Menyalahkan warga » memperkeruh suasana", 'r'), ("Dengarkan & tunjukkan empati lebih dulu", 'n'),
+             ("Jelaskan kekurangan + cara melengkapinya", 'n')], res="Empati + solusi jelas"),
+ dict(cat="Etika Bertelepon",
+      q="Seorang penelepon dari instansi mitra ingin berbicara dengan Kepala Bagian yang sedang memimpin rapat penting. "
+        "Ia mengatakan urusannya mendesak. Tindakan Anda ...",
+      opts=["Langsung masuk ruang rapat menyerahkan telepon", "Meminta penelepon menelepon lagi besok",
+            "Memberikan nomor HP pribadi Kepala Bagian", "Mencatat nama, instansi, nomor, dan pesan, lalu sampaikan saat ada kesempatan",
+            "Mengatakan Kepala Bagian sedang tidak di kantor"],
+      ans=3, scores=[3, 2, 1, 5, 1], trik="Catat lengkap, sampaikan segera",
+      steps=[("Rapat penting jangan dipotong tanpa izin", 'k'), ("Beri nomor pribadi » langgar privasi", 'r'),
+             ("Berbohong » tidak jujur pada mitra", 'r'), ("Catat: nama, instansi, nomor, isi pesan", 'n'),
+             ("Sampaikan ke pimpinan saat jeda rapat", 'n')], res="Catat pesan lengkap"),
+ dict(cat="Pengelolaan Perlengkapan",
+      q="Pemakaian kertas HVS rata-rata 15 rim per minggu. Pemesanan ke penyedia membutuhkan waktu 2 minggu sampai barang tiba, "
+        "dan kantor menetapkan stok pengaman 10 rim. Pemesanan ulang harus dilakukan saat stok tersisa ...",
+      n_soal="Pemakaian kertas H V S rata-rata lima belas rim per minggu. Pemesanan ke penyedia membutuhkan waktu dua minggu sampai barang tiba, "
+             "dan kantor menetapkan stok pengaman sepuluh rim. Pemesanan ulang harus dilakukan saat stok tersisa berapa rim?",
+      opts=["25 rim", "30 rim", "40 rim", "20 rim", "45 rim"],
+      ans=2, trik="Pakai x waktu tunggu + stok pengaman",
+      steps=[("Rumus: pemakaian x waktu tunggu + stok pengaman", 'k'), ("Pemakaian selama tunggu: 15 x 2 = 30 rim", 'n'),
+             ("Tambah stok pengaman: 30 + 10 = 40 rim", 'n'), ("Jebakan: 30 rim (lupa stok pengaman)", 'r'),
+             ("Jebakan: 15 + 10 = 25 (lupa waktu tunggu)", 'r')], res="40 rim"),
+ dict(cat="Penjadwalan Rapat",
+      q="Rapat 1 jam harus dihadiri tiga pejabat. Waktu luang: Pak Anton 09.00-12.00 dan 14.00-16.00; Bu Rina 10.00-11.30 "
+        "dan 13.00-15.00; Pak Dedi 08.00-10.30 dan 14.00-17.00. Waktu rapat yang memungkinkan adalah ...",
+      n_soal="Rapat satu jam harus dihadiri tiga pejabat. Waktu luang Pak Anton pukul sembilan sampai dua belas, dan pukul empat belas sampai enam belas. "
+             "Bu Rina pukul sepuluh sampai sebelas tiga puluh, dan pukul tiga belas sampai lima belas. Pak Dedi pukul delapan sampai sepuluh tiga puluh, "
+             "dan pukul empat belas sampai tujuh belas. Waktu rapat yang memungkinkan adalah?",
+      opts=["09.00-10.00", "10.00-11.00", "13.00-14.00", "14.00-15.00", "14.30-15.30"],
+      ans=3, trik="Cari irisan waktu ketiganya",
+      steps=[("Pagi: irisan ketiganya hanya 10.00-10.30", 'n'), ("30 menit » tidak cukup untuk rapat 1 jam", 'r'),
+             ("Siang: Anton & Rina sama-sama luang 14.00-15.00", 'k'), ("Dedi luang 14.00-17.00 » ikut cocok", 'n'),
+             ("Jebakan 14.30-15.30: Rina selesai 15.00", 'r')], res="14.00-15.00"),
+ dict(cat="Kerahasiaan Data",
+      q="Rekan dari bagian lain meminta Anda mengirimkan daftar NIK dan alamat rumah seluruh pegawai lewat WhatsApp pribadi, "
+        "katanya untuk membuat undangan acara kantor. Sikap Anda ...",
+      opts=["Mengirim langsung karena sesama pegawai", "Mengirim, tetapi meminta ia tidak menyebarkannya",
+            "Menolak sopan, minta permintaan resmi lewat atasan dan kirim hanya data yang perlu", "Menolak dan melaporkannya sebagai pelanggaran",
+            "Mengirim sebagian data saja agar tidak terlalu banyak"],
+      ans=2, scores=[1, 2, 5, 3, 2], trik="Data pribadi = lewat jalur resmi",
+      steps=[("NIK & alamat = data pribadi yang dilindungi", 'k'), ("Kirim via WA pribadi » rawan bocor", 'r'),
+             ("Undangan tidak butuh NIK » data berlebihan", 'n'), ("Menolak tetap sopan, tidak menuduh", 'n'),
+             ("Arahkan ke permintaan resmi via atasan", 'n')], res="Lewat jalur resmi"),
+ dict(cat="Kearsipan Elektronik",
+      q="Aplikasi umum bidang kearsipan dinamis yang dikembangkan ANRI untuk mendukung pengelolaan naskah dinas dan arsip "
+        "secara elektronik di instansi pemerintah dikenal dengan nama ...",
+      n_soal="Aplikasi umum bidang kearsipan dinamis yang dikembangkan A N R I, untuk mendukung pengelolaan naskah dinas dan arsip "
+             "secara elektronik di instansi pemerintah, dikenal dengan nama apa?",
+      opts=["SIASN", "SRIKANDI", "SIPD", "e-Kinerja", "LAPOR!"],
+      ans=1, trik="Kearsipan dinamis + ANRI = SRIKANDI",
+      steps=[("Kata kunci: kearsipan dinamis, ANRI", 'k'), ("SIASN » data kepegawaian (BKN)", 'r'),
+             ("SIPD » perencanaan & keuangan daerah", 'n'), ("LAPOR! » pengaduan masyarakat", 'n'),
+             ("Naskah dinas & arsip elektronik = SRIKANDI", 'n')], res="SRIKANDI"),
+ dict(cat="Disposisi Pimpinan",
+      q="Sebuah surat undangan rapat koordinasi sudah didisposisikan pimpinan kepada Kasubbag Umum. Kepala unit lain "
+        "meminta Anda menyerahkan surat aslinya kepadanya karena merasa lebih berkepentingan. Sikap Anda ...",
+      opts=["Menyerahkan surat asli karena jabatannya lebih tinggi", "Membuat salinan dan menyerahkan diam-diam",
+            "Menjelaskan surat sudah didisposisikan, dan menyarankan berkoordinasi dengan pimpinan", "Menolak dan mengabaikan permintaannya",
+            "Menyerahkan ke keduanya secara bergantian"],
+      ans=2, scores=[1, 2, 5, 3, 2], trik="Disposisi pimpinan = pegangan",
+      steps=[("Disposisi = perintah resmi alur surat", 'k'), ("Ikut permintaan lain » menyalahi disposisi", 'r'),
+             ("Salinan diam-diam » tidak transparan", 'r'), ("Jelaskan dengan sopan dasar disposisinya", 'n'),
+             ("Arahkan koordinasi ke pimpinan pemberi disposisi", 'n')], res="Ikuti disposisi"),
+    ])
