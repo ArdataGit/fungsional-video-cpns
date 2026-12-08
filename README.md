@@ -75,3 +75,10 @@ Input dari Ardi: **topik formasi + platform** (`short` = 9:16, 1 soal; `yt` = 16
 - Durasi: short ±1,5-2 menit; YouTube ±70 dtk/soal dengan VO, jadi 9-11 soal untuk >= 10,5 menit (kurang dari itu ditolak).
 - Caption wajib dua versi seperti seri lain; YouTube panjang: judul <=100 karakter + deskripsi + chapter + hashtag, diunggah sebagai video biasa (bukan #Shorts).
 - Catat formasi + topik soal yang sudah dibuat di `IDEAS_USED.md` dengan awalan "FORMASI:" agar tidak dobel.
+
+## Seri INFO REKRUTMEN + LATIHAN SOAL (non-CPNS, mis. BLUD rumah sakit) — `work/formasi/blud.py`
+Video YouTube 16:9 gaya berita + latihan soal, untuk rekrutmen di luar SSCASN (pegawai BLUD, rumah sakit daerah, dsb.). Gaya visual sama dengan seri formasi.
+- Isi `work/formasi/cfgs_blud.py` -> `B['nama']`: `label`, `badge`, `adegan` (kind `open` | `list` | `table` | `stat`, tiap adegan punya `vo`), `soals` (format seri formasi), `n_tutup`, `cta_*`, `sumber`. Contoh: `blud_rsud_kawali_yt_20261208`.
+- VO voice Nara: `aud/<nama>_a1.._aN.mp3` (adegan info), `_q1.._qN.mp3` (teks soal saja), `_tutup.mp3`.
+- `cd /home/claude/work/formasi && python3 blud.py info|stills|all <nama>` -> `<nama>/<nama>.mp4` + `chapters.txt`. Minimal 10,5 menit.
+- Label JANGAN pakai "Soal CPNS"; CTA tetap fungsional.id tanpa harga. Catat di `IDEAS_USED.md` dengan awalan "INFO+SOAL:".
