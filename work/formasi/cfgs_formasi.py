@@ -648,3 +648,139 @@ F['subbag_tu_yt_20261208'] = dict(
              ("Laporan bulanan: masih 3 hari", 'n'), ("Bantu arsip: tidak mendesak", 'r'),
              ("Bergantian » paparan berisiko terlambat", 'r')], res="Bahan paparan dulu"),
     ])
+
+# 8 Des 2026 - YouTube: Dokter Spesialis Kedokteran Jiwa / Psikiatri
+F['dokter_spkj_yt_20261208'] = dict(
+    platform='yt', formasi="Dokter Ahli Pertama - Dokter Spesialis Kedokteran Jiwa (Psikiatri)", singkat="Dokter Spesialis Kedokteran Jiwa",
+    info=dict(pendidikan="Dokter Spesialis Kedokteran Jiwa (Sp.KJ) / Psikiatri",
+              instansi="RS Jiwa, RSUD, RS vertikal & instansi pemerintah lain",
+              tugas=["Diagnosis & terapi gangguan jiwa", "Kegawatdaruratan psikiatri",
+                     "Konsultasi & rujukan antar-spesialis", "Rehabilitasi & kesehatan jiwa masyarakat"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Dokter Ahli Pertama, Dokter Spesialis Kedokteran Jiwa atau Psikiatri. "
+           "Formasi ini untuk lulusan pendidikan dokter spesialis kedokteran jiwa, dan ditempatkan di rumah sakit jiwa, R S U D, rumah sakit vertikal, maupun instansi pemerintah lain. "
+           "Tugasnya mendiagnosis dan menerapi gangguan jiwa, menangani kegawatdaruratan psikiatri, memberi konsultasi antar-spesialis, sampai rehabilitasi dan kesehatan jiwa masyarakat. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Dokter Spesialis Kedokteran Jiwa, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Diagnosis Psikotik",
+      q="Laki-laki 24 tahun dibawa keluarga karena 3 minggu terakhir mendengar suara yang mengomentari perbuatannya dan yakin "
+        "pikirannya disiarkan ke orang lain. Tidak ada gejala afektif menonjol, riwayat zat, atau penyakit organik. Diagnosis paling tepat (PPDGJ-III) ...",
+      n_soal="Laki-laki dua puluh empat tahun dibawa keluarga karena tiga minggu terakhir mendengar suara yang mengomentari perbuatannya, "
+             "dan yakin pikirannya disiarkan ke orang lain. Tidak ada gejala afektif menonjol, riwayat zat, atau penyakit organik. "
+             "Diagnosis paling tepat menurut P P D G J tiga adalah?",
+      opts=["Skizofrenia paranoid", "Gangguan psikotik lir-skizofrenia akut", "Gangguan waham menetap",
+            "Gangguan skizoafektif", "Episode manik dengan gejala psikotik"],
+      ans=1, trik="Gejala skizofrenia < 1 bulan = F23",
+      steps=[("Gejala khas skizofrenia: halusinasi komentar, broadcasting", 'n'), ("Skizofrenia butuh durasi minimal 1 bulan", 'k'),
+             ("Baru 3 minggu » belum memenuhi skizofrenia", 'r'), ("Tanpa gejala afektif » bukan skizoafektif/manik", 'n'),
+             ("Diagnosis: psikotik lir-skizofrenia akut (F23.2)", 'n')], res="Lir-skizofrenia akut"),
+ dict(cat="Kegawatdaruratan Psikiatri",
+      q="Pasien skizofrenia hari ke-3 mendapat injeksi haloperidol. Kini demam 40 derajat C, kaku seperti pipa besi, berkeringat, "
+        "tekanan darah labil, kesadaran menurun, dan CK sangat tinggi. Tindakan paling tepat ...",
+      n_soal="Pasien skizofrenia hari ketiga mendapat injeksi haloperidol. Kini demam empat puluh derajat, kaku seperti pipa besi, berkeringat, "
+             "tekanan darah labil, kesadaran menurun, dan C K sangat tinggi. Tindakan paling tepat adalah?",
+      opts=["Menaikkan dosis haloperidol untuk mengatasi agitasi", "Memberi triheksifenidil dan melanjutkan haloperidol",
+            "Menghentikan antipsikotik, terapi suportif intensif, pertimbangkan dantrolen", "Mengganti dengan antipsikotik depot",
+            "Memberi antipiretik saja lalu observasi di bangsal"],
+      ans=2, trik="Demam + kaku + CK tinggi = NMS",
+      steps=[("Demam, rigiditas, otonom labil, CK naik", 'k'), ("Gambaran: Neuroleptic Malignant Syndrome", 'n'),
+             ("Menaikkan/mengganti antipsikotik » memperberat", 'r'), ("Triheksifenidil untuk EPS, bukan NMS", 'r'),
+             ("Stop antipsikotik + suportif + dantrolen/bromokriptin", 'n')], res="Stop antipsikotik"),
+ dict(cat="Psikofarmaka",
+      q="Pasien bipolar stabil dengan litium selama 1 tahun. Dua minggu lalu dokter lain menambahkan hidroklorotiazid untuk hipertensi. "
+        "Kini ia muntah, tremor kasar, bicara pelo, dan jalan sempoyongan. Penyebab paling mungkin ...",
+      n_soal="Pasien bipolar stabil dengan litium selama satu tahun. Dua minggu lalu dokter lain menambahkan hidroklorotiazid untuk hipertensi. "
+             "Kini ia muntah, tremor kasar, bicara pelo, dan jalan sempoyongan. Penyebab paling mungkin adalah?",
+      opts=["Kekambuhan episode manik", "Efek samping hidroklorotiazid berupa hipokalemia saja",
+            "Intoksikasi litium akibat interaksi dengan tiazid", "Sindrom serotonin", "Stroke akibat hipertensi"],
+      ans=2, trik="Tiazid menahan litium di tubuh",
+      steps=[("Muntah, tremor kasar, ataksia, disartria", 'k'), ("Tanda klasik intoksikasi litium", 'n'),
+             ("Tiazid kurangi ekskresi litium » kadar naik", 'n'), ("Sindrom serotonin butuh obat serotonergik", 'r'),
+             ("Cek kadar litium, stop litium & tiazid", 'n')], res="Intoksikasi litium"),
+ dict(cat="Skizofrenia Resisten",
+      q="Pasien skizofrenia tidak membaik setelah dua antipsikotik berbeda dengan dosis dan durasi adekuat serta kepatuhan baik. "
+        "Dokter memulai klozapin. Pemeriksaan yang wajib dipantau berkala adalah ...",
+      opts=["Kadar prolaktin", "Fungsi tiroid", "Hitung leukosit / neutrofil absolut", "Kadar elektrolit urin", "EEG setiap minggu"],
+      ans=2, trik="Klozapin = waspada agranulositosis",
+      steps=[("Resisten: gagal 2 antipsikotik adekuat", 'n'), ("Pilihan obat: klozapin", 'n'),
+             ("Efek samping fatal: agranulositosis", 'k'), ("Prolaktin » lebih relevan untuk risperidon", 'r'),
+             ("Pantau hitung leukosit/ANC berkala", 'n')], res="Leukosit / ANC"),
+ dict(cat="Psikiatri Konsultasi-Liaison",
+      q="Anda dikonsulkan dari bangsal bedah: pasien 72 tahun hari ke-2 pascaoperasi tiba-tiba gelisah, sulit memusatkan perhatian, "
+        "disorientasi, dan gejalanya naik-turun sepanjang hari. Sebelum operasi kognitifnya baik. Langkah utama ...",
+      n_soal="Anda dikonsulkan dari bangsal bedah. Pasien tujuh puluh dua tahun, hari kedua pascaoperasi, tiba-tiba gelisah, sulit memusatkan perhatian, "
+             "disorientasi, dan gejalanya naik-turun sepanjang hari. Sebelum operasi kognitifnya baik. Langkah utama adalah?",
+      opts=["Mendiagnosis demensia dan memberi donepezil", "Mencari dan mengatasi penyebab dasar delirium",
+            "Memberi benzodiazepin dosis tinggi agar tenang", "Mengikat pasien sepanjang hari",
+            "Memulangkan pasien agar pulih di rumah"],
+      ans=1, trik="Akut + fluktuatif + atensi = delirium",
+      steps=[("Onset akut, fluktuatif, gangguan atensi", 'k'), ("Diagnosis: delirium pascaoperasi", 'n'),
+             ("Demensia » onset perlahan, tidak fluktuatif", 'r'), ("Benzodiazepin dapat memperburuk delirium lansia", 'r'),
+             ("Kunci: cari & atasi penyebab (infeksi, obat, elektrolit)", 'n')], res="Atasi penyebab dasar"),
+ dict(cat="Skrining Depresi",
+      q="Skor PHQ-9 seorang pasien: 3, 2, 2, 3, 1, 2, 2, 1, 1. Berdasarkan interpretasi PHQ-9, derajat gejala depresinya adalah ...",
+      n_soal="Skor P H Q sembilan seorang pasien adalah tiga, dua, dua, tiga, satu, dua, dua, satu, satu. "
+             "Berdasarkan interpretasi P H Q sembilan, derajat gejala depresinya adalah?",
+      opts=["Minimal", "Ringan", "Sedang", "Sedang-berat", "Berat"],
+      ans=3, trik="Jumlahkan, lalu cocokkan rentang",
+      steps=[("Jumlah: 3+2+2+3+1+2+2+1+1 = 17", 'k'), ("0-4 minimal, 5-9 ringan, 10-14 sedang", 'n'),
+             ("15-19 sedang-berat, 20-27 berat", 'n'), ("Jebakan: salah jumlah » pilih 'sedang'", 'r'),
+             ("Skor 17 » sedang-berat", 'n')], res="Sedang-berat"),
+ dict(cat="Gangguan Penggunaan Alkohol",
+      q="Pasien rawat inap hari ke-3 yang sebelumnya minum alkohol setiap hari menjadi gelisah, tremor, takikardia, berkeringat, "
+        "melihat serangga di dinding, dan disorientasi. Terapi farmakologis lini pertama ...",
+      n_soal="Pasien rawat inap hari ketiga, yang sebelumnya minum alkohol setiap hari, menjadi gelisah, tremor, takikardia, berkeringat, "
+             "melihat serangga di dinding, dan disorientasi. Terapi farmakologis lini pertama adalah?",
+      opts=["Haloperidol dosis tinggi saja", "Benzodiazepin (mis. diazepam) disertai tiamin", "Naltrekson",
+            "Disulfiram", "Fluoksetin"],
+      ans=1, trik="Withdrawal alkohol = benzodiazepin",
+      steps=[("Henti alkohol + otonom + halusinasi + disorientasi", 'k'), ("Gambaran: delirium tremens", 'n'),
+             ("Benzodiazepin = lini pertama", 'n'), ("Tiamin cegah ensefalopati Wernicke", 'n'),
+             ("Naltrekson/disulfiram » terapi rumatan, bukan akut", 'r')], res="Benzodiazepin + tiamin"),
+ dict(cat="Etika & Rekam Medis",
+      q="Seseorang yang mengaku penyidik menelepon dan meminta Anda mengirim hasil pemeriksaan kejiwaan seorang pasien lewat WhatsApp "
+        "untuk keperluan perkara. Sikap Anda ...",
+      opts=["Mengirim karena untuk kepentingan hukum", "Mengirim ringkasan singkat saja",
+            "Menolak sopan, meminta permintaan tertulis resmi sesuai prosedur RS", "Menutup telepon tanpa penjelasan",
+            "Meminta perawat yang mengirimkannya"],
+      ans=2, scores=[1, 2, 5, 3, 1], trik="Rahasia medis = jalur resmi tertulis",
+      steps=[("Rekam medis & hasil periksa = rahasia kedokteran", 'k'), ("Identitas penelepon belum terverifikasi", 'n'),
+             ("Kirim via WA » berisiko bocor & melanggar", 'r'), ("Membuka rahasia untuk hukum perlu permintaan resmi", 'n'),
+             ("Arahkan ke surat resmi & prosedur RS", 'n')], res="Minta surat resmi"),
+ dict(cat="Terapi Depresi",
+      q="Pasien depresi mulai fluoksetin 20 mg. Seminggu kemudian ia kontrol dan berkata obatnya tidak bekerja karena masih sedih, "
+        "tanpa efek samping berarti dan tanpa pikiran menyakiti diri. Tindakan paling tepat ...",
+      n_soal="Pasien depresi mulai fluoksetin dua puluh miligram. Seminggu kemudian ia kontrol dan berkata obatnya tidak bekerja karena masih sedih, "
+             "tanpa efek samping berarti dan tanpa pikiran menyakiti diri. Tindakan paling tepat adalah?",
+      opts=["Menghentikan fluoksetin dan ganti golongan lain", "Menambah antipsikotik",
+            "Edukasi bahwa efek antidepresan butuh 2-4 minggu, lanjutkan dosis", "Menggandakan dosis setiap hari",
+            "Merujuk untuk terapi elektrokonvulsif"],
+      ans=2, trik="Antidepresan: sabar 2-4 minggu",
+      steps=[("Baru 1 minggu terapi", 'k'), ("Respons SSRI umumnya mulai 2-4 minggu", 'n'),
+             ("Ganti obat sekarang » terlalu dini", 'r'), ("Tanpa efek samping & tanpa risiko akut", 'n'),
+             ("Edukasi, lanjutkan, evaluasi berkala", 'n')], res="Edukasi & lanjutkan"),
+ dict(cat="Gangguan Cemas",
+      q="Perempuan 28 tahun berulang kali tiba-tiba berdebar, sesak, gemetar, dan takut mati; serangan memuncak dalam beberapa menit. "
+        "EKG dan laboratorium normal. Sebulan terakhir ia takut serangan datang lagi. Diagnosis dan terapi jangka panjang ...",
+      n_soal="Perempuan dua puluh delapan tahun berulang kali tiba-tiba berdebar, sesak, gemetar, dan takut mati. Serangan memuncak dalam beberapa menit. "
+             "E K G dan laboratorium normal. Sebulan terakhir ia takut serangan datang lagi. Diagnosis dan terapi jangka panjang yang tepat adalah?",
+      opts=["Gangguan cemas menyeluruh; benzodiazepin jangka panjang", "Gangguan panik; SSRI dan terapi kognitif perilaku",
+            "Fobia sosial; beta bloker saat tampil", "Gangguan somatisasi; rujuk kardiologi", "Gangguan panik; alprazolam seumur hidup"],
+      ans=1, trik="Serangan mendadak berulang = panik",
+      steps=[("Serangan mendadak, puncak dalam menit, berulang", 'k'), ("Organik disingkirkan, ada cemas antisipatif", 'n'),
+             ("Diagnosis: gangguan panik", 'n'), ("Benzodiazepin jangka panjang » risiko ketergantungan", 'r'),
+             ("Lini pertama: SSRI + CBT", 'n')], res="Panik; SSRI + CBT"),
+ dict(cat="Kesehatan Jiwa Masyarakat",
+      q="Saat kunjungan bersama puskesmas, Anda menemukan pasien skizofrenia yang dipasung keluarganya selama 2 tahun karena "
+        "pernah mengamuk. Keluarga takut ia kambuh bila dilepas. Langkah paling tepat ...",
+      n_soal="Saat kunjungan bersama puskesmas, Anda menemukan pasien skizofrenia yang dipasung keluarganya selama dua tahun karena "
+             "pernah mengamuk. Keluarga takut ia kambuh bila dilepas. Langkah paling tepat adalah?",
+      opts=["Membiarkan pasung karena keputusan keluarga", "Langsung melepas pasung tanpa rencana lanjutan",
+            "Edukasi keluarga, lepas pasung terencana, terapi & tindak lanjut bersama puskesmas", "Melaporkan keluarga ke polisi",
+            "Memberi obat tanpa melepas pasung"],
+      ans=2, scores=[1, 3, 5, 2, 2], trik="Bebas pasung + terapi + dukungan keluarga",
+      steps=[("Pasung melanggar hak & memperburuk kondisi", 'k'), ("Membiarkan/obat saja » pasung berlanjut", 'r'),
+             ("Lepas tanpa rencana » risiko kambuh & dipasung lagi", 'r'), ("Edukasi keluarga + terapi + rawat bila perlu", 'n'),
+             ("Tindak lanjut berkala bersama puskesmas", 'n')], res="Lepas pasung terencana"),
+    ])
