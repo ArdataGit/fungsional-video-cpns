@@ -524,3 +524,127 @@ F['pengadm_perkantoran_yt_20261207'] = dict(
              ("Salinan diam-diam » tidak transparan", 'r'), ("Jelaskan dengan sopan dasar disposisinya", 'n'),
              ("Arahkan koordinasi ke pimpinan pemberi disposisi", 'n')], res="Ikuti disposisi"),
     ])
+
+# 8 Des 2026 - YouTube: Formasi Subbagian Tata Usaha (TU)
+F['subbag_tu_yt_20261208'] = dict(
+    platform='yt', formasi="Subbagian Tata Usaha (TU)", singkat="Subbagian TU",
+    info=dict(pendidikan="SLTA s.d. S1 sesuai jabatan (mis. Penata Layanan Operasional, Pengolah Data)",
+              instansi="Subbag TU di Kanwil, UPT, sekolah & satker instansi pusat/daerah",
+              tugas=["Persuratan & tata naskah dinas", "Administrasi kepegawaian (cuti, kenaikan pangkat)",
+                     "Keuangan, perjalanan dinas & BMN", "Urusan rumah tangga kantor & rapat"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S untuk formasi di Subbagian Tata Usaha. "
+           "Formasi di Subbag T U ada di kantor wilayah, unit pelaksana teknis, sekolah, dan satuan kerja instansi pusat maupun daerah, "
+           "dengan jabatan seperti Penata Layanan Operasional atau Pengolah Data, untuk lulusan S M A sampai S1 sesuai jabatannya. "
+           "Tugasnya mengurus persuratan, kepegawaian, keuangan dan perjalanan dinas, barang milik negara, sampai urusan rumah tangga kantor. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Subbagian Tata Usaha, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Administrasi Cuti",
+      q="Dewi, CPNS yang baru 8 bulan bekerja, mengajukan cuti tahunan 5 hari untuk liburan keluarga. Sebagai petugas "
+        "Subbag TU yang memverifikasi berkas, sikap Anda ...",
+      opts=["Memproses karena hak cuti tahunan 12 hari", "Memproses tetapi dikurangi menjadi 3 hari",
+            "Menjelaskan bahwa ia belum berhak karena belum 1 tahun bekerja", "Menolak tanpa memberi penjelasan",
+            "Menyarankan ia tidak masuk saja tanpa surat"],
+      ans=2, scores=[2, 1, 5, 3, 1], trik="Cuti tahunan: minimal 1 tahun bekerja",
+      steps=[("Syarat cuti tahunan: kerja min 1 tahun terus-menerus", 'k'), ("Dewi baru 8 bulan » belum berhak", 'n'),
+             ("Jebakan: hak 12 hari berlaku untuk semua", 'r'), ("Tidak masuk tanpa surat » pelanggaran disiplin", 'r'),
+             ("Tolak dengan penjelasan aturan yang jelas", 'n')], res="Jelaskan belum berhak"),
+ dict(cat="Hitungan Cuti",
+      q="Tahun lalu Pak Hadi hanya memakai 4 hari dari hak cuti tahunannya. Menurut PP 11 Tahun 2017, jumlah cuti tahunan "
+        "paling banyak yang dapat ia ambil tahun ini adalah ...",
+      n_soal="Tahun lalu Pak Hadi hanya memakai empat hari dari hak cuti tahunannya. Menurut P P sebelas tahun dua ribu tujuh belas, "
+             "jumlah cuti tahunan paling banyak yang dapat ia ambil tahun ini adalah?",
+      opts=["20 hari kerja", "18 hari kerja", "12 hari kerja", "24 hari kerja", "16 hari kerja"],
+      ans=1, trik="Sisa dibawa maksimal 6 hari",
+      steps=[("Hak cuti tahunan = 12 hari kerja", 'n'), ("Sisa tahun lalu = 12 - 4 = 8 hari", 'n'),
+             ("Aturan: total tahun ini paling lama 18 hari", 'k'), ("Jebakan: 12 + 8 = 20 hari", 'r'),
+             ("24 hari » jika 2 tahun berturut tak diambil", 'r')], res="18 hari kerja"),
+ dict(cat="Tata Naskah Dinas",
+      q="Kepala Subbag TU hendak menyampaikan laporan pemakaian anggaran kepada Kepala Kantor di instansi yang sama. "
+        "Jenis naskah dinas yang paling tepat digunakan adalah ...",
+      opts=["Nota dinas", "Surat dinas", "Surat edaran", "Surat keputusan", "Pengumuman"],
+      ans=0, trik="Internal satu instansi = nota dinas",
+      steps=[("Kata kunci: komunikasi di INSTANSI YANG SAMA", 'k'), ("Nota dinas » antarpejabat internal", 'n'),
+             ("Surat dinas » umumnya ke pihak luar instansi", 'r'), ("Surat edaran/pengumuman » untuk banyak pihak", 'n'),
+             ("Surat keputusan » menetapkan kebijakan", 'r')], res="Nota dinas"),
+ dict(cat="Surat Keluar",
+      q="Pimpinan menanyakan bukti bahwa surat undangan rapat sudah benar-benar diterima oleh dinas lain. Dokumen yang "
+        "Anda tunjukkan adalah ...",
+      opts=["Buku agenda surat masuk", "Lembar disposisi", "Kartu kendali surat masuk", "Buku ekspedisi yang ditandatangani penerima",
+            "Arsip konsep surat"],
+      ans=3, trik="Bukti terima surat keluar = ekspedisi",
+      steps=[("Kata kunci: bukti surat KELUAR sudah diterima", 'k'), ("Agenda & kartu kendali masuk » surat masuk", 'r'),
+             ("Disposisi » instruksi pimpinan", 'r'), ("Ekspedisi » ada paraf/tanda tangan penerima", 'n'),
+             ("Jawaban: buku ekspedisi", 'n')], res="Buku ekspedisi"),
+ dict(cat="Hitungan Anggaran",
+      q="Pagu belanja barang Subbag TU tahun ini Rp400 juta. Hingga akhir November realisasinya Rp340 juta. "
+        "Persentase anggaran yang BELUM terserap adalah ...",
+      n_soal="Pagu belanja barang Subbag T U tahun ini empat ratus juta rupiah. Hingga akhir November realisasinya tiga ratus empat puluh juta rupiah. "
+             "Persentase anggaran yang belum terserap adalah?",
+      opts=["85%", "60%", "17,6%", "6%", "15%"],
+      ans=4, trik="Sisa dibagi PAGU",
+      steps=[("Sisa = 400 - 340 = Rp60 juta", 'n'), ("Bagi dengan pagu: 60 : 400", 'k'),
+             ("60 : 400 = 0,15 = 15%", 'n'), ("Jebakan: 85% itu realisasi", 'r'),
+             ("Jebakan: 60 : 340 = 17,6% (pembagi salah)", 'r')], res="15%"),
+ dict(cat="Perjalanan Dinas",
+      q="Pegawai dinas luar kota 3 hari 2 malam. Uang harian Rp430.000/hari, hotel Rp600.000/malam, dan tiket pulang-pergi "
+        "Rp1.200.000. Total biaya perjalanan dinasnya adalah ...",
+      n_soal="Seorang pegawai dinas luar kota tiga hari dua malam. Uang harian empat ratus tiga puluh ribu rupiah per hari, hotel enam ratus ribu rupiah per malam, "
+             "dan tiket pulang pergi satu juta dua ratus ribu rupiah. Total biaya perjalanan dinasnya adalah?",
+      opts=["Rp4.290.000", "Rp3.690.000", "Rp3.290.000", "Rp2.490.000", "Rp3.260.000"],
+      ans=1, trik="Hotel dihitung per MALAM",
+      steps=[("Uang harian = 3 x 430.000 = 1.290.000", 'n'), ("Hotel = 2 malam x 600.000 = 1.200.000", 'k'),
+             ("Tiket PP = 1.200.000", 'n'), ("Total = Rp3.690.000", 'n'),
+             ("Jebakan: hotel 3 malam » Rp4.290.000", 'r')], res="Rp3.690.000"),
+ dict(cat="Barang Milik Negara",
+      q="Saat inventarisasi, Anda menemukan beberapa laptop kantor rusak berat dan tidak dapat diperbaiki lagi. "
+        "Tindakan yang paling tepat adalah ...",
+      opts=["Membuangnya ke tempat sampah", "Membagikan kepada pegawai yang mau", "Menjualnya sendiri lalu uangnya untuk kas kantor",
+            "Menyimpan di gudang tanpa dicatat", "Mencatat kondisinya dan mengusulkan penghapusan BMN sesuai prosedur"],
+      ans=4, scores=[1, 1, 2, 3, 5], trik="BMN rusak: catat lalu usulkan hapus",
+      steps=[("Laptop kantor = Barang Milik Negara", 'k'), ("Dibuang/dibagi » BMN hilang tanpa dasar", 'r'),
+             ("Dijual sendiri » melanggar pengelolaan BMN", 'r'), ("Disimpan tanpa catat » data BMN tidak akurat", 'n'),
+             ("Catat kondisi + usulkan penghapusan", 'n')], res="Usulkan penghapusan BMN"),
+ dict(cat="Notulen Rapat",
+      q="Setelah rapat, seorang peserta meminta Anda sebagai notulis mengubah salah satu keputusan dalam notulen agar sesuai "
+        "keinginannya, padahal keputusan itu sudah disepakati forum. Sikap Anda ...",
+      opts=["Mengubahnya karena ia pejabat senior", "Menghapus keputusan itu dari notulen",
+            "Menolak sopan dan menyarankan ia menyampaikannya ke pimpinan rapat", "Mengubah lalu meminta maaf ke peserta lain",
+            "Membiarkan dan tidak membagikan notulen"],
+      ans=2, scores=[1, 1, 5, 2, 2], trik="Notulen = catatan apa adanya",
+      steps=[("Notulen mencatat keputusan forum, apa adanya", 'k'), ("Mengubah/menghapus » manipulasi dokumen", 'r'),
+             ("Tidak dibagikan » tindak lanjut terhambat", 'r'), ("Perubahan hanya lewat pimpinan rapat", 'n'),
+             ("Tolak sopan + arahkan ke pimpinan rapat", 'n')], res="Arahkan ke pimpinan rapat"),
+ dict(cat="Disiplin Pegawai",
+      q="Pagi hari, rekan satu ruangan mengirim pesan meminta Anda mengisikan presensi elektroniknya karena ia masih "
+        "di jalan dan akan terlambat. Sikap Anda ...",
+      opts=["Menolak dan menyarankan ia mengikuti prosedur keterlambatan", "Mengisikan karena hanya sekali",
+            "Mengisikan asal ia mentraktir makan siang", "Melaporkannya ke pimpinan tanpa membalas pesannya",
+            "Mengabaikan pesan tersebut"],
+      ans=0, scores=[5, 1, 1, 3, 2], trik="Presensi = data pribadi, tidak boleh dititip",
+      steps=[("Titip presensi = memalsukan data kehadiran", 'k'), ("Sekali pun tetap pelanggaran disiplin", 'r'),
+             ("Imbalan » menambah unsur gratifikasi", 'r'), ("Lapor tanpa komunikasi » kurang bijak", 'n'),
+             ("Tolak + arahkan ke prosedur terlambat", 'n')], res="Tolak & arahkan prosedur"),
+ dict(cat="Kenaikan Pangkat",
+      q="Sinta menduduki pangkat Penata Muda (III/a) terhitung mulai 1 April 2023. Jika memenuhi syarat kinerja, kenaikan pangkat "
+        "reguler berikutnya paling cepat terhitung mulai ...",
+      n_soal="Sinta menduduki pangkat Penata Muda, golongan tiga A, terhitung mulai satu April dua ribu dua puluh tiga. Jika memenuhi syarat kinerja, "
+             "kenaikan pangkat reguler berikutnya paling cepat terhitung mulai tanggal berapa?",
+      opts=["1 April 2025", "1 Oktober 2026", "1 April 2026", "1 April 2027", "1 Oktober 2027"],
+      ans=3, trik="Reguler: minimal 4 tahun dalam pangkat",
+      steps=[("Kenaikan pangkat reguler: min 4 tahun", 'k'), ("TMT awal: 1 April 2023", 'n'),
+             ("1 April 2023 + 4 tahun = 1 April 2027", 'n'), ("Periode kenaikan: April & Oktober", 'n'),
+             ("Jebakan: 2 atau 3 tahun » belum cukup", 'r')], res="1 April 2027"),
+ dict(cat="Prioritas Pekerjaan",
+      q="Pukul 09.00 Anda menerima tiga tugas: bahan paparan pimpinan untuk rapat pukul 10.00, laporan bulanan dengan "
+        "tenggat tiga hari lagi, dan permintaan rekan untuk membantu merapikan arsip. Yang Anda kerjakan lebih dulu ...",
+      n_soal="Pukul sembilan pagi Anda menerima tiga tugas: bahan paparan pimpinan untuk rapat pukul sepuluh, laporan bulanan dengan "
+             "tenggat tiga hari lagi, dan permintaan rekan untuk membantu merapikan arsip. Yang Anda kerjakan lebih dulu adalah?",
+      opts=["Bahan paparan rapat pukul 10.00", "Laporan bulanan agar cepat selesai", "Membantu rekan merapikan arsip",
+            "Mengerjakan ketiganya bergantian", "Menunggu arahan tertulis pimpinan"],
+      ans=0, scores=[5, 3, 2, 2, 1], trik="Paling mendesak + penting dulu",
+      steps=[("Bandingkan tenggat & dampak tiap tugas", 'k'), ("Paparan: 1 jam lagi, untuk pimpinan", 'n'),
+             ("Laporan bulanan: masih 3 hari", 'n'), ("Bantu arsip: tidak mendesak", 'r'),
+             ("Bergantian » paparan berisiko terlambat", 'r')], res="Bahan paparan dulu"),
+    ])
