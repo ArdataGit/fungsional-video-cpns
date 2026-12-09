@@ -1061,3 +1061,32 @@ F['pengawas_jph_yt_20261209'] = dict(
              ("Jika terbukti » tindak lanjut sesuai aturan", 'n'), ("Menyita/mengumumkan tanpa cek » gegabah", 'r'),
              ("Mengabaikan aduan » tidak responsif", 'r')], res="Verifikasi di SIHALAL"),
     ])
+
+# 9 Des 2026 - Short: Petugas Lalu Lintas Barang Impor, Ekspor, dan Barang Kena Cukai (Bea Cukai)
+F['petugas_llb_bc_short_20261209'] = dict(
+    platform='short', formasi="Petugas Lalu Lintas Barang Impor, Ekspor & BKC", singkat="Petugas Lalu Lintas Bea Cukai",
+    info=dict(pendidikan="SMA/SMK sederajat (sebagian formasi khusus SMK Kimia)",
+              instansi="Kantor Bea Cukai di bandara, pelabuhan & perbatasan (DJBC)",
+              tugas=["Memeriksa barang impor, ekspor & bawaan penumpang", "Mengawasi peredaran barang kena cukai",
+                     "Mencegah penyelundupan & barang ilegal"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Petugas Lalu Lintas Barang Impor, Ekspor, dan Barang Kena Cukai di Bea Cukai. "
+           "Formasi ini terbuka untuk lulusan S M A dan S M K sederajat, dan ditempatkan di kantor Bea Cukai di bandara, pelabuhan, dan perbatasan. "
+           "Tugasnya memeriksa barang impor, ekspor, dan bawaan penumpang, mengawasi barang kena cukai, serta mencegah penyelundupan. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Petugas Lalu Lintas Bea Cukai lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Barang Bawaan Penumpang",
+        q="Seorang penumpang tiba dari luar negeri membawa barang pribadi senilai FOB USD 1.300. Pembebasan bea masuk USD 500 "
+          "per orang, tarif bea masuk 10%, kurs Rp16.000 per USD. Besar bea masuk yang harus dibayar adalah ...",
+        n_soal="Seorang penumpang tiba dari luar negeri membawa barang pribadi senilai F O B seribu tiga ratus dolar Amerika. "
+               "Pembebasan bea masuk lima ratus dolar per orang, tarif bea masuk sepuluh persen, dan kurs enam belas ribu rupiah per dolar. "
+               "Berapa besar bea masuk yang harus dibayar?",
+        opts=["Rp800.000", "Rp2.080.000", "Rp1.280.000", "Rp12.800.000", "Rp1.300.000"],
+        ans=2, trik="Kurangi USD 500 dulu, baru x 10%",
+        steps=[("Dasar: PMK 203/2017 jo. PMK 34/2025", 'n'),
+               ("Nilai pabean = USD 1.300 - USD 500 = USD 800", 'k'),
+               ("USD 800 x Rp16.000 = Rp12.800.000", 'n'),
+               ("Bea masuk 10% x Rp12.800.000 = Rp1.280.000", 'n'),
+               ("Jebakan: 10% x USD 1.300 penuh = Rp2.080.000", 'r')],
+        res="Rp1.280.000")],
+    yt="Soal CPNS Bea Cukai 2026-2027: Bawa Barang USD 1.300, Bayar Bea Masuk Berapa? #Shorts",
+    cap="", tags="#soalcpns #beacukai #cpnsbeacukai #cpnskemenkeu #cpns2026 #formasicpns #fungsionalid",
+)
