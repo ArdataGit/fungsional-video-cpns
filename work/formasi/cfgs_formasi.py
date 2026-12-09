@@ -784,3 +784,31 @@ F['dokter_spkj_yt_20261208'] = dict(
              ("Lepas tanpa rencana » risiko kambuh & dipasung lagi", 'r'), ("Edukasi keluarga + terapi + rawat bila perlu", 'n'),
              ("Tindak lanjut berkala bersama puskesmas", 'n')], res="Lepas pasung terencana"),
     ])
+
+# 9 Des 2026 - Short: Subbagian Tata Usaha (TU) - Plh vs Plt
+F['subbag_tu_short_20261209'] = dict(
+    platform='short', formasi="Subbagian Tata Usaha (TU)", singkat="Subbagian TU",
+    info=dict(pendidikan="SLTA s.d. S1 sesuai jabatan (mis. Penata Layanan Operasional)",
+              instansi="Subbag TU di Kanwil, UPT, sekolah & satker pusat/daerah",
+              tugas=["Persuratan & tata naskah dinas", "Administrasi kepegawaian",
+                     "Keuangan, perjalanan dinas & BMN"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Subbagian Tata Usaha. "
+           "Formasi ini ada di kantor wilayah, unit pelaksana teknis, sekolah, dan satuan kerja pusat maupun daerah, untuk lulusan S M A sampai S1 sesuai jabatannya. "
+           "Tugasnya mengurus persuratan, kepegawaian, keuangan, dan barang milik negara. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Subbagian Tata Usaha lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Tata Naskah Dinas",
+        q="Kepala Kantor menjalani cuti tahunan selama 6 hari kerja. Kepala Subbag TU ditunjuk untuk melaksanakan tugas rutinnya. "
+          "Surat dinas yang ditandatangani Kepala Subbag TU selama masa itu memakai sebutan ...",
+        n_soal="Kepala Kantor menjalani cuti tahunan selama enam hari kerja. Kepala Subbag T U ditunjuk untuk melaksanakan tugas rutinnya. "
+               "Surat dinas yang ditandatangani Kepala Subbag T U selama masa itu memakai sebutan apa?",
+        opts=["Plt. Kepala Kantor", "Plh. Kepala Kantor", "a.n. Kepala Kantor", "u.b. Kepala Kantor", "Pj. Kepala Kantor"],
+        ans=1, trik="Sementara = Plh, Tetap = Plt",
+        steps=[("Cuti 6 hari = pejabat berhalangan SEMENTARA", 'k'),
+               ("Plh (Pelaksana Harian) » berhalangan sementara", 'n'),
+               ("Plt » berhalangan TETAP (pensiun, wafat, kosong)", 'r'),
+               ("a.n./u.b. » pelimpahan saat pimpinan tetap bertugas", 'r'),
+               ("Dasar: UU 30/2014 & SE BKN 1/SE/I/2021", 'n')],
+        res="Plh. Kepala Kantor")],
+    yt="Soal CPNS Subbagian TU 2026-2027: Kepala Kantor Cuti, Pakai Plh atau Plt? #Shorts",
+    cap="", tags="#soalcpns #subbagiantu #tatausaha #cpns2026 #formasicpns #fungsionalid",
+)
