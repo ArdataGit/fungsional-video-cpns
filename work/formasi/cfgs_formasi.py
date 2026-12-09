@@ -1061,3 +1061,144 @@ F['pengawas_jph_yt_20261209'] = dict(
              ("Jika terbukti » tindak lanjut sesuai aturan", 'n'), ("Menyita/mengumumkan tanpa cek » gegabah", 'r'),
              ("Mengabaikan aduan » tidak responsif", 'r')], res="Verifikasi di SIHALAL"),
     ])
+
+# 9 Des 2026 - YouTube: Pengawas Jaminan Produk Halal (Kemenag) - Seri 2 (soal baru)
+F['pengawas_jph2_yt_20261209'] = dict(
+    platform='yt', formasi="Pengawas Jaminan Produk Halal", singkat="Pengawas JPH",
+    info=dict(pendidikan="S-1/D-IV sesuai kualifikasi pada pengumuman resmi",
+              instansi="Kementerian Agama (Kanwil & Kankemenag) - bidang Jaminan Produk Halal",
+              tugas=["Mengawasi kepatuhan pelaku usaha", "Membina & memantau penerapan JPH",
+                     "Memeriksa sertifikat & label halal", "Menindaklanjuti pengaduan masyarakat"]),
+    n_buka="Halo, Sahabat Fungsional! Ini seri kedua soal C P N S formasi Pengawas Jaminan Produk Halal di Kementerian Agama. "
+           "Formasi ini untuk lulusan S1 atau D4 sesuai kualifikasi di pengumuman resmi, dan ditempatkan di kantor wilayah serta kantor Kementerian Agama kabupaten kota. "
+           "Tugasnya mengawasi kepatuhan pelaku usaha, membina penerapan jaminan produk halal, memeriksa sertifikat dan label halal, serta menindaklanjuti pengaduan masyarakat. "
+           "Ada sebelas soal baru yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Pengawas Jaminan Produk Halal, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Penyelia Halal",
+      q="PT Sinar Rasa akan menunjuk seorang Penyelia Halal untuk mengawasi proses produk halal di pabriknya. Menurut UU "
+        "Jaminan Produk Halal, syarat yang wajib dipenuhi Penyelia Halal adalah ...",
+      n_soal="PT Sinar Rasa akan menunjuk seorang Penyelia Halal untuk mengawasi proses produk halal di pabriknya. Menurut U U "
+             "Jaminan Produk Halal, syarat yang wajib dipenuhi Penyelia Halal adalah?",
+      opts=["Bersertifikat auditor halal dari LPH", "Beragama Islam serta memahami syariat tentang kehalalan",
+            "Berpendidikan minimal S2 teknologi pangan", "Berstatus pegawai BPJPH", "Berpengalaman kerja minimal 10 tahun"],
+      ans=1, trik="Penyelia = di pelaku usaha; Auditor = di LPH",
+      steps=[("Penyelia Halal bekerja di pihak pelaku usaha", 'k'), ("Syarat: beragama Islam", 'n'),
+             ("Berwawasan luas & paham syariat kehalalan", 'n'), ("Jebakan: auditor halal » itu personel LPH", 'r'),
+             ("Jebakan: pegawai BPJPH » bukan pengawas internal", 'r')], res="Islam & paham syariat halal"),
+ dict(cat="Rumah Potong Hewan",
+      q="Saat pengawasan di sebuah Rumah Potong Hewan, faktor yang paling menentukan kehalalan daging sapi yang dihasilkan adalah ...",
+      n_soal="Saat pengawasan di sebuah Rumah Potong Hewan, faktor yang paling menentukan kehalalan daging sapi yang dihasilkan adalah?",
+      opts=["Lantai ruang potong selalu bersih", "Berat sapi di atas 300 kg", "Penyembelihan sesuai syariat oleh juru sembelih halal",
+            "Daging langsung dimasukkan ke ruang pendingin", "Sapi berasal dari peternakan lokal"],
+      ans=2, trik="Hewan halal + sembelih syar'i = daging halal",
+      steps=[("Sapi = hewan halal, kuncinya cara sembelih", 'k'), ("Wajib sesuai syariat oleh juru sembelih halal", 'n'),
+             ("Disembelih tidak syar'i » daging tidak halal", 'n'), ("Lantai bersih & pendingin » aspek higiene", 'r'),
+             ("Berat & asal sapi » tidak terkait kehalalan", 'r')], res="Sembelih syar'i"),
+ dict(cat="Nama Produk",
+      q="Pelaku usaha mengajukan sertifikasi halal untuk minuman sari apel tanpa alkohol bermerek \"Apple Beer\". "
+        "Sikap yang tepat terhadap pengajuan tersebut adalah ...",
+      n_soal="Pelaku usaha mengajukan sertifikasi halal untuk minuman sari apel tanpa alkohol bermerek Apple Beer. "
+             "Sikap yang tepat terhadap pengajuan tersebut adalah?",
+      opts=["Disetujui karena tidak mengandung alkohol", "Disetujui asalkan kemasan berwarna hijau",
+            "Tidak dapat disertifikasi halal karena nama mengarah pada khamr", "Disetujui dengan keterangan khusus dewasa",
+            "Cukup diganti logo halal ukuran kecil"],
+      ans=2, trik="Nama terasosiasi haram = tidak bisa disertifikasi",
+      steps=[("Kata kunci: nama \"Beer\"", 'k'), ("Fatwa MUI: nama terkait khamr/babi dilarang", 'n'),
+             ("Walau bahannya halal, nama tetap bermasalah", 'n'), ("Jebakan: tanpa alkohol » pasti lolos", 'r'),
+             ("Solusi: pelaku usaha mengganti nama produk", 'n')], res="Tidak dapat disertifikasi"),
+ dict(cat="Pencantuman Label",
+      q="Menurut UU Jaminan Produk Halal, pencantuman label halal pada kemasan produk harus ...",
+      n_soal="Menurut U U Jaminan Produk Halal, pencantuman label halal pada kemasan produk harus seperti apa?",
+      opts=["Ditempel stiker agar mudah diganti", "Dicetak di bagian dalam kemasan",
+            "Mudah dilihat dan dibaca serta tidak mudah dihapus, dilepas, dan dirusak", "Berukuran sama dengan merek produk",
+            "Hanya dicantumkan pada kardus distribusi"],
+      ans=2, trik="Label: terlihat, terbaca, tidak mudah hilang",
+      steps=[("Label halal = informasi bagi konsumen", 'k'), ("Harus mudah dilihat & dibaca", 'n'),
+             ("Tidak mudah dihapus, dilepas, dan dirusak", 'n'), ("Jebakan: stiker mudah diganti/dilepas", 'r'),
+             ("Di dalam kemasan / kardus » tak terlihat", 'r')], res="Terlihat & tidak mudah rusak"),
+ dict(cat="Ruang Lingkup Pengawasan",
+      q="Berikut ini yang BUKAN termasuk objek pengawasan Jaminan Produk Halal adalah ...",
+      n_soal="Berikut ini, manakah yang bukan termasuk objek pengawasan Jaminan Produk Halal?",
+      opts=["Masa berlaku sertifikat halal", "Pencantuman label halal", "Keberadaan Penyelia Halal",
+            "Harga jual produk di pasaran", "Pemisahan alat produk halal dan tidak halal"],
+      ans=3, trik="Cari yang tak terkait kehalalan",
+      steps=[("Soal negatif: cari yang BUKAN", 'k'), ("Sertifikat, label, Penyelia Halal » diawasi", 'n'),
+             ("Pemisahan lokasi & alat » diawasi", 'n'), ("Harga jual » ranah perdagangan", 'n'),
+             ("Jebakan: memilih opsi yang memang diawasi", 'r')], res="Harga jual produk"),
+ dict(cat="Produk Impor",
+      q="Sebuah importir mendatangkan cokelat bersertifikat halal dari lembaga halal luar negeri yang telah bekerja sama "
+        "saling pengakuan dengan BPJPH. Sebelum diedarkan di Indonesia, produk tersebut wajib ...",
+      n_soal="Sebuah importir mendatangkan cokelat bersertifikat halal dari lembaga halal luar negeri yang telah bekerja sama "
+             "saling pengakuan dengan B P J P H. Sebelum diedarkan di Indonesia, produk tersebut wajib apa?",
+      opts=["Diregistrasi sertifikat halalnya di BPJPH", "Diuji ulang seluruhnya oleh LPH dari awal",
+            "Langsung diedarkan tanpa proses apa pun", "Mendapat izin dari dinas perdagangan daerah",
+            "Diberi label tidak halal sementara"],
+      ans=0, trik="Sertifikat luar negeri (sudah kerja sama) = registrasi",
+      steps=[("Kata kunci: lembaga sudah saling pengakuan", 'k'), ("Tidak perlu ajukan sertifikasi dari awal", 'n'),
+             ("Tetap wajib registrasi di BPJPH", 'n'), ("Jebakan: langsung edar tanpa proses", 'r'),
+             ("Jebakan: diuji ulang LPH dari nol", 'r')], res="Registrasi di BPJPH"),
+ dict(cat="Penyucian Fasilitas",
+      q="Sebuah pabrik membeli mesin penggiling bekas yang sebelumnya dipakai mengolah daging babi. Agar dapat dipakai untuk "
+        "produk halal, mesin tersebut harus ...",
+      n_soal="Sebuah pabrik membeli mesin penggiling bekas yang sebelumnya dipakai mengolah daging babi. Agar dapat dipakai untuk "
+             "produk halal, mesin tersebut harus diapakan?",
+      opts=["Cukup dibilas air panas satu kali", "Dicat ulang dengan warna berbeda", "Didiamkan tiga bulan sebelum dipakai",
+            "Disucikan (sertu): dicuci tujuh kali, salah satunya dengan tanah", "Disemprot disinfektan saja"],
+      ans=3, trik="Najis babi (mughallazhah) = sertu 7 kali",
+      steps=[("Babi = najis berat (mughallazhah)", 'k'), ("Wajib disucikan dengan cara sertu", 'n'),
+             ("Dicuci 7 kali, salah satunya dengan tanah", 'n'), ("Air panas / disinfektan » bersih, belum suci", 'r'),
+             ("Dicat / didiamkan » tidak menyucikan", 'r')], res="Sertu 7 kali"),
+ dict(cat="Analisis Temuan Uji",
+      q="Semester I, uji laboratorium menemukan 12 dari 80 sampel produk positif mengandung DNA babi. Semester II, ditemukan "
+        "9 dari 60 sampel. Kesimpulan yang tepat tentang persentase temuan adalah ...",
+      n_soal="Semester satu, uji laboratorium menemukan dua belas dari delapan puluh sampel produk positif mengandung D N A babi. "
+             "Semester dua, ditemukan sembilan dari enam puluh sampel. Apa kesimpulan yang tepat tentang persentase temuan?",
+      opts=["Turun 25%", "Turun 3%", "Tetap, yaitu 15%", "Naik 5%", "Turun dari 15% menjadi 12%"],
+      ans=2, trik="Bandingkan persentase, bukan jumlah",
+      steps=[("Semester I: 12 : 80 = 15%", 'n'), ("Semester II: 9 : 60 = 15%", 'n'),
+             ("Persentase temuan TETAP 15%", 'k'), ("Jebakan: 12 » 9 turun 25% (jumlah, bukan %)", 'r'),
+             ("Jebakan: selisih 3 sampel dianggap 3%", 'r')], res="Tetap 15%"),
+ dict(cat="Kapasitas Pengawasan",
+      q="Sebuah kantor punya 3 Pengawas JPH. Tiap pengawas mampu mengawasi 2 objek per hari kerja. Jika bulan depan ada "
+        "22 hari kerja dan target 150 objek, maka kekurangan objek yang belum terawasi adalah ...",
+      n_soal="Sebuah kantor punya tiga Pengawas J P H. Tiap pengawas mampu mengawasi dua objek per hari kerja. Jika bulan depan ada "
+             "dua puluh dua hari kerja dan target seratus lima puluh objek, berapa kekurangan objek yang belum terawasi?",
+      opts=["132", "50", "18", "28", "Tidak ada kekurangan"],
+      ans=2, trik="Kapasitas = orang x objek/hari x hari",
+      steps=[("Kapasitas = 3 x 2 x 22", 'k'), ("= 132 objek per bulan", 'n'),
+             ("Kekurangan = 150 - 132 = 18", 'n'), ("Jebakan: 132 » itu kapasitas, bukan kekurangan", 'r'),
+             ("Jebakan: lupa dikali jumlah pengawas", 'r')], res="18 objek"),
+ dict(cat="Konflik Kepentingan",
+      q="Anda ditugaskan mengawasi rumah makan yang ternyata milik sepupu Anda sendiri. Sikap yang paling tepat adalah ...",
+      n_soal="Anda ditugaskan mengawasi rumah makan yang ternyata milik sepupu Anda sendiri. Sikap yang paling tepat adalah?",
+      opts=["Tetap mengawasi dan memberi kelonggaran", "Menolak tugas tanpa memberi alasan",
+            "Menyampaikan konflik kepentingan kepada atasan dan meminta penugasan dialihkan",
+            "Mengawasi diam-diam tanpa memberi tahu siapa pun", "Meminta sepupu menyiapkan berkas agar lolos"],
+      ans=2, scores=[1, 2, 5, 3, 1], trik="Ada hubungan keluarga = laporkan, minta dialihkan",
+      steps=[("Kata kunci: objek milik keluarga", 'k'), ("Ada potensi konflik kepentingan", 'n'),
+             ("Sampaikan ke atasan, minta tugas dialihkan", 'n'), ("Memberi kelonggaran » tidak objektif", 'r'),
+             ("Menolak tanpa alasan » tidak profesional", 'r')], res="Laporkan & alihkan tugas"),
+ dict(cat="Pembinaan UMK",
+      q="Saat pengawasan pasar, Anda menemui Pak Darto, pedagang bakso skala mikro yang belum bersertifikat halal karena "
+        "tidak memahami prosedurnya. Langkah yang paling tepat adalah ...",
+      n_soal="Saat pengawasan pasar, Anda menemui Pak Darto, pedagang bakso skala mikro yang belum bersertifikat halal karena "
+             "tidak memahami prosedurnya. Langkah yang paling tepat adalah?",
+      opts=["Langsung menutup lapaknya", "Membiarkan karena hanya usaha kecil",
+            "Menjelaskan kewajiban halal dan mengarahkan ke program sertifikasi halal gratis yang tersedia",
+            "Menyuruhnya mencari informasi sendiri di internet", "Menegurnya di depan pembeli lain"],
+      ans=2, scores=[1, 1, 5, 3, 2], trik="Belum paham = bina dulu, arahkan solusi",
+      steps=[("Kata kunci: belum paham prosedur", 'k'), ("Pengawas juga berperan membina", 'n'),
+             ("Jelaskan kewajiban + arahkan program gratis", 'n'), ("Tutup lapak » represif, tanpa pembinaan", 'r'),
+             ("Membiarkan » tidak menjalankan tugas", 'r')], res="Bina & arahkan"),
+    ])
+
+# Seri 2: sebar posisi jawaban benar (hindari dominasi C)
+def _pindah_jawaban(soal, baru):
+    a = soal['ans']
+    for k in ('opts', 'scores'):
+        if k in soal: soal[k][a], soal[k][baru] = soal[k][baru], soal[k][a]
+    soal['ans'] = baru
+for _i, _b in {2: 4, 3: 0, 7: 1, 8: 4, 9: 1}.items():
+    _pindah_jawaban(F['pengawas_jph2_yt_20261209']['soals'][_i], _b)
