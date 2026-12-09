@@ -812,3 +812,134 @@ F['subbag_tu_short_20261209'] = dict(
     yt="Soal CPNS Subbagian TU 2026-2027: Kepala Kantor Cuti, Pakai Plh atau Plt? #Shorts",
     cap="", tags="#soalcpns #subbagiantu #tatausaha #cpns2026 #formasicpns #fungsionalid",
 )
+
+# 9 Des 2026 - YouTube: Apoteker Ahli Pertama
+F['apoteker_yt_20261209'] = dict(
+    platform='yt', formasi="Apoteker Ahli Pertama", singkat="Apoteker",
+    info=dict(pendidikan="Profesi Apoteker (S1 Farmasi + profesi) dan STR sesuai pengumuman",
+              instansi="RS, puskesmas, dinas kesehatan, BPOM & instansi pemerintah",
+              tugas=["Pengelolaan sediaan farmasi & BMHP", "Pengkajian resep & pelayanan informasi obat",
+                     "Konseling & pemantauan terapi obat", "Penilaian pemasok & mutu obat"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Apoteker Ahli Pertama. "
+           "Formasi ini untuk lulusan profesi apoteker, dan ditempatkan di rumah sakit, puskesmas, dinas kesehatan, B P O M, maupun instansi pemerintah lain. "
+           "Tugasnya mengelola sediaan farmasi, mengkaji resep, memberi informasi dan konseling obat, memantau terapi, sampai menilai pemasok dan mutu obat. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Apoteker, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Penyimpanan Obat",
+      q="Gudang farmasi menerima amoksisilin batch baru dengan tanggal kedaluwarsa Maret 2027, sementara stok lama kedaluwarsa "
+        "Desember 2027. Agar tidak ada obat terbuang, prinsip pengeluaran yang tepat adalah ...",
+      n_soal="Gudang farmasi menerima amoksisilin batch baru dengan tanggal kedaluwarsa Maret dua ribu dua puluh tujuh, sementara stok lama kedaluwarsa "
+             "Desember dua ribu dua puluh tujuh. Agar tidak ada obat terbuang, prinsip pengeluaran yang tepat adalah?",
+      opts=["FIFO - batch lama keluar dulu", "FEFO - batch baru keluar dulu", "LIFO - yang terakhir masuk keluar dulu",
+            "Keluarkan bergantian per hari", "Keluarkan sesuai urutan abjad"],
+      ans=1, trik="Kedaluwarsa duluan, keluar duluan",
+      steps=[("Kunci: batch BARU justru kedaluwarsa lebih cepat", 'k'), ("FIFO » batch baru bisa kedaluwarsa di gudang", 'r'),
+             ("FEFO = First Expired First Out", 'n'), ("FEFO didahulukan daripada FIFO untuk obat", 'n'),
+             ("Keluarkan batch Maret 2027 lebih dulu", 'n')], res="FEFO"),
+ dict(cat="Perencanaan Kebutuhan",
+      q="Pemakaian rata-rata tablet metformin 500 tablet per bulan. Perencanaan untuk 12 bulan dengan stok pengaman 10% dari kebutuhan, "
+        "dan sisa stok saat ini 1.000 tablet. Jumlah yang perlu diadakan (metode konsumsi) adalah ...",
+      n_soal="Pemakaian rata-rata tablet metformin lima ratus tablet per bulan. Perencanaan untuk dua belas bulan, dengan stok pengaman sepuluh persen dari kebutuhan, "
+             "dan sisa stok saat ini seribu tablet. Jumlah yang perlu diadakan dengan metode konsumsi adalah?",
+      opts=["5.000 tablet", "5.600 tablet", "6.000 tablet", "6.600 tablet", "7.600 tablet"],
+      ans=1, trik="Kebutuhan + pengaman - sisa stok",
+      steps=[("Kebutuhan 12 bulan: 500 x 12 = 6.000", 'n'), ("Stok pengaman 10% x 6.000 = 600", 'n'),
+             ("Diadakan = 6.000 + 600 - 1.000", 'k'), ("Jebakan: 6.600 (lupa kurangi sisa stok)", 'r'),
+             ("Hasil: 5.600 tablet", 'n')], res="5.600 tablet"),
+ dict(cat="Pengkajian Resep",
+      q="Pasien rutin minum simvastatin 40 mg. Hari ini ia membawa resep baru klaritromisin untuk infeksi saluran napas. "
+        "Saat pengkajian resep, tindakan paling tepat ...",
+      n_soal="Pasien rutin minum simvastatin empat puluh miligram. Hari ini ia membawa resep baru klaritromisin untuk infeksi saluran napas. "
+             "Saat pengkajian resep, tindakan paling tepat adalah?",
+      opts=["Menyerahkan obat karena keduanya sudah diresepkan dokter", "Mengganti sendiri klaritromisin dengan antibiotik lain",
+            "Menghubungi dokter: risiko miopati, usulkan alternatif atau jeda simvastatin", "Meminta pasien berhenti minum semua obat",
+            "Menurunkan dosis klaritromisin tanpa konfirmasi"],
+      ans=2, scores=[2, 1, 5, 1, 1], trik="Interaksi berat = konfirmasi dokter",
+      steps=[("Klaritromisin menghambat CYP3A4", 'k'), ("Kadar simvastatin naik » risiko miopati/rabdomiolisis", 'n'),
+             ("Mengganti/menurunkan dosis sendiri » di luar wewenang", 'r'), ("Menyerahkan begitu saja » membahayakan pasien", 'r'),
+             ("Konfirmasi dokter + usulkan alternatif", 'n')], res="Konfirmasi ke dokter"),
+ dict(cat="Penyimpanan Khusus",
+      q="Seorang pasien baru menerima insulin pen yang belum dibuka dan akan dipakai minggu depan. Informasi penyimpanan "
+        "yang paling tepat adalah ...",
+      opts=["Disimpan di freezer agar lebih awet", "Disimpan di lemari es suhu 2-8 derajat C, jangan dibekukan",
+            "Disimpan di dekat jendela agar tidak lembap", "Disimpan di dashboard mobil saat bepergian", "Disimpan di suhu ruang di atas 30 derajat C"],
+      ans=1, trik="Insulin belum dibuka: kulkas, bukan freezer",
+      steps=[("Insulin = sediaan rantai dingin", 'k'), ("Belum dibuka » lemari es 2-8 derajat C", 'n'),
+             ("Dibekukan » insulin rusak, jangan dipakai", 'r'), ("Panas & sinar matahari » potensi turun", 'r'),
+             ("Setelah dipakai: ikuti suhu & batas hari di label", 'n')], res="Lemari es 2-8 derajat C"),
+ dict(cat="Perhitungan Dosis",
+      q="Dokter meresepkan sirup parasetamol 120 mg/5 mL untuk anak dengan berat badan 12 kg, dosis 10 mg/kgBB per kali minum. "
+        "Volume sirup yang diberikan setiap kali minum adalah ...",
+      n_soal="Dokter meresepkan sirup parasetamol seratus dua puluh miligram per lima mililiter untuk anak dengan berat badan dua belas kilogram, "
+             "dosis sepuluh miligram per kilogram berat badan per kali minum. Volume sirup yang diberikan setiap kali minum adalah?",
+      opts=["2,5 mL", "5 mL", "7,5 mL", "10 mL", "12 mL"],
+      ans=1, trik="Dosis mg dulu, baru ubah ke mL",
+      steps=[("Dosis = 10 mg x 12 kg = 120 mg", 'n'), ("Kekuatan sirup: 120 mg dalam 5 mL", 'k'),
+             ("120 mg » tepat 5 mL", 'n'), ("Jebakan: 12 mL (mengira mg = mL)", 'r'),
+             ("Gunakan sendok takar, bukan sendok makan", 'n')], res="5 mL"),
+ dict(cat="Narkotika & Psikotropika",
+      q="Instalasi farmasi wajib melaporkan pemasukan dan penggunaan narkotika serta psikotropika melalui SIPNAP. "
+        "Laporan tersebut disampaikan ...",
+      n_soal="Instalasi farmasi wajib melaporkan pemasukan dan penggunaan narkotika serta psikotropika melalui SIPNAP. "
+             "Laporan tersebut disampaikan kapan?",
+      opts=["Setiap tahun, paling lambat Januari", "Setiap triwulan", "Setiap bulan, paling lambat tanggal 10 bulan berikutnya",
+            "Setiap minggu", "Hanya bila ada pemeriksaan BPOM"],
+      ans=2, trik="Narkotika-psikotropika: laporan bulanan",
+      steps=[("Kata kunci: pelaporan narkotika & psikotropika", 'k'), ("Dilaporkan rutin setiap bulan", 'n'),
+             ("Batas: tanggal 10 bulan berikutnya", 'n'), ("Tahunan/triwulan » terlalu jarang", 'r'),
+             ("Laporan via SIPNAP", 'n')], res="Bulanan, maks tgl 10"),
+ dict(cat="Farmakovigilans",
+      q="Dua hari setelah mulai minum obat baru, pasien rawat jalan datang dengan ruam kemerahan dan gatal di seluruh badan. "
+        "Sebagai apoteker, langkah paling tepat ...",
+      opts=["Menyarankan pasien tetap minum karena ruam akan hilang sendiri", "Langsung mengganti obatnya dengan obat lain",
+            "Menilai keluhan, koordinasi dengan dokter, mendokumentasikan dan melaporkan ESO ke e-MESO", "Menyuruh pasien membeli salep sendiri",
+            "Mencatat keluhan tanpa tindak lanjut"],
+      ans=2, scores=[1, 2, 5, 2, 3], trik="Curiga ESO: nilai, koordinasi, laporkan",
+      steps=[("Ruam setelah obat baru » curiga efek samping", 'k'), ("Membiarkan » reaksi bisa memberat", 'r'),
+             ("Ganti obat sendiri » di luar wewenang", 'r'), ("Koordinasi dokter untuk keputusan terapi", 'n'),
+             ("Dokumentasi + lapor ESO ke BPOM (e-MESO)", 'n')], res="Lapor ESO"),
+ dict(cat="Konseling Obat",
+      q="Pasien yang mendapat amoksisilin selama 5 hari datang di hari ketiga dan berkata ingin berhenti minum karena demamnya "
+        "sudah turun. Sikap Anda ...",
+      opts=["Menyetujui karena gejala sudah hilang", "Menyarankan sisa obat disimpan untuk sakit berikutnya",
+            "Edukasi agar antibiotik dihabiskan sesuai durasi resep dan jelaskan alasannya", "Menyarankan dosis dikurangi setengah",
+            "Menyarankan diganti antibiotik lain"],
+      ans=2, scores=[1, 1, 5, 2, 2], trik="Antibiotik: habiskan sesuai resep",
+      steps=[("Membaik bukan berarti infeksi sudah tuntas", 'k'), ("Berhenti dini » risiko kambuh & resistensi", 'n'),
+             ("Menyimpan sisa antibiotik » swamedikasi keliru", 'r'), ("Mengurangi dosis » kadar tidak efektif", 'r'),
+             ("Edukasi kepatuhan sesuai durasi resep", 'n')], res="Habiskan sesuai resep"),
+ dict(cat="Penilaian Pemasok",
+      q="Seorang sales menawarkan obat ke instalasi farmasi dengan harga 30% lebih murah, tetapi tidak dapat menunjukkan izin "
+        "PBF dan dokumen asal-usul obat. Sikap Anda ...",
+      n_soal="Seorang sales menawarkan obat ke instalasi farmasi dengan harga tiga puluh persen lebih murah, tetapi tidak dapat menunjukkan izin P B F "
+             "dan dokumen asal-usul obat. Sikap Anda ...",
+      opts=["Membeli karena menghemat anggaran", "Membeli sedikit dulu untuk dicoba",
+            "Menolak, hanya mengadakan dari PBF resmi yang memenuhi CDOB", "Membeli asal ada kuitansi",
+            "Meminta diskon lebih besar"],
+      ans=2, scores=[1, 1, 5, 1, 1], trik="Tanpa izin & dokumen = tolak",
+      steps=[("Penilaian pemasok = tugas Apoteker Ahli Pertama", 'k'), ("Tanpa izin PBF » berisiko obat palsu/ilegal", 'r'),
+             ("Harga murah tidak menjamin mutu", 'r'), ("Pengadaan hanya dari PBF resmi (CDOB)", 'n'),
+             ("Tolak & laporkan bila perlu", 'n')], res="Tolak, pakai PBF resmi"),
+ dict(cat="Analisis Pengendalian",
+      q="Hasil analisis menunjukkan sekitar 15% item obat menyerap sekitar 75% total nilai anggaran obat rumah sakit. "
+        "Dalam analisis ABC, kelompok obat tersebut termasuk ...",
+      n_soal="Hasil analisis menunjukkan sekitar lima belas persen item obat menyerap sekitar tujuh puluh lima persen total nilai anggaran obat rumah sakit. "
+             "Dalam analisis A B C, kelompok obat tersebut termasuk apa?",
+      opts=["Kelompok A", "Kelompok B", "Kelompok C", "Kelompok Vital", "Kelompok Non-esensial"],
+      ans=0, trik="Item sedikit, nilai besar = A",
+      steps=[("Analisis ABC berdasar nilai investasi/anggaran", 'k'), ("A: item sedikit, serap nilai terbesar", 'n'),
+             ("C: item banyak, nilai kecil", 'n'), ("Vital/Non-esensial » itu analisis VEN", 'r'),
+             ("15% item, 75% nilai » Kelompok A", 'n')], res="Kelompok A"),
+ dict(cat="Pengelolaan Obat Rusak",
+      q="Saat stok opname, Anda menemukan beberapa kotak obat yang sudah kedaluwarsa masih tercampur dengan stok layak pakai. "
+        "Tindakan paling tepat ...",
+      opts=["Membiarkan karena jumlahnya sedikit", "Membuangnya ke tempat sampah umum",
+            "Memisahkan, mencatat, lalu memusnahkan sesuai prosedur dengan berita acara", "Membagikan gratis kepada pasien",
+            "Mengembalikan ke rak agar segera habis"],
+      ans=2, scores=[1, 2, 5, 1, 1], trik="Kedaluwarsa: pisahkan, catat, musnahkan resmi",
+      steps=[("Obat kedaluwarsa tidak boleh beredar", 'k'), ("Diberikan ke pasien » membahayakan", 'r'),
+             ("Buang ke sampah umum » mencemari & bisa disalahgunakan", 'r'), ("Pisahkan & catat di kartu stok", 'n'),
+             ("Musnahkan sesuai prosedur + berita acara", 'n')], res="Pisahkan & musnahkan"),
+    ])
