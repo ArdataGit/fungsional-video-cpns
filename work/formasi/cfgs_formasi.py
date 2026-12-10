@@ -1418,7 +1418,7 @@ F['app_hakim_tun2_short_20261210'] = dict(
                ("Penahanan jaksa & hasil pemilu » dikecualikan", 'r'),
                ("Cabut izin toko Darto » KTUN, bisa digugat", 'n')],
         res="SK pencabutan izin usaha",
-        t_steps=[2.3, 9.0, 13.0, 18.3, 24.7], t_ans=35.0)],   # VO pembahasan (rekaman TTS satu naskah, dipotong)
+        t_steps=[2.3, 10.6, 15.5, 21.4, 28.8], t_ans=41.3)],   # VO pembahasan (rekaman TTS 13.06, dipotong)
     yt="Soal CPNS Calon Hakim PTUN 2026-2027: Mana yang Bisa Digugat ke PTUN? #Shorts",
     cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
 )
