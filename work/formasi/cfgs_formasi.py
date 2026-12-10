@@ -1810,3 +1810,32 @@ F['app_hakim_tun_yt_20261210'] = dict(
              ("Memberi petunjuk » memihak salah satu pihak", 'r'), ("Tolak dengan sopan, tetap profesional", 'n'),
              ("Laporkan bila ada tekanan berulang", 'n')], res="Tolak & jaga jarak"),
     ])
+
+# 10 Des 2026 - Short (sosmed, TANPA AUDIO): Analis Pengembangan Kompetensi ASN Ahli Pertama - seri 2
+F['analis_bangkom2_short_20261210'] = dict(
+    platform='short', formasi="Analis Pengembangan Kompetensi ASN Ahli Pertama", singkat="Analis Bangkom ASN",
+    info=dict(pendidikan="S1/D4 sesuai formasi (mis. psikologi, manajemen, administrasi)",
+              instansi="Instansi pusat & daerah (unit SDM/BPSDM) - pembina: LAN",
+              tugas=["Menganalisis kebutuhan pengembangan kompetensi", "Merencanakan & merancang program pelatihan",
+                     "Memantau & mengevaluasi hasil pelatihan ASN"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Pengembangan Kompetensi A S N Ahli Pertama. "
+           "Formasi ini untuk lulusan S1 sesuai kualifikasi instansi, seperti psikologi, manajemen, atau administrasi, dan ditempatkan di unit S D M instansi pusat maupun daerah, dengan Lembaga Administrasi Negara sebagai instansi pembina. "
+           "Tugasnya menganalisis kebutuhan pengembangan kompetensi, merancang program pelatihan, serta mengevaluasi hasilnya. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Analis Pengembangan Kompetensi A S N lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Jalur Pengembangan Kompetensi",
+        q="Dimas, staf Bapenda kabupaten, ditugaskan sementara selama 3 bulan bekerja di Bapenda provinsi lain yang sistem pajak daringnya "
+          "lebih maju, untuk menyerap cara kerjanya lalu kembali ke unit asal. Sebagai Analis Bangkom, bentuk dan jalur pengembangan "
+          "kompetensi yang paling tepat dicatat adalah ...",
+        opts=["Patok banding - jalur pelatihan klasikal", "Detasering - jalur pelatihan nonklasikal",
+              "Magang - jalur pendidikan", "Bimbingan teknis - jalur pelatihan nonklasikal",
+              "Penataran - jalur pelatihan nonklasikal"],
+        ans=1, trik="Belajar sambil bekerja di luar kelas = nonklasikal",
+        steps=[("Kunci: ditugaskan sementara bekerja di instansi lain", 'k'),
+               ("Patok banding » kunjungan singkat, bukan 3 bulan", 'r'),
+               ("Magang » bukan jalur pendidikan (bergelar)", 'r'),
+               ("Bimtek & penataran » pelatihan klasikal", 'r'),
+               ("Penugasan sementara = Detasering, nonklasikal", 'n')],
+        res="Detasering - nonklasikal")],
+    yt="Soal CPNS Analis Pengembangan Kompetensi ASN 2026-2027: Klasikal atau Nonklasikal? #Shorts",
+    cap="", tags="#soalcpns #analispengembangankompetensi #analisbangkom #pengembangankompetensi #cpns2026 #formasicpns #fungsionalid",
+)
