@@ -1835,7 +1835,8 @@ F['analis_bangkom2_short_20261210'] = dict(
                ("Magang » bukan jalur pendidikan (bergelar)", 'r'),
                ("Bimtek & penataran » pelatihan klasikal", 'r'),
                ("Penugasan sementara = Detasering, nonklasikal", 'n')],
-        res="Detasering - nonklasikal")],
+        res="Detasering - nonklasikal",
+        t_steps=[1.9, 6.6, 10.35, 13.4, 16.9], t_ans=27.45)],   # VO pembahasan (rekaman TTS Ardi 14.46, dipotong)
     yt="Soal CPNS Analis Pengembangan Kompetensi ASN 2026-2027: Klasikal atau Nonklasikal? #Shorts",
     cap="", tags="#soalcpns #analispengembangankompetensi #analisbangkom #pengembangankompetensi #cpns2026 #formasicpns #fungsionalid",
 )
