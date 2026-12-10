@@ -118,12 +118,16 @@ def short_scenes(cfg, name):
 
     # ---------- 2b. PEMBAHASAN (tanpa VO: teks + SFX) ----------
     G = 4.2; st0 = 1.2; n = len(S['steps']); t_ans = st0 + n*G
+    ST = [st0 + k*G for k in range(n)]
+    d_bahas = vo_dur(f'{AUD}/{name}_bahas.mp3', '') if os.path.exists(f'{AUD}/{name}_bahas.mp3') else 0
+    if S.get('t_steps'):   # opsional: VO pembahasan (aud/<nama>_bahas.mp3), waktu tiap langkah & jawaban dari awal VO
+        ST = [VO_LEAD + x for x in S['t_steps']]; t_ans = VO_LEAD + S['t_ans']
     tkp = 'scores' in S
     def s_bahas(ctx, t):
         tmpl.background(ctx, C)
         ctx.save(); a = pop(ctx, t, 0.0, W/2, 320); pill(ctx, "PEMBAHASAN", W/2, 320, 44, NAVY, WHITE, alpha=a); ctx.restore()
         for k, (s, kind) in enumerate(S['steps']):
-            st = st0 + k*G
+            st = ST[k]
             if t < st: continue
             y = 400 + k*140
             col = {'n': BLUE, 'k': AMBER, 'r': RED}[kind]; fill = {'n': WHITE, 'k': (1, 0.97, 0.86), 'r': (1, 0.94, 0.94)}[kind]
@@ -150,8 +154,9 @@ def short_scenes(cfg, name):
             rs = 40; font(ctx, rs)
             while ctx.text_extents(S['res']).x_advance > W - 260 and rs > 24: rs -= 2; font(ctx, rs)
             text(ctx, S['res'], W/2, yb + 220, rs, WHITE, True, 'c', a); ctx.restore()
-    s_bahas.dur = t_ans + 4.5
-    s_bahas.ev = [(0.0, 'whoosh')] + [(st0 + k*G, {'r': 'buzz', 'k': 'ding'}.get(S['steps'][k][1], 'pop')) for k in range(n)] + [(t_ans - 1.5, 'ding'), (t_ans, 'tada')]
+    s_bahas.dur = max(t_ans + 4.5, VO_LEAD + d_bahas + 0.8)
+    s_bahas.ev = [(0.0, 'whoosh')] + [(ST[k], {'r': 'buzz', 'k': 'ding'}.get(S['steps'][k][1], 'pop')) for k in range(n)] + [(t_ans - 1.5, 'ding'), (t_ans, 'tada')]
+    if d_bahas: s_bahas.vo = f'{AUD}/{name}_bahas.mp3'
 
     # ---------- 3. PENUTUP + CTA ----------
     def s_tutup(ctx, t):
