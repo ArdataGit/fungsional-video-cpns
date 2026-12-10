@@ -1362,3 +1362,34 @@ F['app_hakim_tun_short_20261210'] = dict(
     yt="Soal CPNS Calon Hakim PTUN 2026-2027: Tenggang Gugatan 90 Hari Dihitung Sejak Kapan? #Shorts",
     cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
 )
+
+# 10 Des 2026 - Short: Analis Pengembangan Kompetensi ASN Ahli Pertama
+F['analis_bangkom_short_20261210'] = dict(
+    platform='short', formasi="Analis Pengembangan Kompetensi ASN Ahli Pertama", singkat="Analis Bangkom ASN",
+    info=dict(pendidikan="S1/D4 sesuai formasi (mis. psikologi, manajemen, administrasi)",
+              instansi="Instansi pusat & daerah (unit SDM/BPSDM) - pembina: LAN",
+              tugas=["Menganalisis kebutuhan pengembangan kompetensi", "Merencanakan & merancang program pelatihan",
+                     "Memantau & mengevaluasi hasil pelatihan ASN"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Pengembangan Kompetensi A S N Ahli Pertama. "
+           "Formasi ini untuk lulusan S1 sesuai kualifikasi instansi, seperti psikologi, manajemen, atau administrasi, dan ditempatkan di unit S D M instansi pusat maupun daerah, dengan Lembaga Administrasi Negara sebagai instansi pembina. "
+           "Tugasnya menganalisis kebutuhan pengembangan kompetensi, merancang program pelatihan, serta mengevaluasi hasilnya. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Analis Pengembangan Kompetensi A S N lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Evaluasi Pelatihan",
+        q="Usai pelatihan layanan prima, rata-rata nilai post-test peserta naik dari 60 menjadi 85. Tiga bulan kemudian, "
+          "Rina (Analis Bangkom) meminta atasan langsung menilai apakah peserta sudah menerapkan teknik layanan prima di unit kerjanya. "
+          "Menurut model Kirkpatrick, evaluasi yang dilakukan Rina berada pada level ...",
+        n_soal="Usai pelatihan layanan prima, rata-rata nilai post test peserta naik dari enam puluh menjadi delapan puluh lima. Tiga bulan kemudian, "
+               "Rina, seorang Analis Bangkom, meminta atasan langsung menilai apakah peserta sudah menerapkan teknik layanan prima di unit kerjanya. "
+               "Menurut model Kirkpatrick, evaluasi yang dilakukan Rina berada pada level berapa?",
+        opts=["Level 1 - Reaksi (Reaction)", "Level 2 - Pembelajaran (Learning)", "Level 3 - Perilaku (Behavior)",
+              "Level 4 - Hasil (Results)", "Level 5 - Return on Investment"],
+        ans=2, trik="Diterapkan di tempat kerja = Perilaku",
+        steps=[("Kunci: menilai PENERAPAN di tempat kerja", 'k'),
+               ("Post-test 60 » 85 = Level 2 (Pembelajaran)", 'r'),
+               ("Level 1 Reaksi » kepuasan peserta saja", 'n'),
+               ("Level 4 Hasil » dampak ke kinerja organisasi", 'r'),
+               ("Atasan menilai penerapan » Level 3 Perilaku", 'n')],
+        res="Level 3 - Perilaku")],
+    yt="Soal CPNS Analis Pengembangan Kompetensi ASN 2026-2027: Evaluasi Kirkpatrick Level Berapa? #Shorts",
+    cap="", tags="#soalcpns #analispengembangankompetensi #analisbangkom #kirkpatrick #cpns2026 #formasicpns #fungsionalid",
+)
