@@ -1393,3 +1393,31 @@ F['analis_bangkom_short_20261210'] = dict(
     yt="Soal CPNS Analis Pengembangan Kompetensi ASN 2026-2027: Evaluasi Kirkpatrick Level Berapa? #Shorts",
     cap="", tags="#soalcpns #analispengembangankompetensi #analisbangkom #kirkpatrick #cpns2026 #formasicpns #fungsionalid",
 )
+
+# 10 Des 2026 - Short (sosmed, TANPA VO): Analis Perkara Peradilan (Calon Hakim) Peradilan TUN - seri 2
+F['app_hakim_tun2_short_20261210'] = dict(
+    platform='short', formasi="Analis Perkara Peradilan (Calon Hakim) Peradilan TUN", singkat="APP Calon Hakim TUN",
+    info=dict(pendidikan="S-1 Hukum / S-1 Ilmu Hukum",
+              instansi="Pengadilan Tata Usaha Negara - Mahkamah Agung RI",
+              tugas=["Menganalisis & menelaah berkas perkara TUN", "Mendukung administrasi & manajemen perkara",
+                     "Mengikuti pendidikan calon hakim"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Perkara Peradilan, calon hakim Peradilan Tata Usaha Negara, di Mahkamah Agung. "
+           "Formasi ini untuk lulusan S1 hukum atau ilmu hukum, dan ditempatkan di Pengadilan Tata Usaha Negara. "
+           "Tugasnya menganalisis berkas perkara, mendukung manajemen perkara, lalu mengikuti pendidikan calon hakim. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Analis Perkara Peradilan calon hakim T U N lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Objek Sengketa TUN",
+        q="Darto keberatan atas lima tindakan pejabat berikut dan ingin menggugatnya ke PTUN. "
+          "Berdasarkan Pasal 2 UU 9/2004, manakah yang DAPAT menjadi objek sengketa tata usaha negara?",
+        opts=["Surat kades soal jual beli tanah kas desa", "Peraturan Bupati tentang tarif retribusi pasar",
+              "SK Bupati mencabut izin usaha toko Darto", "Keputusan KPU kabupaten soal hasil pemilu",
+              "Penetapan penahanan Darto oleh jaksa (KUHAP)"],
+        ans=2, trik="Coret dulu 7 pengecualian Pasal 2",
+        steps=[("Kunci: KTUN konkret, individual, final", 'k'),
+               ("Jual beli tanah kas desa » perbuatan perdata", 'r'),
+               ("Perbup tarif retribusi » pengaturan umum", 'r'),
+               ("Penahanan jaksa & hasil pemilu » dikecualikan", 'r'),
+               ("Cabut izin toko Darto » KTUN, bisa digugat", 'n')],
+        res="SK pencabutan izin usaha")],
+    yt="Soal CPNS Calon Hakim PTUN 2026-2027: Mana yang Bisa Digugat ke PTUN? #Shorts",
+    cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
+)
