@@ -1680,3 +1680,133 @@ F['akp_yt_20261210'] = dict(
              ("Lapor inspektorat dulu » melompati dialog", 'r'), ("Sampaikan data TNA secara santun", 'n'),
              ("Tawarkan alternatif yang sesuai kebutuhan", 'n')], res="Data TNA + alternatif"),
     ])
+
+# 10 Des 2026 - YouTube: Analis Perkara Peradilan (Calon Hakim) Peradilan TUN
+F['app_hakim_tun_yt_20261210'] = dict(
+    platform='yt', formasi="Analis Perkara Peradilan (Calon Hakim) Peradilan Tata Usaha Negara", singkat="APP Calon Hakim TUN",
+    info=dict(pendidikan="S-1 Hukum / S-1 Ilmu Hukum",
+              instansi="Pengadilan Tata Usaha Negara - Mahkamah Agung RI",
+              tugas=["Menganalisis & menelaah berkas perkara TUN", "Mendukung administrasi & manajemen perkara",
+                     "Hukum acara PTUN & hukum administrasi negara", "Mengikuti pendidikan calon hakim"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Perkara Peradilan, calon hakim Peradilan Tata Usaha Negara, di Mahkamah Agung. "
+           "Formasi ini untuk lulusan S1 hukum atau ilmu hukum, dan ditempatkan di Pengadilan Tata Usaha Negara. "
+           "Tugasnya menganalisis dan menelaah berkas perkara, mendukung manajemen perkara, lalu mengikuti pendidikan calon hakim. Materi yang wajib dikuasai: hukum acara PTUN dan hukum administrasi negara. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Analis Perkara Peradilan calon hakim TUN, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Kompetensi Relatif",
+      q="Budi yang berdomisili di Kota Lestari menggugat SK Bupati Sukamaju yang mencabut izin usahanya. Kantor Bupati Sukamaju "
+        "berada di wilayah hukum PTUN Mandala. Menurut UU Peradilan TUN, gugatan diajukan ke ...",
+      n_soal="Budi yang berdomisili di Kota Lestari menggugat S K Bupati Sukamaju yang mencabut izin usahanya. Kantor Bupati Sukamaju "
+             "berada di wilayah hukum P T U N Mandala. Menurut Undang-Undang Peradilan T U N, gugatan diajukan ke mana?",
+      opts=["PTUN di wilayah domisili Budi", "PTUN Mandala, tempat kedudukan tergugat", "PT TUN langsung sebagai tingkat pertama",
+            "Pengadilan Negeri Sukamaju", "Mahkamah Agung"],
+      ans=1, trik="Kompetensi relatif = kedudukan TERGUGAT",
+      steps=[("Kompetensi relatif = PTUN mana yang berwenang", 'k'), ("Pasal 54: tempat kedudukan tergugat", 'n'),
+             ("Tergugat = Bupati Sukamaju » PTUN Mandala", 'n'), ("Jebakan: domisili penggugat", 'r'),
+             ("PN » sengketa perdata, bukan KTUN", 'r')], res="PTUN Mandala"),
+ dict(cat="Para Pihak",
+      q="Dalam sengketa tata usaha negara, susunan para pihak yang benar adalah ...",
+      n_soal="Dalam sengketa tata usaha negara, susunan para pihak yang benar adalah?",
+      opts=["Pejabat TUN dapat menggugat warga yang melanggar izin", "Penggugat orang/badan hukum perdata, tergugat Badan/Pejabat TUN",
+            "Kedua pihak harus sama-sama Badan/Pejabat TUN", "Penggugat jaksa, tergugat warga negara",
+            "Tergugat adalah atasan pejabat yang menerbitkan keputusan"],
+      ans=1, trik="Tergugat TUN selalu pemerintah",
+      steps=[("Sengketa TUN: warga vs Badan/Pejabat TUN", 'k'), ("Penggugat: orang atau badan hukum perdata", 'n'),
+             ("Tergugat: pejabat yang menerbitkan KTUN", 'n'), ("Jebakan: pejabat menggugat warga", 'r'),
+             ("Jebakan: atasan pejabat sebagai tergugat", 'r')], res="Warga vs Pejabat TUN"),
+ dict(cat="Rapat Permusyawaratan",
+      q="Ketua PTUN dalam rapat permusyawaratan menetapkan gugatan tidak diterima karena pokok gugatan nyata-nyata bukan wewenang "
+        "pengadilan (dismissal). Upaya hukum penggugat terhadap penetapan itu adalah ...",
+      n_soal="Ketua P T U N dalam rapat permusyawaratan menetapkan gugatan tidak diterima, karena pokok gugatan nyata-nyata bukan wewenang "
+             "pengadilan. Upaya hukum penggugat terhadap penetapan dismissal itu adalah?",
+      opts=["Banding ke PT TUN dalam 14 hari", "Kasasi ke Mahkamah Agung", "Perlawanan ke PTUN dalam 14 hari setelah diucapkan",
+            "Peninjauan kembali", "Tidak ada upaya hukum apa pun"],
+      ans=2, trik="Dismissal dilawan dengan PERLAWANAN",
+      steps=[("Dismissal process: Pasal 62 UU PTUN", 'k'), ("Upaya hukumnya: perlawanan", 'n'),
+             ("Diajukan dalam 14 hari setelah diucapkan", 'n'), ("Banding/kasasi » bukan untuk penetapan dismissal", 'r'),
+             ("Perlawanan diperiksa dengan acara singkat", 'n')], res="Perlawanan, 14 hari"),
+ dict(cat="Pemeriksaan Persiapan",
+      q="Dalam pemeriksaan persiapan, hakim menilai gugatan penggugat kurang jelas dan memberi nasihat untuk memperbaikinya. "
+        "Batas waktu perbaikan gugatan menurut UU Peradilan TUN adalah ...",
+      n_soal="Dalam pemeriksaan persiapan, hakim menilai gugatan penggugat kurang jelas dan memberi nasihat untuk memperbaikinya. "
+             "Batas waktu perbaikan gugatan menurut Undang-Undang Peradilan T U N adalah?",
+      opts=["7 hari", "14 hari", "30 hari", "60 hari", "90 hari"],
+      ans=2, trik="Perbaikan gugatan: 30 hari",
+      steps=[("Pemeriksaan persiapan: Pasal 63", 'k'), ("Ciri hakim aktif: memberi nasihat perbaikan", 'n'),
+             ("Jangka waktu perbaikan: 30 hari", 'n'), ("Jebakan: 14 hari (waktu perlawanan/banding)", 'r'),
+             ("Tidak diperbaiki » gugatan dinyatakan tidak dapat diterima", 'n')], res="30 hari"),
+ dict(cat="Penundaan KTUN",
+      q="Warga menggugat SK pembongkaran rumahnya. Gugatan sudah didaftarkan, tetapi pembongkaran dijadwalkan minggu depan sehingga "
+        "kerugiannya tak dapat dipulihkan. Langkah hukum yang tepat ...",
+      n_soal="Warga menggugat S K pembongkaran rumahnya. Gugatan sudah didaftarkan, tetapi pembongkaran dijadwalkan minggu depan, sehingga "
+             "kerugiannya tak dapat dipulihkan. Langkah hukum yang tepat adalah?",
+      opts=["Tidak perlu apa-apa, gugatan otomatis menunda SK", "Mengajukan permohonan penundaan pelaksanaan KTUN",
+            "Mencabut gugatan dan melapor polisi", "Mengajukan gugatan baru ke Pengadilan Negeri",
+            "Menunggu putusan berkekuatan hukum tetap"],
+      ans=1, trik="Gugatan TIDAK menunda, mohon penundaan",
+      steps=[("Asas: gugatan tidak menunda pelaksanaan KTUN", 'k'), ("Jebakan: gugatan dikira otomatis menunda", 'r'),
+             ("Pasal 67: boleh mohon penundaan", 'n'), ("Syarat: keadaan sangat mendesak & sangat merugikan", 'n'),
+             ("Pembongkaran minggu depan » memenuhi syarat", 'n')], res="Mohon penundaan"),
+ dict(cat="Asas Umum Pemerintahan yang Baik",
+      q="Kepala dinas menerbitkan izin reklame untuk perusahaan milik adiknya, sementara pemohon lain dengan berkas lengkap ditolak "
+        "tanpa alasan. Tindakan tersebut paling jelas melanggar AUPB berupa asas ...",
+      n_soal="Kepala dinas menerbitkan izin reklame untuk perusahaan milik adiknya, sementara pemohon lain dengan berkas lengkap ditolak "
+             "tanpa alasan. Tindakan tersebut paling jelas melanggar asas umum pemerintahan yang baik berupa asas apa?",
+      opts=["Kemanfaatan", "Ketidakberpihakan", "Keterbukaan", "Kepentingan umum", "Kecermatan"],
+      ans=1, trik="Pilih kasih keluarga = tidak netral",
+      steps=[("AUPB: UU 30/2014 Pasal 10", 'k'), ("Inti kasus: berpihak pada keluarga", 'n'),
+             ("Ketidakberpihakan: tidak diskriminatif, tanpa konflik kepentingan", 'n'), ("Keterbukaan » akses informasi, bukan inti kasus", 'r'),
+             ("Kecermatan » kelengkapan dasar keputusan", 'r')], res="Ketidakberpihakan"),
+ dict(cat="Hitung Tenggang Banding",
+      q="Putusan PTUN diucapkan tanpa dihadiri penggugat, lalu salinan putusan diberitahukan secara sah kepadanya pada 3 Maret. "
+        "Batas akhir penggugat mengajukan banding ke PT TUN adalah ...",
+      n_soal="Putusan P T U N diucapkan tanpa dihadiri penggugat, lalu salinan putusan diberitahukan secara sah kepadanya pada tiga Maret. "
+             "Batas akhir penggugat mengajukan banding ke P T T U N adalah tanggal berapa?",
+      opts=["10 Maret", "14 Maret", "17 Maret", "2 April", "3 April"],
+      ans=2, trik="Banding: 14 hari sejak diberitahukan",
+      steps=[("Pasal 123: banding 14 hari", 'k'), ("Tidak hadir » dihitung sejak diberitahukan sah", 'n'),
+             ("3 Maret + 14 hari = 17 Maret", 'n'), ("Jebakan: 2/3 April (pakai 30 hari)", 'r'),
+             ("Jebakan: 14 Maret (dihitung dari tgl 1)", 'r')], res="17 Maret"),
+ dict(cat="Penyalahgunaan Wewenang",
+      q="Kepala daerah memakai dana yang dialokasikan untuk bantuan korban bencana guna merenovasi rumah dinasnya. Menurut UU "
+        "Administrasi Pemerintahan, perbuatan ini tergolong ...",
+      n_soal="Kepala daerah memakai dana yang dialokasikan untuk bantuan korban bencana guna merenovasi rumah dinasnya. Menurut Undang-Undang "
+             "Administrasi Pemerintahan, perbuatan ini tergolong apa?",
+      opts=["Melampaui wewenang", "Mencampuradukkan wewenang", "Bertindak sewenang-wenang", "Diskresi yang sah",
+            "Delegasi wewenang"],
+      ans=1, trik="Wewenang ada, tujuannya diselewengkan",
+      steps=[("UU 30/2014 Pasal 17-18: 3 bentuk", 'k'), ("Melampaui » di luar masa/wilayah wewenang", 'r'),
+             ("Sewenang-wenang » tanpa dasar kewenangan", 'r'), ("Mencampuradukkan » bertentangan dengan tujuan wewenang", 'n'),
+             ("Dana bencana dipakai renovasi » mencampuradukkan", 'n')], res="Mencampuradukkan"),
+ dict(cat="Alat Bukti",
+      q="Berikut alat bukti dalam hukum acara Peradilan TUN, KECUALI ...",
+      n_soal="Berikut ini adalah alat bukti dalam hukum acara Peradilan T U N, kecuali?",
+      opts=["Surat atau tulisan", "Keterangan ahli", "Keterangan saksi", "Sumpah", "Pengetahuan hakim"],
+      ans=3, trik="PTUN punya 'pengetahuan hakim', tanpa sumpah",
+      steps=[("Pasal 100 UU PTUN: 5 alat bukti", 'k'), ("Surat, ahli, saksi, pengakuan, pengetahuan hakim", 'n'),
+             ("Sumpah » alat bukti acara perdata", 'r'), ("Pengetahuan hakim » khas PTUN", 'n'),
+             ("Jawaban KECUALI: sumpah", 'n')], res="Sumpah"),
+ dict(cat="Eksekusi Putusan",
+      q="Putusan PTUN yang telah berkekuatan hukum tetap mewajibkan pejabat mencabut SK, tetapi pejabat itu tetap tidak melaksanakannya. "
+        "Menurut UU Peradilan TUN, pejabat tersebut dapat dikenakan ...",
+      n_soal="Putusan P T U N yang telah berkekuatan hukum tetap mewajibkan pejabat mencabut S K, tetapi pejabat itu tetap tidak melaksanakannya. "
+             "Menurut Undang-Undang Peradilan T U N, pejabat tersebut dapat dikenakan apa?",
+      opts=["Pidana penjara langsung oleh hakim PTUN", "Uang paksa dan/atau sanksi administratif, serta diumumkan di media massa",
+            "Penyitaan aset pribadi oleh juru sita", "Gugatan ulang dengan objek sama", "Tidak ada sanksi apa pun"],
+      ans=1, trik="Eksekusi PTUN: uang paksa + sanksi + diumumkan",
+      steps=[("Pasal 116 (UU 51/2009) mengatur upaya paksa", 'k'), ("Uang paksa dan/atau sanksi administratif", 'n'),
+             ("Diumumkan di media massa cetak setempat", 'n'), ("Pidana penjara » bukan wewenang hakim PTUN", 'r'),
+             ("Dilaporkan ke Presiden & DPR bila tetap membangkang", 'n')], res="Uang paksa & sanksi"),
+ dict(cat="Integritas Calon Hakim",
+      q="Teman kuliah Anda, kuasa hukum salah satu pihak, mengajak makan malam dan menanyakan arah pertimbangan majelis dalam perkara "
+        "yang berkasnya sedang Anda telaah. Sikap Anda ...",
+      opts=["Datang dan menjelaskan garis besarnya saja", "Menolak membahas perkara, menjaga jarak, dan melapor ke atasan bila berulang",
+            "Memberi petunjuk agar ia menyiapkan bukti tambahan", "Datang tetapi meminta ia membayar sendiri",
+            "Memblokir nomornya tanpa penjelasan"],
+      ans=1, scores=[1, 5, 1, 2, 3], trik="Perkara berjalan = tidak boleh dibahas",
+      steps=[("Kuasa hukum pihak = berpotensi konflik kepentingan", 'k'), ("Membocorkan arah pertimbangan » melanggar etika", 'r'),
+             ("Memberi petunjuk » memihak salah satu pihak", 'r'), ("Tolak dengan sopan, tetap profesional", 'n'),
+             ("Laporkan bila ada tekanan berulang", 'n')], res="Tolak & jaga jarak"),
+    ])
