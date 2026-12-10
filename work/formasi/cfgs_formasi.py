@@ -1422,3 +1422,131 @@ F['app_hakim_tun2_short_20261210'] = dict(
     yt="Soal CPNS Calon Hakim PTUN 2026-2027: Mana yang Bisa Digugat ke PTUN? #Shorts",
     cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
 )
+
+# 10 Des 2026 - YouTube: Soal CPNS Kemenlu (lintas jabatan, non-duplikat dgn video Diplomat 9 Des)
+F['kemenlu_yt_20261210'] = dict(
+    platform='yt', formasi="Kementerian Luar Negeri (Kemenlu)", singkat="Kemenlu",
+    info=dict(pendidikan="D-III s.d. S-1/profesi sesuai jabatan yang dilamar",
+              instansi="Kemenlu RI - unit organisasi di lingkungan kementerian",
+              tugas=["Diplomasi & pelindungan WNI", "Kanselerai: keuangan & administrasi perwakilan",
+                     "Informasi & komunikasi diplomatik", "Audit, pengolahan data & dukungan manajemen"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S Kementerian Luar Negeri. "
+           "Tahun ini Kemenlu membuka dua ratus delapan puluh lima formasi untuk empat belas jabatan, mulai lulusan D3 sampai S1 dan profesi, "
+           "dengan pendaftaran sampai dua puluh satu Desember dua ribu dua puluh enam. "
+           "Jabatannya antara lain Diplomat, Penata Kanselerai, Pranata Informasi Diplomatik, Auditor, dan Pengolah Data dan Informasi. "
+           "Ada sebelas soal lintas jabatan yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S Kementerian Luar Negeri, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Dasar Hukum Hubungan Luar Negeri",
+      q="Undang-undang yang menjadi dasar penyelenggaraan hubungan luar negeri dan pelaksanaan politik luar negeri Indonesia adalah ...",
+      n_soal="Undang-undang yang menjadi dasar penyelenggaraan hubungan luar negeri dan pelaksanaan politik luar negeri Indonesia adalah?",
+      opts=["UU Nomor 24 Tahun 2000", "UU Nomor 6 Tahun 2011", "UU Nomor 37 Tahun 1999", "UU Nomor 12 Tahun 2006", "UU Nomor 5 Tahun 2014"],
+      ans=2, trik="37/1999 = hubungan luar negeri",
+      steps=[("UU 37/1999 » Hubungan Luar Negeri", 'k'), ("UU 24/2000 » Perjanjian Internasional", 'r'),
+             ("UU 6/2011 » Keimigrasian", 'r'), ("UU 12/2006 » Kewarganegaraan", 'n'),
+             ("UU 5/2014 » Aparatur Sipil Negara (lama)", 'n')], res="UU 37/1999"),
+ dict(cat="Perjanjian Internasional",
+      q="Indonesia menandatangani perjanjian penetapan batas laut dengan negara tetangga. Menurut UU Perjanjian Internasional, "
+        "pengesahan perjanjian ini dilakukan dengan ...",
+      n_soal="Indonesia menandatangani perjanjian penetapan batas laut dengan negara tetangga. Menurut Undang-Undang Perjanjian Internasional, "
+             "pengesahan perjanjian ini dilakukan dengan apa?",
+      opts=["Peraturan Menteri Luar Negeri", "Undang-undang", "Keputusan Dirjen", "Cukup ditandatangani Duta Besar", "Peraturan Daerah"],
+      ans=1, trik="Batas wilayah & kedaulatan = undang-undang",
+      steps=[("Kata kunci: BATAS wilayah negara", 'k'), ("Materi tertentu wajib disahkan dengan UU", 'n'),
+             ("Termasuk perubahan wilayah/penetapan batas", 'n'), ("Materi teknis lain » cukup Peraturan Presiden", 'n'),
+             ("Jebakan: cukup tanda tangan Dubes", 'r')], res="Undang-undang"),
+ dict(cat="Kanselerai - Kurs",
+      q="Sebuah perwakilan RI menerima pagu belanja operasional USD 12.500. Jika kurs yang ditetapkan Rp16.400 per USD, nilai pagu "
+        "dalam rupiah adalah ...",
+      n_soal="Sebuah perwakilan R I menerima pagu belanja operasional dua belas ribu lima ratus dolar Amerika. Jika kurs yang ditetapkan "
+             "enam belas ribu empat ratus rupiah per dolar, berapa nilai pagu dalam rupiah?",
+      opts=["Rp205.000.000", "Rp20.500.000", "Rp196.800.000", "Rp2.050.000.000", "Rp164.000.000"],
+      ans=0, trik="12,5 ribu x 16,4 ribu",
+      steps=[("Nilai = 12.500 x 16.400", 'k'), ("12.500 x 16.000 = 200.000.000", 'n'),
+             ("12.500 x 400 = 5.000.000", 'n'), ("Total = Rp205.000.000", 'n'),
+             ("Jebakan: salah jumlah nol » Rp20,5 juta", 'r')], res="Rp205.000.000"),
+ dict(cat="Pengamanan Informasi",
+      q="Dalam pengelolaan dokumen diplomatik, urutan klasifikasi keamanan informasi dari yang PALING TINGGI adalah ...",
+      n_soal="Dalam pengelolaan dokumen diplomatik, klasifikasi keamanan informasi yang paling tinggi adalah?",
+      opts=["Rahasia", "Terbatas", "Biasa", "Sangat Rahasia", "Penting"],
+      ans=3, trik="Sangat Rahasia > Rahasia > Terbatas > Biasa",
+      steps=[("Urutan: Sangat Rahasia » tertinggi", 'k'), ("Lalu Rahasia, kemudian Terbatas", 'n'),
+             ("Biasa/terbuka » terendah", 'n'), ("Jebakan: Rahasia dianggap tertinggi", 'r'),
+             ("'Penting' » sifat urgensi, bukan klasifikasi", 'r')], res="Sangat Rahasia"),
+ dict(cat="Pelayanan Kekonsuleran",
+      q="Paspor seorang WNI yang sedang berwisata hilang di luar negeri, padahal ia harus pulang ke Indonesia dua hari lagi. "
+        "Dokumen yang tepat diterbitkan perwakilan RI adalah ...",
+      n_soal="Paspor seorang W N I yang sedang berwisata hilang di luar negeri, padahal ia harus pulang ke Indonesia dua hari lagi. "
+             "Dokumen apa yang tepat diterbitkan perwakilan R I?",
+      opts=["Visa diplomatik", "Kartu izin tinggal", "Surat keterangan domisili", "Paspor dinas",
+            "Surat Perjalanan Laksana Paspor (SPLP)"],
+      ans=4, trik="Paspor hilang + harus pulang = SPLP",
+      steps=[("Kata kunci: paspor hilang, mendesak pulang", 'k'), ("SPLP » dokumen perjalanan pengganti paspor", 'n'),
+             ("Diterbitkan perwakilan RI", 'n'), ("Visa & izin tinggal » dari negara setempat", 'r'),
+             ("Paspor dinas » untuk tugas pemerintah", 'r')], res="SPLP"),
+ dict(cat="Kewarganegaraan Ganda Terbatas",
+      q="Rina lahir dari ayah WNI dan ibu warga negara Jepang sehingga berkewarganegaraan ganda terbatas. Menurut UU Kewarganegaraan, "
+        "ia wajib memilih salah satu kewarganegaraan paling lambat pada usia ...",
+      n_soal="Rina lahir dari ayah W N I dan ibu warga negara Jepang, sehingga berkewarganegaraan ganda terbatas. Menurut Undang-Undang Kewarganegaraan, "
+             "ia wajib memilih salah satu kewarganegaraan paling lambat pada usia berapa?",
+      opts=["17 tahun", "18 tahun", "21 tahun", "25 tahun", "Bebas, tidak wajib memilih"],
+      ans=2, trik="18 tahun + 3 tahun = 21",
+      steps=[("Ganda terbatas sampai usia 18/menikah", 'k'), ("Lalu wajib memilih dalam 3 tahun", 'n'),
+             ("18 + 3 = paling lambat usia 21", 'n'), ("Jebakan: 18 » itu batas ganda terbatas", 'r'),
+             ("Indonesia tidak mengenal ganda bebas", 'r')], res="21 tahun"),
+ dict(cat="Pelindungan WNI",
+      q="Andi akan bekerja dan menetap dua tahun di Korea Selatan. Langkah yang dianjurkan agar perwakilan RI dapat memberikan "
+        "pelindungan bila terjadi keadaan darurat adalah ...",
+      n_soal="Andi akan bekerja dan menetap dua tahun di Korea Selatan. Langkah apa yang dianjurkan agar perwakilan R I dapat memberikan "
+             "pelindungan bila terjadi keadaan darurat?",
+      opts=["Melakukan lapor diri ke perwakilan RI, misalnya lewat portal Peduli WNI", "Mengganti paspor menjadi paspor dinas",
+            "Mengajukan kewarganegaraan Korea", "Tidak perlu apa-apa, data otomatis terkirim", "Cukup lapor ke RT di Indonesia"],
+      ans=0, trik="Menetap di luar negeri = lapor diri",
+      steps=[("Kata kunci: menetap lama di luar negeri", 'k'), ("Lapor diri » data WNI tercatat di perwakilan", 'n'),
+             ("Memudahkan evakuasi & pelindungan darurat", 'n'), ("Jebakan: data otomatis terkirim", 'r'),
+             ("Paspor dinas » bukan untuk pekerja", 'r')], res="Lapor diri"),
+ dict(cat="Korespondensi Diplomatik",
+      q="Surat resmi antarperwakilan atau kementerian luar negeri yang ditulis dengan sudut pandang orang ketiga, tidak ditandatangani, "
+        "dan cukup diberi paraf serta cap disebut ...",
+      n_soal="Surat resmi antarperwakilan atau kementerian luar negeri yang ditulis dengan sudut pandang orang ketiga, tidak ditandatangani, "
+             "dan cukup diberi paraf serta cap disebut apa?",
+      opts=["Surat kepercayaan", "Nota verbal", "Memorandum of Understanding", "Aide-memoire", "Surat kuasa penuh"],
+      ans=1, trik="Orang ketiga + paraf = nota verbal",
+      steps=[("Ciri: orang ketiga, tanpa tanda tangan", 'k'), ("Itulah nota verbal (note verbale)", 'n'),
+             ("Surat kepercayaan » bukti penugasan Dubes", 'r'), ("Surat kuasa penuh » untuk perundingan", 'r'),
+             ("MoU » bentuk perjanjian", 'n')], res="Nota verbal"),
+ dict(cat="Pengolahan Data",
+      q="Jumlah WNI yang melakukan lapor diri di sebuah KBRI naik dari 2.400 orang tahun lalu menjadi 3.000 orang tahun ini. "
+        "Persentase kenaikannya adalah ...",
+      n_soal="Jumlah W N I yang melakukan lapor diri di sebuah K B R I naik dari dua ribu empat ratus orang tahun lalu menjadi tiga ribu orang tahun ini. "
+             "Berapa persentase kenaikannya?",
+      opts=["20%", "60%", "80%", "25%", "125%"],
+      ans=3, trik="Kenaikan dibagi data AWAL",
+      steps=[("Selisih = 3.000 - 2.400 = 600", 'n'), ("Bagi dengan data awal: 600 : 2.400", 'k'),
+             ("= 0,25 = 25%", 'n'), ("Jebakan: 600 : 3.000 = 20%", 'r'),
+             ("125% » perbandingan, bukan kenaikan", 'r')], res="25%"),
+ dict(cat="Audit Layanan",
+      q="Standar waktu layanan legalisasi dokumen adalah 5 hari kerja. Sampel lima permohonan selesai dalam 4, 6, 5, 3, dan 7 hari kerja. "
+        "Kesimpulan auditor yang tepat adalah ...",
+      n_soal="Standar waktu layanan legalisasi dokumen adalah lima hari kerja. Sampel lima permohonan selesai dalam empat, enam, lima, tiga, dan tujuh hari kerja. "
+             "Kesimpulan auditor yang tepat adalah?",
+      opts=["Semua permohonan sudah sesuai standar", "Semua permohonan terlambat", "Rata-rata 6 hari, layanan tidak sesuai standar",
+            "Rata-rata 4 hari, layanan sangat cepat", "Rata-rata sesuai standar, tetapi 2 dari 5 permohonan melebihi 5 hari"],
+      ans=4, trik="Cek rata-rata DAN sebarannya",
+      steps=[("Jumlah = 4+6+5+3+7 = 25", 'n'), ("Rata-rata = 25 : 5 = 5 hari", 'k'),
+             ("Rata-rata sesuai standar", 'n'), ("Tapi 6 & 7 hari » 2 permohonan lewat", 'n'),
+             ("Jebakan: rata-rata pas = semua sesuai", 'r')], res="Rata-rata sesuai, 2 lewat"),
+ dict(cat="Integritas Pelayanan",
+      q="Saat bertugas di loket layanan kekonsuleran, seorang pemohon menyelipkan uang dan meminta paspornya diselesaikan hari itu juga, "
+        "mendahului pemohon lain. Sikap Anda ...",
+      n_soal="Saat bertugas di loket layanan kekonsuleran, seorang pemohon menyelipkan uang dan meminta paspornya diselesaikan hari itu juga, "
+             "mendahului pemohon lain. Bagaimana sikap Anda?",
+      opts=["Menerima karena ia sedang terburu-buru", "Menolak uangnya, tetapi tetap mendahulukan berkasnya",
+            "Menolak dengan sopan, menjelaskan prosedur dan waktu layanan, serta melaporkan upaya tersebut", "Menerima lalu menyerahkannya ke kas kantor",
+            "Memarahinya di depan pemohon lain"],
+      ans=2, scores=[1, 3, 5, 2, 2], trik="Tolak, jelaskan prosedur, laporkan",
+      steps=[("Uang untuk mempercepat = suap/gratifikasi", 'k'), ("Mendahulukan » tidak adil bagi pemohon lain", 'r'),
+             ("Diserahkan ke kas » tetap menerima suap", 'r'), ("Tolak sopan & jelaskan prosedur layanan", 'n'),
+             ("Laporkan sesuai mekanisme pengaduan", 'n')], res="Tolak, jelaskan, laporkan"),
+    ])
