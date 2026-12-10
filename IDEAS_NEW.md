@@ -8,3 +8,4 @@
 - TIU | Deret Huruf dengan Selisih Bertingkat | Selisih naik 1 dan hurufnya berputar setelah Z (kurangi 26). (8 Des 15.00, d08_tiu2)
 - TWK | Lembaga Negara: Wewenang MK vs MA | UU vs UUD = MK; aturan di bawah UU vs UU = MA. (8 Des 10.00, d08_twk)
 - TKP | Kerja Sama Tim: Rekan Telat Setor Laporan | Komunikasi dulu + bantu + sepakati solusi = skor 5. (8 Des 18.30, d08_tkp)
+- TIU | Figural Matriks Dua Aturan (baris warna+jumlah, kolom putaran) | Pisahkan aturan baris dan kolom, coret opsi yang melanggar satu aturan. (dipakai 12 Des 22.00, d12_tiu2)

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-CTA = "Mau latihan soal CPNS lebih banyak? Beli paket soal CPNS di fungsional titik id. Follow untuk soal berikutnya!"
+CTA = "Komen SOAL, kami kirim soal dan pembahasan gratis. Paket soal lengkap di fungsional titik id."
 V = {}
 V['analitis'] = dict(
  header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q="Mau latihan soal TIU HOTS lainnya?",
@@ -723,3 +723,81 @@ V['d08_tkp'] = dict(
  cap="Soal TKP Kerja Sama Tim HOTS CPNS 2026 + trik skor 5! 🔥 Rekan satu tim belum menyetor bagian laporan padahal tenggat besok pagi: apa sikap terbaikmu? Latihan soal TKP studi kasus dengan skor tiap opsi, lengkap pembahasan dan trik cari skor 5. Tulis jawabanmu di komentar! 👇 Mau latihan soal CPNS lebih banyak? Beli paket soal CPNS di fungsional.id",
  tags="#soaltkp #tkpcpns #kerjasamatim #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikskor5 #fungsionalid",
  ytags=["soal TKP","TKP CPNS 2026","kerja sama tim TKP","SKD CPNS 2026","latihan soal CPNS","soal HOTS TKP","trik skor 5 TKP","contoh soal TKP"])
+
+CQ = "Komen SOAL, kami kirim soal + pembahasan gratis"
+V['d12_tiu1'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q=CQ,
+ hook=("PAPASAN • TIU", "MOTOR BERPAPASAN", "JAM BERAPA?", "Soal HOTS CPNS 2026: awas beda jam berangkat!",
+       [("06.00","Anto 40 km/j",'BLUE'),("07.00","Budi 60 km/j",'PINK'),("Jarak","240 km",'GREEN')]),
+ n_hook="Soal TIU papasan dan kecepatan. Dua motor berangkat dari dua kota, tapi beda jam berangkat. Jam berapa mereka berpapasan? Awas jebakan! Coba jawab dulu!",
+ n_soal="Pak Anto naik motor dari kota A menuju kota B pukul enam pagi, dengan kecepatan empat puluh kilometer per jam. Pukul tujuh pagi, Pak Budi naik motor dari kota B menuju kota A, dengan kecepatan enam puluh kilometer per jam. Jarak kota A dan B dua ratus empat puluh kilometer. Mereka berpapasan pada pukul berapa? Waktumu lima belas detik!",
+ qtext="Pak Anto naik motor dari kota A ke kota B pukul 06.00 dengan kecepatan 40 km/jam. Pukul 07.00, Pak Budi naik motor dari kota B ke kota A dengan kecepatan 60 km/jam. Jarak kota A dan B 240 km. Mereka berpapasan pada pukul ...",
+ opts=[('A',"08.30"),('B',"09.00"),('C',"09.30"),('D',"10.00"),('E',"10.30")], ans='B',
+ bahas_title="JARAK START DULUAN DIKURANGI", ans_text="JAWABAN: B",
+ intro="Pembahasan.",
+ items=[('1',"Anto berangkat 1 jam lebih awal: sudah 40 km",'n',None,"Pertama, Pak Anto berangkat satu jam lebih awal, jadi sebelum Pak Budi jalan, ia sudah menempuh empat puluh kilometer."),
+        ('2',"Sisa jarak = 240 - 40 = 200 km",'n',None,"Kedua, sisa jarak sama dengan dua ratus empat puluh dikurangi empat puluh, yaitu dua ratus kilometer."),
+        ('3',"Saling mendekat: 40 + 60 = 100 km/jam",'n',None,"Ketiga, karena saling mendekat, kecepatan gabungan empat puluh tambah enam puluh sama dengan seratus kilometer per jam."),
+        ('4',"200 : 100 = 2 jam, 07.00 + 2 jam = 09.00",'k',None,"Keempat, dua ratus dibagi seratus sama dengan dua jam. Dihitung dari pukul tujuh, mereka berpapasan pukul sembilan."),
+        ('A·C',"Lupa selisih berangkat: hasil sekitar 08.24 / 09.24",'x',None,"Opsi A dan C salah, karena menghitung tanpa memperhatikan selisih jam berangkat."),
+        ('D·E',"10.00 dan 10.30: total jarak sudah lebih dari 240",'x',None,"Opsi D dan E salah, karena pada pukul sepuluh total jarak tempuh sudah tiga ratus empat puluh kilometer, lebih dari dua ratus empat puluh.")],
+ n_ans="Jadi jawaban yang tepat adalah B, pukul sembilan.",
+ trik=[("Kurangi dulu jarak yang sudah ditempuh si pertama",[]),("Papasan: sisa jarak : (kecepatan 1 + kecepatan 2)",[])],
+ n_trik=["Trik cepat!","Satu, hitung dulu jarak yang sudah ditempuh orang yang berangkat lebih awal, lalu kurangkan dari jarak total.","Dua, bagi sisa jarak dengan jumlah kedua kecepatan, karena keduanya saling mendekat.","Jawabannya B, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Papasan & Kecepatan HOTS CPNS 2026 | Awas Beda Jam Berangkat",
+ cap="Soal TIU Papasan dan Kecepatan HOTS CPNS 2026 + trik cepat! 🔥 Dua motor berangkat beda jam dari dua kota berjarak 240 km: pukul berapa berpapasan? Awas jebakan selisih jam berangkat! Latihan soal TIU soal cerita jarak kecepatan waktu lengkap pembahasan. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltiu #soalcerita #papasan #kecepatan #tiucpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattiu #fungsionalid",
+ ytags=["soal TIU","soal cerita TIU","papasan kecepatan","TIU CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TIU","trik cepat TIU"])
+
+V['d12_twk'] = dict(
+ header="SOAL CPNS TWK", paket="Paket Soal CPNS TWK", cta_q=CQ,
+ hook=("BELA NEGARA • TWK", "SAMA ATAU BEDA?", "CINTA & BELA NEGARA", "Soal HOTS TWK CPNS 2026: mirip tapi tidak sama!",
+       [("Cinta","tanah air",'BLUE'),("Bela","negara",'PINK'),("Beda","tingkatannya",'GREEN')]),
+ n_hook="Soal TWK bela negara. Cinta tanah air dan bela negara, apakah artinya sama persis? Banyak yang terjebak! Coba jawab dulu!",
+ n_soal="Dalam sebuah diskusi, empat pegawai menyampaikan pendapat tentang hubungan cinta tanah air dan bela negara. Pernyataan yang paling tepat adalah yang mana? Waktumu lima belas detik!",
+ qtext="Pernyataan yang paling tepat tentang hubungan cinta tanah air dan bela negara adalah ...",
+ opts=[('A',"Cinta tanah air dan bela negara artinya persis sama"),('B',"Cinta tanah air menjadi landasan, bela negara adalah tekad, sikap, dan tindakan nyatanya"),('C',"Bela negara hanya berlaku bagi anggota TNI dan Polri"),('D',"Bela negara baru dibutuhkan saat negara berperang"),('E',"Cinta tanah air hanya dibuktikan lewat pelatihan kemiliteran")], ans='B',
+ bahas_title="LANDASAN LALU TINDAKAN", ans_text="JAWABAN: B",
+ intro="Pembahasan.",
+ items=[('1',"Cinta tanah air = rasa bangga dan sayang (sikap)",'n',None,"Pertama, cinta tanah air adalah rasa bangga dan sayang kepada negeri sendiri. Ini sikap dan nilai dasar."),
+        ('2',"Bela negara = tekad, sikap, dan tindakan nyata",'n',None,"Kedua, bela negara adalah tekad, sikap, dan tindakan nyata warga negara untuk menjaga negaranya."),
+        ('3',"Bela negara dilandasi cinta tanah air",'n',None,"Ketiga, bela negara dilandasi kecintaan pada tanah air. Jadi cinta tanah air menjadi landasannya."),
+        ('B',"Landasan lalu tindakan nyata: tepat",'k',None,"Opsi B tepat, cinta tanah air menjadi landasan, bela negara adalah tindakan nyatanya."),
+        ('A·E',"Tidak persis sama; tak harus kemiliteran",'x',None,"Opsi A dan E salah, karena kedua istilah tidak persis sama, dan bela negara tidak harus lewat pelatihan kemiliteran."),
+        ('C·D',"Bukan hanya TNI, bukan hanya saat perang",'x',None,"Opsi C dan D salah, karena bela negara adalah hak dan kewajiban setiap warga negara, dan bisa dilakukan setiap saat, termasuk lewat pengabdian sesuai profesi.")],
+ n_ans="Jadi jawaban yang tepat adalah B.",
+ trik=[("Cinta tanah air = rasa/landasan. Bela negara = tindakan",[]),("Waspada kata HANYA, PERSIS, dan SAAT PERANG: biasanya salah",[])],
+ n_trik=["Trik cepat!","Satu, cinta tanah air adalah rasa dan landasan. Bela negara adalah tindakan nyatanya.","Dua, waspadai kata hanya, persis, dan saat perang. Pernyataan seperti itu biasanya salah.","Jawabannya B, selesai dalam sepuluh detik!"],
+ yt="Soal TWK Bela Negara vs Cinta Tanah Air HOTS CPNS 2026 | Sama atau Beda?",
+ cap="Soal TWK Bela Negara vs Cinta Tanah Air HOTS CPNS 2026 + trik cepat! 🔥 Apakah cinta tanah air dan bela negara artinya sama persis? Latihan soal TWK konsep pembeda lengkap pembahasan dan trik waspada kata hanya dan persis. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltwk #belanegara #cintatanahair #twkcpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #fungsionalid",
+ ytags=["soal TWK","bela negara","cinta tanah air","TWK CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TWK","trik cepat TWK"])
+
+V['d12_tiu2'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q=CQ,
+ hook=("FIGURAL • TIU", "MATRIKS PANAH", "GAMBAR APA?", "Soal HOTS CPNS 2026: ada dua aturan sekaligus!",
+       [("Baris","warna + jumlah",'BLUE'),("Kolom","putaran",'PINK')]),
+ n_hook="Soal TIU penalaran matriks figural. Gambar apa yang melengkapi sel kosong? Ada dua aturan sekaligus, baris dan kolom! Coba jawab dulu!",
+ n_soal="Perhatikan matriks tiga kali tiga berisi panah. Gambar mana yang melengkapi sel yang kosong? Waktumu lima belas detik!",
+ qtext="Pilih gambar yang melengkapi sel bertanda tanya:",
+ fig=dict(kind='matrix',
+   cells=[('arrow','BLUE',0,1),('arrow','BLUE',90,1),('arrow','BLUE',180,1),
+          ('arrow','PINK',0,2),('arrow','PINK',90,2),('arrow','PINK',180,2),
+          ('arrow','GREEN',0,3),('arrow','GREEN',90,3)],
+   opts=[('arrow','GREEN',90,3),('arrow','PINK',180,3),('arrow','GREEN',180,3),('arrow','GREEN',180,2),('arrow','GREEN',0,3)]),
+ opts=[('A',"-"),('B',"-"),('C',"-"),('D',"-"),('E',"-")], ans='C',
+ bahas_title="PISAHKAN ATURAN BARIS & KOLOM", ans_text="JAWABAN: C",
+ intro="Pembahasan.",
+ items=[('1',"Baris: warna biru, merah muda, hijau",'n',None,"Pertama, aturan baris. Warna panah biru di baris satu, merah muda di baris dua, hijau di baris tiga."),
+        ('2',"Baris: jumlah panah 1, 2, lalu 3",'n',None,"Kedua, jumlah panah per baris adalah satu, dua, lalu tiga."),
+        ('3',"Kolom: putaran 0, 90, lalu 180 derajat",'n',None,"Ketiga, aturan kolom. Kolom satu tidak diputar, kolom dua diputar sembilan puluh derajat, kolom tiga diputar seratus delapan puluh derajat."),
+        ('C',"Sel kosong: hijau, 3 panah, putar 180",'k',None,"Jadi sel kosong adalah panah hijau, berjumlah tiga, diputar seratus delapan puluh derajat. Itu opsi C."),
+        ('A·E',"Putarannya 90 dan 0, bukan 180",'x',None,"Opsi A dan E salah, karena putarannya sembilan puluh dan nol derajat, bukan seratus delapan puluh."),
+        ('B·D',"Merah muda, atau jumlahnya hanya 2",'x',None,"Opsi B dan D salah, karena warnanya merah muda, atau jumlah panahnya hanya dua.")],
+ n_ans="Jadi jawaban yang tepat adalah C.",
+ trik=[("Baris = warna dan jumlah. Kolom = putaran",[]),("Coret opsi yang melanggar SATU aturan saja",[])],
+ n_trik=["Trik cepat!","Satu, pisahkan aturannya. Baris mengatur warna dan jumlah, kolom mengatur putaran.","Dua, coret opsi yang melanggar satu saja dari aturan itu. Sisa satu opsi.","Jawabannya C, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Figural Matriks HOTS CPNS 2026 | Dua Aturan Sekaligus, Gambar Apa?",
+ cap="Soal TIU Figural Matriks HOTS CPNS 2026 + trik cepat! 🔥 Matriks panah dengan dua aturan sekaligus: gambar apa yang melengkapi sel kosong? Latihan soal TIU penalaran figural lengkap pembahasan dan trik coret opsi. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltiu #figural #matriks #tiucpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattiu #fungsionalid",
+ ytags=["soal TIU","figural","matriks gambar","TIU CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TIU","trik cepat TIU"])

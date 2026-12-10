@@ -163,9 +163,9 @@ def make_cta(C):
         text(ctx, C.paket, W/2, 1060, ps, AMBER, True, 'c', a)
         if C.paket_sub: text(ctx, C.paket_sub, W/2, 1110, 34, AMBER, False, 'c', a)
         ctx.save(); a = pop(ctx, t, 2.3, W/2, 1230, 0.5)
-        pill(ctx, "Beli paketnya di fungsional.id", W/2, 1230, 50, AMBER, NAVY, padx=46, pady=32, alpha=a, scale=1 + 0.04*math.sin(max(0, t - 2.8)*6))
+        pill(ctx, "Paket soal lengkap di fungsional.id", W/2, 1230, 50, AMBER, NAVY, padx=46, pady=32, alpha=a, scale=1 + 0.04*math.sin(max(0, t - 2.8)*6))
         ctx.restore()
-        para(ctx, "Follow buat soal HOTS berikutnya!", W/2, 1390, 40, 900, WHITE, False, alpha=ease_out(prog(t, 3.2, 0.4)))
+        para(ctx, "Komen SOAL, kami kirim soal + pembahasan gratis", W/2, 1390, 40, 900, WHITE, False, alpha=ease_out(prog(t, 3.2, 0.4)))
     s_cta.dur = 7.0
     s_cta.ev = [(0.0, 'whoosh')] + [(0.6 + i*0.3, 'tick') for i in range(4)] + [(2.3, 'tada'), (3.2, 'pop')]
     return s_cta
