@@ -1423,7 +1423,6 @@ F['app_hakim_tun2_short_20261210'] = dict(
     cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
 )
 
-<<<<<<< Updated upstream
 # 10 Des 2026 - YouTube: Soal CPNS Kemenlu (lintas jabatan, non-duplikat dgn video Diplomat 9 Des)
 F['kemenlu_yt_20261210'] = dict(
     platform='yt', formasi="Kementerian Luar Negeri (Kemenlu)", singkat="Kemenlu",
@@ -1550,7 +1549,8 @@ F['kemenlu_yt_20261210'] = dict(
       steps=[("Uang untuk mempercepat = suap/gratifikasi", 'k'), ("Mendahulukan » tidak adil bagi pemohon lain", 'r'),
              ("Diserahkan ke kas » tetap menerima suap", 'r'), ("Tolak sopan & jelaskan prosedur layanan", 'n'),
              ("Laporkan sesuai mekanisme pengaduan", 'n')], res="Tolak, jelaskan, laporkan"),
-=======
+    ])
+
 # 10 Des 2026 - YouTube: Analis Pengembangan Kompetensi ASN Ahli Pertama
 F['akp_yt_20261210'] = dict(
     platform='yt', formasi="Analis Pengembangan Kompetensi ASN Ahli Pertama", singkat="Analis Kompetensi ASN",
@@ -1679,5 +1679,4 @@ F['akp_yt_20261210'] = dict(
       steps=[("Rencana harus berbasis analisis kebutuhan", 'k'), ("Langsung masukkan » anggaran tidak tepat sasaran", 'r'),
              ("Lapor inspektorat dulu » melompati dialog", 'r'), ("Sampaikan data TNA secara santun", 'n'),
              ("Tawarkan alternatif yang sesuai kebutuhan", 'n')], res="Data TNA + alternatif"),
->>>>>>> Stashed changes
     ])
