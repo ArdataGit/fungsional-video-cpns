@@ -1423,6 +1423,7 @@ F['app_hakim_tun2_short_20261210'] = dict(
     cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
 )
 
+<<<<<<< Updated upstream
 # 10 Des 2026 - YouTube: Soal CPNS Kemenlu (lintas jabatan, non-duplikat dgn video Diplomat 9 Des)
 F['kemenlu_yt_20261210'] = dict(
     platform='yt', formasi="Kementerian Luar Negeri (Kemenlu)", singkat="Kemenlu",
@@ -1549,4 +1550,134 @@ F['kemenlu_yt_20261210'] = dict(
       steps=[("Uang untuk mempercepat = suap/gratifikasi", 'k'), ("Mendahulukan » tidak adil bagi pemohon lain", 'r'),
              ("Diserahkan ke kas » tetap menerima suap", 'r'), ("Tolak sopan & jelaskan prosedur layanan", 'n'),
              ("Laporkan sesuai mekanisme pengaduan", 'n')], res="Tolak, jelaskan, laporkan"),
+=======
+# 10 Des 2026 - YouTube: Analis Pengembangan Kompetensi ASN Ahli Pertama
+F['akp_yt_20261210'] = dict(
+    platform='yt', formasi="Analis Pengembangan Kompetensi ASN Ahli Pertama", singkat="Analis Kompetensi ASN",
+    info=dict(pendidikan="S1/D4 sesuai kualifikasi formasi instansi (rumpun manajemen)",
+              instansi="Unit SDM/kepegawaian & lembaga pelatihan di instansi pusat dan daerah",
+              tugas=["Merencanakan kebutuhan pengembangan kompetensi (TNA)", "Merancang program pengembangan kompetensi",
+                     "Mengendalikan & mengevaluasi program", "Menjaga hak pengembangan kompetensi ASN"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Pengembangan Kompetensi A S N Ahli Pertama. "
+           "Jabatan ini termasuk rumpun manajemen, dan ditempatkan di unit S D M atau lembaga pelatihan, baik di instansi pusat maupun daerah. "
+           "Tugasnya merencanakan kebutuhan pengembangan kompetensi, merancang programnya, lalu mengendalikan dan mengevaluasi program tersebut. "
+           "Ada sebelas soal yang akan kita bahas. Siapkan kertas, dan yuk mulai!",
+    n_tutup="Berapa skor kamu? Tulis di kolom komentar ya. Mau latihan ratusan soal C P N S formasi Analis Pengembangan Kompetensi, lengkap dengan pembahasan terbaru? "
+            "Dapatkan di fungsional titik id. Jangan lupa like, subscribe, dan nyalakan lonceng untuk soal formasi lainnya!",
+    soals=[
+ dict(cat="Lingkup Tugas",
+      q="Seorang Analis Pengembangan Kompetensi membandingkan standar kompetensi jabatan dengan hasil penilaian kompetensi pegawai. "
+        "Kegiatan ini termasuk tahap ...",
+      n_soal="Seorang Analis Pengembangan Kompetensi membandingkan standar kompetensi jabatan dengan hasil penilaian kompetensi pegawai. "
+             "Kegiatan ini termasuk tahap apa?",
+      opts=["Pelaksanaan pelatihan", "Perencanaan kebutuhan pengembangan kompetensi", "Evaluasi pascapelatihan",
+            "Pengadaan sarana pelatihan", "Penyusunan laporan keuangan diklat"],
+      ans=1, trik="Bandingkan standar vs aktual = analisis kebutuhan",
+      steps=[("3 lingkup: perencanaan, perancangan, evaluasi", 'k'), ("Bandingkan standar vs aktual = cari gap", 'n'),
+             ("Analisis gap = Training Need Analysis", 'k'), ("Jebakan: evaluasi » dilakukan SETELAH program", 'r'),
+             ("Jawaban: perencanaan kebutuhan", 'n')], res="Perencanaan kebutuhan"),
+ dict(cat="Hak 20 JP",
+      q="Setiap PNS berhak atas pengembangan kompetensi paling sedikit 20 JP per tahun. Hingga Oktober, seorang pegawai baru mengikuti "
+        "webinar 4 JP dan e-learning 8 JP. Kekurangan JP yang masih harus dipenuhi adalah ...",
+      n_soal="Setiap P N S berhak atas pengembangan kompetensi paling sedikit dua puluh jam pelajaran per tahun. Hingga Oktober, seorang pegawai baru mengikuti "
+             "webinar empat jam pelajaran dan e-learning delapan jam pelajaran. Berapa kekurangan jam pelajaran yang masih harus dipenuhi?",
+      opts=["4 JP", "6 JP", "8 JP", "12 JP", "16 JP"],
+      ans=2, trik="Target - (jumlah semua JP)",
+      steps=[("Hak minimal: 20 JP per tahun", 'k'), ("Sudah: 4 JP + 8 JP = 12 JP", 'n'),
+             ("Kurang: 20 - 12 = 8 JP", 'n'), ("Jebakan: 20 - 4 = 16 (lupa e-learning)", 'r'),
+             ("Jebakan: 12 JP itu yang SUDAH, bukan kurang", 'r')], res="8 JP"),
+ dict(cat="Model 70-20-10",
+      q="Seorang pegawai ditugaskan memimpin proyek lintas unit agar kemampuan koordinasinya meningkat. Dalam model 70-20-10, "
+        "cara belajar ini termasuk porsi ...",
+      n_soal="Seorang pegawai ditugaskan memimpin proyek lintas unit agar kemampuan koordinasinya meningkat. Dalam model tujuh puluh, dua puluh, sepuluh, "
+             "cara belajar ini termasuk porsi berapa?",
+      opts=["70% - belajar dari pengalaman kerja", "20% - belajar dari interaksi sosial", "10% - pelatihan formal klasikal",
+            "Di luar model 70-20-10", "100% - pelatihan formal"],
+      ans=0, trik="Belajar sambil bekerja = 70",
+      steps=[("70: pengalaman & penugasan kerja", 'k'), ("20: coaching, mentoring, interaksi", 'n'),
+             ("10: pelatihan formal/klasikal", 'n'), ("Memimpin proyek = belajar dari pekerjaan", 'n'),
+             ("Jebakan: 20% » itu belajar dari orang lain", 'r')], res="70% pengalaman kerja"),
+ dict(cat="Kirkpatrick",
+      q="Di akhir pelatihan, panitia membagikan angket tentang kepuasan peserta terhadap materi, pengajar, dan fasilitas. "
+        "Menurut model Kirkpatrick, evaluasi ini berada pada level ...",
+      n_soal="Di akhir pelatihan, panitia membagikan angket tentang kepuasan peserta terhadap materi, pengajar, dan fasilitas. "
+             "Menurut model Kirkpatrick, evaluasi ini berada pada level berapa?",
+      opts=["Level 4 - Hasil", "Level 3 - Perilaku", "Level 2 - Pembelajaran", "Level 5 - ROI", "Level 1 - Reaksi"],
+      ans=4, trik="Puas/tidak puas = Reaksi",
+      steps=[("L1 Reaksi: kepuasan peserta", 'k'), ("L2 Pembelajaran: pre-test/post-test", 'n'),
+             ("L3 Perilaku: penerapan di tempat kerja", 'n'), ("L4 Hasil: dampak bagi organisasi", 'n'),
+             ("Jebakan: angket ≠ ujian pengetahuan (L2)", 'r')], res="Level 1 - Reaksi"),
+ dict(cat="Analisis Gap",
+      q="Standar vs nilai aktual pegawai: Integritas 4 vs 4, Komunikasi 3 vs 2, Analisis Data 4 vs 1, Kerja Sama 3 vs 2, "
+        "Pelayanan Publik 4 vs 3. Kompetensi yang paling diprioritaskan untuk dikembangkan adalah ...",
+      n_soal="Standar dibanding nilai aktual pegawai: Integritas empat banding empat. Komunikasi tiga banding dua. Analisis Data empat banding satu. "
+             "Kerja Sama tiga banding dua. Pelayanan Publik empat banding tiga. Kompetensi yang paling diprioritaskan untuk dikembangkan adalah?",
+      opts=["Integritas", "Komunikasi", "Kerja Sama", "Analisis Data", "Pelayanan Publik"],
+      ans=3, trik="Prioritas = gap terbesar",
+      steps=[("Gap = standar - aktual", 'k'), ("Integritas 0 · Komunikasi 1 · Kerja Sama 1", 'n'),
+             ("Pelayanan Publik 1 · Analisis Data 3", 'n'), ("Gap terbesar: Analisis Data (3)", 'k'),
+             ("Jebakan: pilih standar tertinggi saja", 'r')], res="Analisis Data"),
+ dict(cat="Mentoring",
+      q="Pegawai baru dibimbing oleh pegawai senior yang membagikan pengalaman, nasihat karier, dan cara kerja di instansi. "
+        "Metode pengembangan ini disebut ...",
+      n_soal="Pegawai baru dibimbing oleh pegawai senior yang membagikan pengalaman, nasihat karier, dan cara kerja di instansi. "
+             "Metode pengembangan ini disebut apa?",
+      opts=["Coaching", "Mentoring", "Benchmarking", "Job rotation", "E-learning"],
+      ans=1, trik="Mentor berbagi, coach bertanya",
+      steps=[("Kata kunci: senior BERBAGI pengalaman", 'k'), ("Mentoring = transfer pengalaman dari senior", 'n'),
+             ("Jebakan: coaching » menggali potensi lewat pertanyaan", 'r'), ("Benchmarking » belajar ke organisasi lain", 'n'),
+             ("Jawaban: Mentoring", 'n')], res="Mentoring"),
+ dict(cat="Model ADDIE",
+      q="Tim telah menetapkan tujuan pembelajaran dan struktur kurikulum pelatihan. Menurut model ADDIE, tahap berikutnya adalah ...",
+      n_soal="Tim telah menetapkan tujuan pembelajaran dan struktur kurikulum pelatihan. Menurut model ADDIE, tahap berikutnya adalah?",
+      opts=["Analysis", "Evaluation", "Implementation", "Design", "Development"],
+      ans=4, trik="A-D-D-I-E, berurutan",
+      steps=[("ADDIE: Analysis » Design » Development", 'k'), ("» Implementation » Evaluation", 'n'),
+             ("Tujuan & kurikulum = tahap Design", 'n'), ("Berikutnya: Development (bahan ajar, media)", 'n'),
+             ("Jebakan: Design » sedang/sudah dilakukan", 'r')], res="Development"),
+ dict(cat="Efisiensi Biaya",
+      q="Pelatihan klasikal untuk 30 peserta menelan biaya Rp45.000.000. Versi e-learning untuk 120 peserta menelan biaya Rp60.000.000. "
+        "Selisih biaya per peserta adalah ...",
+      n_soal="Pelatihan klasikal untuk tiga puluh peserta menelan biaya empat puluh lima juta rupiah. Versi e-learning untuk seratus dua puluh peserta "
+             "menelan biaya enam puluh juta rupiah. Berapa selisih biaya per peserta?",
+      opts=["Rp250.000", "Rp500.000", "Rp1.000.000", "Rp1.500.000", "Rp15.000.000"],
+      ans=2, trik="Bandingkan per peserta, bukan total",
+      steps=[("Klasikal: 45 jt : 30 = Rp1.500.000", 'n'), ("E-learning: 60 jt : 120 = Rp500.000", 'n'),
+             ("Selisih: 1.500.000 - 500.000", 'k'), ("= Rp1.000.000 per peserta", 'n'),
+             ("Jebakan: 60 - 45 = 15 jt (selisih total)", 'r')], res="Rp1.000.000"),
+ dict(cat="Transfer Belajar",
+      q="Evaluasi menunjukkan alumni pelatihan tidak menerapkan materi di kantor karena atasan tidak memberi kesempatan. "
+        "Rekomendasi Anda yang paling tepat ...",
+      n_soal="Evaluasi menunjukkan alumni pelatihan tidak menerapkan materi di kantor, karena atasan tidak memberi kesempatan. "
+             "Rekomendasi Anda yang paling tepat adalah?",
+      opts=["Mengulang pelatihan yang sama tahun depan", "Menambah durasi pelatihan dua kali lipat",
+            "Libatkan atasan: rencana aksi pascapelatihan & pemantauannya", "Menghentikan program pelatihan tersebut",
+            "Memberi sanksi kepada alumni pelatihan"],
+      ans=2, scores=[2, 1, 5, 2, 1], trik="Masalah di lingkungan kerja, bukan di kelas",
+      steps=[("Akar masalah: dukungan atasan rendah", 'k'), ("Ulang/tambah durasi » tidak menyentuh akar", 'r'),
+             ("Sanksi alumni » salah sasaran", 'r'), ("Libatkan atasan sejak awal", 'n'),
+             ("Rencana aksi + pemantauan pascapelatihan", 'n')], res="Libatkan atasan"),
+ dict(cat="Jenis Kompetensi",
+      q="Kemampuan seorang pegawai untuk bekerja sama dan berinteraksi dengan masyarakat yang beragam latar belakang agama, suku, "
+        "dan budayanya termasuk kompetensi ...",
+      n_soal="Kemampuan seorang pegawai untuk bekerja sama dan berinteraksi dengan masyarakat yang beragam latar belakang agama, suku, "
+             "dan budayanya termasuk kompetensi apa?",
+      opts=["Teknis", "Manajerial", "Pemerintahan", "Sosial kultural", "Fungsional"],
+      ans=3, trik="Keberagaman = sosial kultural",
+      steps=[("Kompetensi ASN: teknis, manajerial, sosial kultural", 'k'), ("Teknis » sesuai bidang tugas jabatan", 'n'),
+             ("Manajerial » memimpin & mengelola unit", 'r'), ("Keberagaman masyarakat » sosial kultural", 'n'),
+             ("Jawaban: Sosial kultural", 'n')], res="Sosial kultural"),
+ dict(cat="Integritas",
+      q="Kepala unit meminta Anda memasukkan studi banding ke luar negeri ke rencana pengembangan, padahal hasil analisis kebutuhan "
+        "tidak menunjukkan kebutuhan itu. Sikap Anda ...",
+      n_soal="Kepala unit meminta Anda memasukkan studi banding ke luar negeri ke rencana pengembangan, padahal hasil analisis kebutuhan "
+             "tidak menunjukkan kebutuhan itu. Bagaimana sikap Anda?",
+      opts=["Langsung memasukkan karena perintah atasan", "Menolak dan melaporkan ke inspektorat saat itu juga",
+            "Menghapus diam-diam dari rencana", "Menyampaikan hasil TNA dan menawarkan alternatif yang relevan",
+            "Meminta rekan lain yang mengerjakan"],
+      ans=3, scores=[1, 2, 1, 5, 1], trik="Berbasis data, tetap santun ke atasan",
+      steps=[("Rencana harus berbasis analisis kebutuhan", 'k'), ("Langsung masukkan » anggaran tidak tepat sasaran", 'r'),
+             ("Lapor inspektorat dulu » melompati dialog", 'r'), ("Sampaikan data TNA secara santun", 'n'),
+             ("Tawarkan alternatif yang sesuai kebutuhan", 'n')], res="Data TNA + alternatif"),
+>>>>>>> Stashed changes
     ])
