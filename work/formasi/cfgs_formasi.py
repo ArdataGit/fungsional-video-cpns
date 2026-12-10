@@ -1330,3 +1330,35 @@ F['diplomat_kemenlu_yt_20261209'] = dict(
              ("Menyerang/menutup media » krisis baru", 'r'), ("Klarifikasi data + kanal resmi + koordinasi", 'n'),
              ("Libatkan media & mitra setempat", 'n')], res="Klarifikasi berbasis data"),
     ])
+
+# 10 Des 2026 - Short: Analis Perkara Peradilan (Calon Hakim) Peradilan TUN
+F['app_hakim_tun_short_20261210'] = dict(
+    platform='short', formasi="Analis Perkara Peradilan (Calon Hakim) Peradilan TUN", singkat="APP Calon Hakim TUN",
+    info=dict(pendidikan="S-1 Hukum / S-1 Ilmu Hukum",
+              instansi="Pengadilan Tata Usaha Negara - Mahkamah Agung RI",
+              tugas=["Menganalisis & menelaah berkas perkara TUN", "Mendukung administrasi & manajemen perkara",
+                     "Mengikuti pendidikan calon hakim"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Analis Perkara Peradilan, calon hakim Peradilan Tata Usaha Negara, di Mahkamah Agung. "
+           "Formasi ini untuk lulusan S1 hukum atau ilmu hukum, dan ditempatkan di Pengadilan Tata Usaha Negara. "
+           "Tugasnya menganalisis berkas perkara, mendukung manajemen perkara, lalu mengikuti pendidikan calon hakim. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Analis Perkara Peradilan calon hakim T U N lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Hukum Acara PTUN",
+        q="Rudi, PNS, menerima SK pemberhentian pada 2 Januari 2026. Ia menempuh keberatan lalu banding administratif. "
+          "Keputusan banding ditandatangani 20 Februari 2026 dan diterima Rudi 3 Maret 2026. "
+          "Tenggang waktu 90 hari untuk menggugat ke PTUN dihitung sejak ...",
+        n_soal="Rudi, seorang P N S, menerima S K pemberhentian pada dua Januari dua ribu dua puluh enam. Ia menempuh keberatan, lalu banding administratif. "
+               "Keputusan banding ditandatangani dua puluh Februari, dan diterima Rudi tiga Maret dua ribu dua puluh enam. "
+               "Tenggang waktu sembilan puluh hari untuk menggugat ke P T U N dihitung sejak kapan?",
+        opts=["2 Januari 2026, saat SK pemberhentian diterima", "Tanggal Rudi mengajukan keberatan",
+              "20 Februari 2026, saat keputusan banding diteken", "3 Maret 2026, saat keputusan banding diterima",
+              "Tidak berlaku, gugatan langsung ke PT TUN"],
+        ans=3, trik="Hitung dari hasil upaya administratif DITERIMA",
+        steps=[("Sudah tempuh upaya administratif » pakai Perma 6/2018", 'k'),
+               ("Pasal 5: 90 hari sejak keputusan upaya adm. diterima", 'n'),
+               ("Jebakan: hitung dari SK awal 2 Januari", 'r'),
+               ("Jebakan: tanggal diteken, bukan diterima", 'r'),
+               ("Diterima Rudi 3 Maret 2026 » mulai dihitung", 'n')],
+        res="Sejak 3 Maret 2026")],
+    yt="Soal CPNS Calon Hakim PTUN 2026-2027: Tenggang Gugatan 90 Hari Dihitung Sejak Kapan? #Shorts",
+    cap="", tags="#soalcpns #calonhakim #analisperkaraperadilan #ptun #cpnsma #cpns2026 #formasicpns #fungsionalid",
+)
