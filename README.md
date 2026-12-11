@@ -82,3 +82,8 @@ Video YouTube 16:9 gaya berita + latihan soal, untuk rekrutmen di luar SSCASN (p
 - VO voice Nara: `aud/<nama>_a1.._aN.mp3` (adegan info), `_q1.._qN.mp3` (teks soal saja), `_tutup.mp3`.
 - `cd /home/claude/work/formasi && python3 blud.py info|stills|all <nama>` -> `<nama>/<nama>.mp4` + `chapters.txt`. Minimal 10,5 menit.
 - Label JANGAN pakai "Soal CPNS"; CTA tetap fungsional.id tanpa harga. Catat di `IDEAS_USED.md` dengan awalan "INFO+SOAL:".
+
+### VO satu file (Gemini TTS dari AI Studio / rekaman) untuk seri formasi
+- Ardi lebih suka gaya ngobrol santai, hangat, kalem — TIDAK baku, tetapi sapaan tetap "Anda" (bukan "kamu"). Nomor soal ikut dibacakan ("Soal pertama ...", "Soal terakhir nih ...").
+- Beri Ardi naskah satu blok (pembuka » tiap soal » penutup diawali "Nah, gimana? ...") + style instruction Gemini TTS; ia generate satu file audio.
+- Potong otomatis: `python3 split_vo.py <audio> <nama> <jumlah_soal>` (faster-whisper "small", cari kata "Soal ..." dan "Nah"), lalu `python3 formasi.py all <nama>`.
