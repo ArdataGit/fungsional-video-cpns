@@ -2125,7 +2125,8 @@ F['apk_terampil_short_20261211'] = dict(
                ("Senin 10.00 + 72 jam = Kamis 10.00", 'n'),
                ("Kamis 16.00 » salah, hitungan jam bukan jam kerja", 'r'),
                ("Jumat 10.00 » sudah 4 x 24 jam, terlambat", 'r')],
-        res="Kamis pukul 10.00")],
+        res="Kamis pukul 10.00",
+        t_steps=[2.7, 7.7, 12.2, 17.1, 22.9], t_ans=33.2)],   # VO rekaman TTS Ardi 11 Des 13.52, dipotong (whisper)
     yt="Soal CPNS Asisten Pembimbing Kemasyarakatan 2026-2027: Batas Waktu Litmas Anak #Shorts",
     cap="", tags="#soalcpns #asistenpembimbingkemasyarakatan #pembimbingkemasyarakatan #bapas #kemenimipas #cpns2026 #fungsionalid",
 )
