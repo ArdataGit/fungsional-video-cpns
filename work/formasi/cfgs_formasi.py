@@ -2102,3 +2102,31 @@ F['apk_terampil_yt_20261211'] = dict(
              ("Rujuk ke pelatihan kerja/mitra Bapas", 'n'), ("Uang pribadi » tidak profesional", 'r'),
              ("Dibiarkan » risiko klien mengulang", 'r')], res="Rujuk pelatihan kerja"),
     ])
+
+# 11 Des 2026 - Short (sosmed, TANPA AUDIO): Asisten Pembimbing Kemasyarakatan Terampil - seri short 1
+F['apk_terampil_short_20261211'] = dict(
+    platform='short', formasi="Asisten Pembimbing Kemasyarakatan Terampil", singkat="Asisten PK Terampil",
+    info=dict(pendidikan="D3 sesuai kualifikasi pada pengumuman resmi",
+              instansi="Balai Pemasyarakatan (Bapas) - Kementerian Imigrasi dan Pemasyarakatan",
+              tugas=["Asistensi penelitian kemasyarakatan (litmas)", "Asistensi pendampingan anak & klien",
+                     "Asistensi pembimbingan & pengawasan klien"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S formasi Asisten Pembimbing Kemasyarakatan Terampil. "
+           "Formasi ini untuk lulusan D3 sesuai kualifikasi di pengumuman resmi, dan nantinya Anda bertugas di Balai Pemasyarakatan, atau Bapas. "
+           "Tugasnya membantu Pembimbing Kemasyarakatan, mulai dari penelitian kemasyarakatan, pendampingan, sampai pembimbingan dan pengawasan klien. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S formasi Asisten Pembimbing Kemasyarakatan lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Litmas Anak (UU SPPA)",
+        q="Permintaan penyidik atas penelitian kemasyarakatan (litmas) seorang anak diterima Bapas pada Senin pukul 10.00. "
+          "Rudi, Asisten PK, membantu PK menyusun litmas tersebut. Menurut UU Nomor 11 Tahun 2012 tentang SPPA, "
+          "batas paling lambat hasil litmas diserahkan kepada penyidik adalah ...",
+        opts=["Rabu pukul 10.00", "Kamis pukul 10.00", "Kamis pukul 16.00", "Jumat pukul 10.00", "Senin pekan berikutnya"],
+        ans=1, trik="3 x 24 jam = 3 hari kemudian, jam yang sama",
+        steps=[("Kunci: litmas diserahkan maks 3 x 24 jam", 'k'),
+               ("Dihitung sejak permintaan diterima: Senin 10.00", 'n'),
+               ("Senin 10.00 + 72 jam = Kamis 10.00", 'n'),
+               ("Kamis 16.00 » salah, hitungan jam bukan jam kerja", 'r'),
+               ("Jumat 10.00 » sudah 4 x 24 jam, terlambat", 'r')],
+        res="Kamis pukul 10.00")],
+    yt="Soal CPNS Asisten Pembimbing Kemasyarakatan 2026-2027: Batas Waktu Litmas Anak #Shorts",
+    cap="", tags="#soalcpns #asistenpembimbingkemasyarakatan #pembimbingkemasyarakatan #bapas #kemenimipas #cpns2026 #fungsionalid",
+)
+
