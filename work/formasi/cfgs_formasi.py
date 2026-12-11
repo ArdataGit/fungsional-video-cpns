@@ -1964,3 +1964,30 @@ F['pk_terampil_yt_20261211'] = dict(
              ("Diserahkan ke kas » tetap menerima suap", 'r'), ("Marah-marah » tidak profesional", 'r'),
              ("Tolak sopan, jelaskan, laporkan", 'n')], res="Tolak & laporkan"),
     ])
+
+# 11 Des 2026 - Short (sosmed, TANPA AUDIO): Soal CPNS Kemdiktisaintek (lintas jabatan)
+F['kemdiktisaintek_short_20261211'] = dict(
+    platform='short', formasi="Kementerian Pendidikan Tinggi, Sains, dan Teknologi", singkat="Kemdiktisaintek",
+    info=dict(pendidikan="Sesuai jabatan: D3/S1, dosen minimal S2",
+              instansi="Kemdiktisaintek pusat, LLDikti & PTN",
+              tugas=["Mendidik, meneliti & mengabdi (dosen)", "Mengelola laboratorium & layanan akademik",
+                     "Mendukung kebijakan & penjaminan mutu dikti"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S Kementerian Pendidikan Tinggi, Sains, dan Teknologi. "
+           "Formasinya lintas jabatan, dari D3, S1, sampai dosen yang minimal S2, dan ditempatkan di kementerian pusat, L L Dikti, serta perguruan tinggi negeri. "
+           "Tugasnya mulai dari mendidik dan meneliti, mengelola laboratorium dan layanan akademik, sampai mendukung kebijakan dan penjaminan mutu pendidikan tinggi. Yuk, langsung ke soalnya!",
+    n_tutup="Mau latihan ratusan soal C P N S Kemdiktisaintek lengkap dengan pembahasan terbaru? Dapatkan di fungsional titik id. Follow untuk soal formasi lainnya!",
+    soals=[dict(cat="Standar Nasional Dikti",
+        q="Rani, mahasiswa program sarjana semester 3, mengambil 22 sks. Berdasarkan Permendiktisaintek Nomor 39 Tahun 2025 "
+          "tentang Penjaminan Mutu Pendidikan Tinggi, total beban kegiatan belajar Rani dalam satu semester adalah ...",
+        opts=["880 jam", "990 jam", "1.080 jam", "1.100 jam", "3.740 menit"],
+        ans=1, trik="sks x 45 = jam belajar per semester",
+        steps=[("Kunci: 1 sks = 45 jam per semester", 'k'),
+               ("22 sks x 45 jam = 990 jam", 'n'),
+               ("1.080 jam = 24 sks (batas maks semester 3)", 'r'),
+               ("3.740 menit » aturan lama 170 menit/minggu", 'r'),
+               ("22 sks di bawah batas 24 sks » sah", 'n')],
+        res="990 jam")],
+    yt="Soal CPNS Kemdiktisaintek 2026-2027: 1 SKS Berapa Jam Menurut Aturan Terbaru? #Shorts",
+    cap="", tags="#soalcpns #kemdiktisaintek #cpnskemdiktisaintek #sndikti #cpns2026 #formasicpns #fungsionalid",
+)
+
