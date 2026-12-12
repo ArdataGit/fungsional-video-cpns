@@ -58,3 +58,4 @@
 - 13 Des 05.00 TIU Pecahan Kilat (d13_tiu1): drum 2/5 + 35 liter = 3/4, kapasitas 100 L; jebakan 35 liter dianggap 3/4, kunci = selisih pecahan 7/20
 - 13 Des 16.30 TIU Penalaran Analitis Jadwal (d13_log): 5 pegawai presentasi Senin-Jumat, siapa PASTI Jumat = Budi; bedakan pasti vs mungkin
 - 13 Des 22.00 TIU Umur Perbandingan (d13_tiu2): Rina:Sari 5:3, 4 th lagi 3:2, Rina 5 th lalu = 15; trik selisih umur tetap (samakan selisih bagian)
+- FORMASI: 12 Des 2026 YT — Soal CPNS Kemendikdasmen lintas jabatan (11 soal: 3 prinsip pembelajaran mendalam, SPMB jalur mutasi, TKA tidak wajib & tidak menentukan lulus, AKM literasi+numerasi, Dapodik, beban 24 JP - 6x3 = 6 JP, rasio 540:20=27-22 = 5 guru, ketuntasan 28/32 = 87,5%, kelas beragam = berdiferensiasi, perundungan ke TPPK, hadiah ortu minta nilai naik) — naskah VO Gemini dikirim ke Ardi, menunggu audio
