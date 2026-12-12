@@ -2242,3 +2242,148 @@ F['kemendikdasmen_yt_20261212'] = dict(
              ("Menaikkan nilai » tidak jujur & tidak adil", 'r'), ("Tolak dengan sopan, tetap santun", 'n'),
              ("Jelaskan dasar penilaian yang objektif", 'n')], res="Tolak dengan sopan"),
     ])
+
+# 12 Des 2026 - YouTube: Soal CPNS Kementerian ATR/BPN lintas jabatan (VO direkam Ardi via Google AI Studio)
+F['atrbpn_yt_20261212'] = dict(
+    platform='yt', formasi="Kementerian ATR/BPN (Lintas Jabatan)", singkat="ATR/BPN",
+    info=dict(pendidikan="Sesuai formasi di SSCASN (SLTA, D-III, D-IV/S1)",
+              instansi="Kementerian ATR/BPN, Kanwil BPN & Kantor Pertanahan",
+              tugas=["Pendaftaran & pengukuran bidang tanah", "Hak atas tanah & layanan pertanahan",
+                     "Tata ruang & pemanfaatan ruang", "Penanganan sengketa & integritas layanan"]),
+    n_buka="Halo, Sahabat Fungsional! Kali ini kita bahas soal C P N S Kementerian Agraria dan Tata Ruang, Badan Pertanahan Nasional, atau ATR B P N. "
+           "Kementerian ini mengurus pertanahan dan tata ruang, mulai dari pendaftaran dan pengukuran tanah, pemberian hak atas tanah, penataan ruang, sampai penanganan sengketa pertanahan. "
+           "Penempatannya bisa di kementerian pusat, kantor wilayah B P N, atau kantor pertanahan di kabupaten dan kota. "
+           "Nah, di video ini ada sebelas soal teknis seputar pertanahan dan tata ruang yang akan kita bahas bareng. Siapkan kertas dan pena Anda, lalu kita mulai, ya!",
+    n_tutup="Nah, itu tadi sebelas soal C P N S ATR B P N. Berapa skor Anda? Coba tulis di kolom komentar, ya. "
+            "Kalau Anda ingin latihan ratusan soal C P N S ATR B P N lengkap dengan pembahasan terbaru, semuanya ada di fungsional titik id. "
+            "Jangan lupa like, subscribe, dan nyalakan loncengnya, supaya Anda tidak ketinggalan soal formasi berikutnya. Sampai jumpa!",
+    soals=[
+ dict(cat="Hak atas Tanah",
+      q="Mr. Thomas, warga negara asing yang bekerja dan berdomisili di Indonesia, ingin memiliki rumah tapak. Menurut UUPA, "
+        "hak atas tanah yang dapat ia peroleh adalah ...",
+      n_soal="Soal nomor satu. Mister Thomas, warga negara asing yang bekerja dan tinggal di Indonesia, ingin memiliki rumah tapak. "
+             "Menurut UUPA, hak atas tanah apa yang bisa ia peroleh?",
+      opts=["Hak Milik", "Hak Guna Usaha", "Hak Pakai", "Hak Milik atas nama istri WNA", "Hak Guna Bangunan perorangan"],
+      ans=2, trik="Hak Milik hanya untuk WNI",
+      steps=[("UUPA Pasal 21: Hak Milik hanya untuk WNI", 'k'), ("HGU & HGB » untuk WNI / badan hukum Indonesia", 'r'),
+             ("Pinjam nama WNI untuk WNA » batal demi hukum", 'r'), ("WNA berkedudukan di Indonesia: Hak Pakai", 'n'),
+             ("Jawaban: Hak Pakai", 'n')], res="Hak Pakai"),
+ dict(cat="Hak Guna Usaha",
+      q="PT Sawit Makmur mengajukan permohonan hak atas tanah negara seluas 600 hektare untuk usaha perkebunan kelapa sawit. "
+        "Hak atas tanah yang tepat adalah ...",
+      n_soal="Soal nomor dua. P T Sawit Makmur mengajukan permohonan hak atas tanah negara seluas enam ratus hektare untuk usaha perkebunan kelapa sawit. "
+             "Hak atas tanah apa yang tepat?",
+      opts=["Hak Milik", "Hak Guna Usaha", "Hak Guna Bangunan", "Hak Pakai", "Hak Sewa untuk Bangunan"],
+      ans=1, trik="Pertanian/perkebunan = HGU",
+      steps=[("Kata kunci: usaha perkebunan di tanah negara", 'k'), ("HGU: pertanian, perkebunan, perikanan, peternakan", 'n'),
+             ("HGB » untuk mendirikan bangunan", 'r'), ("Hak Milik » tidak untuk PT biasa", 'r'),
+             ("Jawaban: Hak Guna Usaha", 'n')], res="Hak Guna Usaha"),
+ dict(cat="Pendaftaran Tanah",
+      q="Kantor pertanahan mendaftar seluruh bidang tanah di Desa Sukamaju secara serentak dalam satu tahun anggaran atas prakarsa "
+        "pemerintah. Kegiatan ini termasuk pendaftaran tanah ...",
+      n_soal="Soal nomor tiga. Kantor pertanahan mendaftar seluruh bidang tanah di Desa Sukamaju secara serentak dalam satu tahun anggaran, "
+             "atas prakarsa pemerintah. Kegiatan ini termasuk pendaftaran tanah jenis apa?",
+      opts=["Sporadik individual", "Sporadik massal", "Sistematik", "Pemeliharaan data", "Konsolidasi tanah"],
+      ans=2, trik="Serentak + prakarsa pemerintah = sistematik",
+      steps=[("PP 24/1997: sistematik vs sporadik", 'k'), ("Sistematik: serentak, prakarsa pemerintah", 'n'),
+             ("Sporadik » atas permintaan pemilik", 'r'), ("PTSL = contoh pendaftaran sistematik", 'n'),
+             ("Jawaban: sistematik", 'n')], res="Sistematik"),
+ dict(cat="Kekuatan Sertipikat",
+      q="Sertipikat Hak Milik atas nama Bu Sari terbit pada 10 Maret 2020. Ia memperoleh tanah dengan itikad baik dan menguasainya "
+        "secara nyata. Batas akhir pihak lain mengajukan keberatan menurut PP 24/1997 adalah ...",
+      n_soal="Soal nomor empat. Sertipikat Hak Milik atas nama Bu Sari terbit pada sepuluh Maret dua ribu dua puluh. Ia memperoleh tanah itu dengan itikad baik "
+             "dan menguasainya secara nyata. Menurut P P dua puluh empat tahun sembilan puluh tujuh, kapan batas akhir pihak lain mengajukan keberatan?",
+      opts=["10 Maret 2021", "10 Maret 2023", "10 Maret 2025", "10 Maret 2030", "Tidak ada batas waktu"],
+      ans=2, trik="Keberatan maksimal 5 tahun sejak terbit",
+      steps=[("PP 24/1997 Pasal 32 ayat 2", 'k'), ("Syarat: itikad baik + dikuasai nyata", 'n'),
+             ("Keberatan maksimal 5 tahun sejak sertipikat terbit", 'n'), ("10 Maret 2020 + 5 tahun = 10 Maret 2025", 'n'),
+             ("Jebakan: 2030 (dikira 10 tahun)", 'r')], res="10 Maret 2025"),
+ dict(cat="Pengukuran & Pemetaan",
+      q="Pada peta pendaftaran berskala 1:1.000, sebuah bidang tanah berbentuk persegi panjang berukuran 5 cm x 3 cm. "
+        "Luas bidang tanah sebenarnya adalah ...",
+      n_soal="Soal nomor lima. Pada peta pendaftaran berskala satu banding seribu, sebuah bidang tanah berbentuk persegi panjang berukuran lima sentimeter kali tiga sentimeter. "
+             "Berapa luas bidang tanah sebenarnya?",
+      opts=["15 m²", "150 m²", "1.500 m²", "15.000 m²", "150.000 m²"],
+      ans=2, trik="Ubah panjang dulu, baru dikalikan",
+      steps=[("Skala 1:1.000 » 1 cm = 10 m", 'k'), ("5 cm » 50 m, 3 cm » 30 m", 'n'),
+             ("Luas = 50 m x 30 m = 1.500 m²", 'n'), ("Jebakan: 15 cm² x 1.000 = 15.000", 'r'),
+             ("Jawaban: 1.500 m²", 'n')], res="1.500 m²"),
+ dict(cat="Peralihan Hak",
+      q="Pak Andi menjual tanah bersertipikat Hak Milik kepada Bu Rina. Agar peralihan haknya dapat didaftarkan di kantor pertanahan, "
+        "jual beli tersebut harus dibuktikan dengan ...",
+      n_soal="Soal nomor enam. Pak Andi menjual tanah bersertipikat Hak Milik kepada Bu Rina. Agar peralihan haknya bisa didaftarkan di kantor pertanahan, "
+             "jual beli itu harus dibuktikan dengan apa?",
+      opts=["Kuitansi bermeterai", "Surat keterangan kepala desa", "Akta yang dibuat oleh PPAT", "Perjanjian di bawah tangan disaksikan RT",
+            "Akta notaris biasa tentang utang piutang"],
+      ans=2, trik="Peralihan hak tanah = akta PPAT",
+      steps=[("PP 24/1997 Pasal 37", 'k'), ("Peralihan hak dibuktikan dengan akta PPAT", 'n'),
+             ("Kuitansi/surat desa » tidak cukup untuk pendaftaran", 'r'), ("PPAT = pejabat pembuat akta tanah", 'n'),
+             ("Jawaban: akta PPAT", 'n')], res="Akta PPAT"),
+ dict(cat="Asas Pendaftaran Tanah",
+      q="Setiap ada jual beli, pewarisan, atau pemecahan bidang, kantor pertanahan wajib mencatat perubahannya agar data selalu "
+        "sesuai kenyataan di lapangan. Hal ini mencerminkan asas pendaftaran tanah ...",
+      n_soal="Soal nomor tujuh. Setiap ada jual beli, pewarisan, atau pemecahan bidang, kantor pertanahan wajib mencatat perubahannya, supaya data selalu "
+             "sesuai dengan kenyataan di lapangan. Hal ini mencerminkan asas pendaftaran tanah yang mana?",
+      opts=["Sederhana", "Aman", "Terjangkau", "Mutakhir", "Terbuka"],
+      ans=3, trik="Data selalu diperbarui = mutakhir",
+      steps=[("PP 24/1997 Pasal 2: 5 asas", 'k'), ("Sederhana, aman, terjangkau, mutakhir, terbuka", 'n'),
+             ("Mutakhir: data dipelihara & sesuai kenyataan", 'n'), ("Terbuka » data bisa diketahui masyarakat", 'r'),
+             ("Jawaban: mutakhir", 'n')], res="Mutakhir"),
+ dict(cat="Pemanfaatan Ruang",
+      q="Sebuah perusahaan akan membangun gudang logistik. Sebelum mengurus perizinan berusaha, perusahaan wajib memastikan rencana "
+        "lokasinya sesuai rencana tata ruang melalui ...",
+      n_soal="Soal nomor delapan. Sebuah perusahaan akan membangun gudang logistik. Sebelum mengurus perizinan berusaha, perusahaan wajib memastikan rencana lokasinya "
+             "sesuai dengan rencana tata ruang. Dokumen apa yang dimaksud?",
+      opts=["Sertipikat Laik Fungsi", "Kesesuaian Kegiatan Pemanfaatan Ruang (KKPR)", "Izin Mendirikan Bangunan lama",
+            "Surat Keterangan Domisili Usaha", "Analisis dampak lalu lintas"],
+      ans=1, trik="Cocokkan lokasi dengan tata ruang = KKPR",
+      steps=[("Kata kunci: kesesuaian lokasi dengan tata ruang", 'k'), ("Dokumennya: KKPR", 'n'),
+             ("KKPR jadi syarat awal perizinan berusaha", 'n'), ("SLF » setelah bangunan jadi", 'r'),
+             ("Jawaban: KKPR", 'n')], res="KKPR"),
+ dict(cat="Sengketa Batas Tanah",
+      q="Dua warga bertetangga datang ke kantor pertanahan karena berselisih soal batas tanah mereka; patok lama sudah hilang. "
+        "Sebagai petugas, langkah paling tepat ...",
+      n_soal="Soal nomor sembilan. Dua warga bertetangga datang ke kantor pertanahan karena berselisih soal batas tanah mereka, dan patok lamanya sudah hilang. "
+             "Sebagai petugas, langkah apa yang paling tepat?",
+      opts=["Memenangkan warga yang datang lebih dulu", "Menyuruh mereka langsung menggugat ke pengadilan",
+            "Memfasilitasi mediasi, mencocokkan data fisik dan yuridis, lalu pengukuran ulang yang disaksikan kedua pihak", "Memasang patok baru sesuai keinginan salah satu pihak",
+            "Menolak karena bukan urusan kantor pertanahan"],
+      ans=2, scores=[1, 2, 5, 1, 1], trik="Mediasi + cek data + ukur bersama",
+      steps=[("Sengketa batas bisa ditangani lewat mediasi", 'k'), ("Memihak salah satu pihak » tidak netral", 'r'),
+             ("Langsung ke pengadilan » mediasi belum dicoba", 'r'), ("Cek data fisik & yuridis di buku tanah", 'n'),
+             ("Ukur ulang disaksikan kedua pihak", 'n')], res="Mediasi & ukur ulang"),
+ dict(cat="Integritas Layanan",
+      q="Seorang pemohon menyelipkan amplop berisi uang di map berkasnya dan meminta sertipikatnya didahulukan melampaui antrean. "
+        "Sikap Anda ...",
+      n_soal="Soal nomor sepuluh. Seorang pemohon menyelipkan amplop berisi uang di map berkasnya, dan meminta sertipikatnya didahulukan melampaui antrean. "
+             "Bagaimana sikap Anda?",
+      opts=["Menerima karena tidak diminta", "Menerima lalu memasukkan ke kotak amal kantor",
+            "Mengembalikan amplop dengan sopan, menjelaskan layanan sesuai urutan, dan melapor bila dipaksa", "Memproses lebih cepat tanpa menerima uang",
+            "Memarahi pemohon di depan umum"],
+      ans=2, scores=[1, 2, 5, 2, 2], trik="Tolak, layani sesuai antrean",
+      steps=[("Uang untuk mempercepat layanan = suap/gratifikasi", 'k'), ("Diterima lalu disumbangkan » tetap menerima", 'r'),
+             ("Mendahulukan » tidak adil bagi pemohon lain", 'r'), ("Kembalikan dengan sopan & tegas", 'n'),
+             ("Laporkan bila ada tekanan", 'n')], res="Tolak dengan sopan"),
+ dict(cat="Sertipikat Elektronik",
+      q="Seorang warga cemas karena sertipikat tanahnya kini berbentuk elektronik dan ia khawatir tidak sah di pengadilan. "
+        "Penjelasan paling tepat dari petugas ...",
+      n_soal="Soal nomor sebelas. Seorang warga cemas karena sertipikat tanahnya kini berbentuk elektronik, dan ia khawatir tidak sah di pengadilan. "
+             "Penjelasan apa yang paling tepat dari petugas?",
+      opts=["Membenarkan bahwa sertipikat elektronik belum sah", "Menyarankan tetap menyimpan fotokopi sertipikat lama sebagai bukti utama",
+            "Menjelaskan sertipikat elektronik dan hasil cetaknya sah sebagai alat bukti, lalu menunjukkan cara mengeceknya", "Menyuruh warga bertanya ke pengacara",
+            "Mengatakan semua sertipikat lama otomatis hangus"],
+      ans=2, scores=[1, 2, 5, 2, 1], trik="Edukasi: sah + cara cek",
+      steps=[("Sertipikat elektronik diatur Permen ATR/BPN", 'k'), ("Dokumen elektronik & cetaknya = alat bukti sah", 'n'),
+             ("Membenarkan kekhawatiran » informasi keliru", 'r'), ("Sertipikat lama tidak otomatis hangus", 'r'),
+             ("Edukasi + tunjukkan cara cek keaslian", 'n')], res="Sah, jelaskan cara cek"),
+    ])
+
+def _pindah_kunci(cfg, peta):
+    """Pindahkan opsi benar ke posisi baru (indeks soal -> indeks opsi) agar kunci jawaban tersebar."""
+    for qi, t in peta.items():
+        s = cfg['soals'][qi]; a = s['ans']
+        s['opts'].insert(t, s['opts'].pop(a))
+        if 'scores' in s: s['scores'].insert(t, s['scores'].pop(a))
+        s['ans'] = t
+
+_pindah_kunci(F['atrbpn_yt_20261212'], {0: 0, 2: 3, 5: 4, 8: 1, 9: 3, 10: 0})
