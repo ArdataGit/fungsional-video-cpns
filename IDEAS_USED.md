@@ -59,3 +59,6 @@
 - 13 Des 16.30 TIU Penalaran Analitis Jadwal (d13_log): 5 pegawai presentasi Senin-Jumat, siapa PASTI Jumat = Budi; bedakan pasti vs mungkin
 - 13 Des 22.00 TIU Umur Perbandingan (d13_tiu2): Rina:Sari 5:3, 4 th lagi 3:2, Rina 5 th lalu = 15; trik selisih umur tetap (samakan selisih bagian)
 - FORMASI: 12 Des 2026 YT — Soal CPNS Kemendikdasmen lintas jabatan (11 soal: 3 prinsip pembelajaran mendalam, SPMB jalur mutasi, TKA tidak wajib & tidak menentukan lulus, AKM literasi+numerasi, Dapodik, beban 24 JP - 6x3 = 6 JP, rasio 540:20=27-22 = 5 guru, ketuntasan 28/32 = 87,5%, kelas beragam = berdiferensiasi, perundungan ke TPPK, hadiah ortu minta nilai naik) — VO Gemini TTS (satu file dari Ardi, dipotong split_vo.py), render 13m31s
+- 14 Des 05.00 TIU Untung Rugi Berantai (d14_tiu1): pengepul untung 20% lalu grosir rugi 10%, toko bayar Rp118.800, harga beli awal Rp110.000; jebakan untung netto 10% (108.000), kunci pengali 1,2 x 0,9 = 1,08
+- 14 Des 16.30 TWK Empat Konsensus: daerah mau pisah karena beda budaya (d14_twk): yang paling langsung dilanggar = NKRI (bentuk negara); jebakan Bhinneka/Pancasila
+- 14 Des 22.00 TIU Himpunan Irisan Terkecil (d14_tiu2): 40 pegawai, Excel 28, Word 25, paling sedikit keduanya = 13 (28+25-40); jebakan 25 (irisan terbesar)

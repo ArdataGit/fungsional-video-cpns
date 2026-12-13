@@ -12,3 +12,6 @@
 - TIU | Pecahan Kilat: Tambahan = Selisih Pecahan | Drum 2/5 + 35 L = 3/4; jebakan menganggap 35 L = 3/4. (dipakai 13 Des 05.00, d13_tiu1)
 - TIU | Penalaran Analitis Jadwal: Siapa yang PASTI | Dedi Senin, Citra Selasa, Budi Jumat; bedakan pasti dan mungkin. (dipakai 13 Des 16.30, d13_log)
 - TIU | Umur Perbandingan 5:3 -> 3:2 (selisih umur tetap) | Samakan selisih bagian; beda dari umur ayah-anak jumlah. (dipakai 13 Des 22.00, d13_tiu2)
+- TIU | Untung Rugi Berantai (rantai pengali 1,2 x 0,9 = 1,08) | Untung 20% lalu rugi 10% bukan untung 10%; harga beli awal dari harga akhir. (dipakai 14 Des 05.00, d14_tiu1)
+- TWK | Empat Konsensus: Kasus Separatisme | Pisah wilayah = serangan pada bentuk negara (NKRI), bukan Bhinneka/Pancasila. (dipakai 14 Des 16.30, d14_twk)
+- TIU | Himpunan: Irisan Paling Sedikit/Banyak | Irisan min = A + B - total; irisan maks = angka lebih kecil. (dipakai 14 Des 22.00, d14_tiu2)
