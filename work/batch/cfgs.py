@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-CTA = "Komen SOAL, kami kirim soal dan pembahasan gratis. Paket soal lengkap di fungsional titik id."
+CTA = "Follow dan komen SOAL, kami kirim soal dan pembahasan gratis. Paket soal lengkap di fungsional titik id."
 V = {}
 V['analitis'] = dict(
  header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q="Mau latihan soal TIU HOTS lainnya?",
@@ -945,3 +945,52 @@ V['d14_tiu2'] = dict(
  cap="Soal CPNS 2026 TIU himpunan: dari 40 pegawai, 28 bisa Excel dan 25 bisa Word, paling sedikit berapa yang bisa keduanya? Awas jebakan irisan terkecil dan terbesar! Latihan soal TIU himpunan diagram Venn lengkap dengan pembahasan dan trik cepat. Tulis jawabanmu di komentar! 👇",
  tags="#soaltiu #himpunan #diagramvenn #tiucpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattiu #fungsionalid",
  ytags=["soal TIU","himpunan","diagram Venn","TIU CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TIU","trik cepat TIU"])
+
+CQ2 = "Follow dan komen SOAL, kami kirim soal + pembahasan gratis"
+V['d15_tiu1'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q=CQ2,
+ hook=("PEKERJAAN • TIU", "KERJA BERSAMA", "BERAPA HARI LAGI?", "Soal HOTS CPNS 2026: Andi duluan, Budi menyusul!",
+       [("Andi","12 hari",'BLUE'),("Budi","6 hari",'PINK'),("Andi duluan","3 hari",'GREEN')]),
+ n_hook="Soal TIU kerja bersama. Andi mulai duluan, baru Budi menyusul. Berapa hari lagi pekerjaan selesai? Awas jebakan! Coba jawab dulu!",
+ n_soal="Andi sendirian dapat menyelesaikan suatu pekerjaan dalam dua belas hari, sedangkan Budi sendirian dalam enam hari. Andi bekerja sendiri selama tiga hari, lalu Budi bergabung. Berapa hari lagi pekerjaan selesai sejak Budi bergabung? Waktumu lima belas detik!",
+ qtext="Andi sendirian menyelesaikan pekerjaan dalam 12 hari, Budi sendirian dalam 6 hari. Andi bekerja sendiri 3 hari, lalu Budi bergabung. Pekerjaan selesai berapa hari sejak Budi bergabung?",
+ opts=[('A',"2 hari"),('B',"3 hari"),('C',"4 hari"),('D',"6 hari"),('E',"9 hari")], ans='B',
+ bahas_title="PEKERJAAN = PECAHAN PER HARI", ans_text="JAWABAN: B",
+ intro="Pembahasan.",
+ items=[('1',"Andi 1/12 per hari; Budi 1/6 per hari",'n',None,"Pertama, ubah jadi pecahan per hari. Andi satu per dua belas pekerjaan per hari, Budi satu per enam."),
+        ('2',"Andi 3 hari = 3/12 = 1/4, sisa 3/4",'n',None,"Kedua, Andi sendiri tiga hari, jadi sudah selesai tiga per dua belas, yaitu seperempat. Sisanya tiga perempat."),
+        ('3',"Berdua: 1/12 + 2/12 = 3/12 = 1/4 per hari",'n',None,"Ketiga, kalau berdua, satu per dua belas tambah dua per dua belas, sama dengan seperempat pekerjaan per hari."),
+        ('4',"Sisa 3/4 : 1/4 = 3 hari",'k',None,"Keempat, sisa tiga perempat dibagi seperempat per hari, hasilnya tiga hari."),
+        ('C·D',"4 = berdua dari awal; 6 = Budi sendiri",'x',None,"Opsi C dan D salah. Empat hari adalah waktu kalau mereka bekerja berdua sejak awal, dan enam hari adalah waktu Budi sendirian."),
+        ('A·E',"2 dan 9 hari hanya tebakan",'x',None,"Opsi A dan E salah, tidak punya dasar hitungan.")],
+ n_ans="Jadi jawaban yang tepat adalah B, tiga hari.",
+ trik=[("Ubah waktu jadi pecahan per hari, lalu jumlahkan",[]),("Kurangi dulu bagian yang sudah dikerjakan",[])],
+ n_trik=["Trik cepat!","Satu, ubah waktu jadi pecahan per hari, lalu jumlahkan kecepatan berdua.","Dua, kurangi dulu bagian yang sudah dikerjakan sendirian, baru bagi dengan kecepatan berdua.","Jawabannya B, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Kerja Bersama HOTS CPNS 2026 | Andi 12 Hari, Budi 6 Hari, Andi Mulai Duluan",
+ cap="Soal CPNS 2026 TIU kerja bersama: Andi 12 hari, Budi 6 hari, Andi mulai duluan 3 hari, berapa hari lagi sampai selesai? Awas jebakan menganggap mereka bekerja berdua dari awal! Latihan soal TIU soal cerita pekerjaan lengkap dengan pembahasan dan trik pecahan per hari. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltiu #soalcerita #kerjabersama #tiucpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattiu #fungsionalid",
+ ytags=["soal TIU","soal cerita pekerjaan","kerja bersama","TIU CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TIU","trik cepat TIU"])
+
+V['d15_x2'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q=CQ2,
+ hook=("SILOGISME • TIU", "JIKA - MAKA", "BOLEH IKUT CAT?", "Soal HOTS CPNS 2026: balik arah premisnya!",
+       [("Berkas","lengkap",'BLUE'),("Lolos","administrasi",'PINK'),("Dedi","tidak ikut CAT",'RED')]),
+ n_hook="Soal TIU silogisme jika maka. Dedi tidak boleh ikut CAT. Apa yang pasti benar? Awas jebakan membalik arah premis! Coba jawab dulu!",
+ n_soal="Premis satu: jika berkas lengkap, maka peserta lolos administrasi. Premis dua: jika peserta lolos administrasi, maka peserta boleh ikut CAT. Premis tiga: Dedi tidak boleh ikut CAT. Kesimpulan mana yang pasti benar? Waktumu lima belas detik!",
+ qtext="P1: Jika berkas lengkap, maka lolos administrasi. P2: Jika lolos administrasi, maka boleh ikut CAT. P3: Dedi tidak boleh ikut CAT. Kesimpulan yang PASTI benar adalah ...",
+ opts=[('A',"Dedi tidak lolos administrasi dan berkasnya tidak lengkap"),('B',"Berkas Dedi lengkap, tetapi ia tidak lolos administrasi"),('C',"Dedi lolos administrasi, tetapi tidak boleh ikut CAT"),('D',"Berkas Dedi lengkap dan ia boleh ikut CAT"),('E',"Dedi lolos administrasi, berkasnya belum tentu lengkap")], ans='A',
+ bahas_title="BALIK PANAH, BALIK NEGASI", ans_text="JAWABAN: A",
+ intro="Pembahasan.",
+ items=[('1',"Rantai: Lengkap » Lolos adm » Boleh CAT",'n',None,"Pertama, susun rantainya. Berkas lengkap, lalu lolos administrasi, lalu boleh ikut CAT."),
+        ('2',"P3: Dedi TIDAK boleh CAT, ujung rantai gagal",'n',None,"Kedua, Dedi tidak boleh ikut CAT. Artinya ujung rantai tidak terpenuhi."),
+        ('3',"Kontraposisi: tidak CAT » tidak lolos adm",'n',None,"Ketiga, balik panah dan balik negasi. Tidak boleh CAT berarti tidak lolos administrasi."),
+        ('4',"Tidak lolos adm » berkas tidak lengkap",'k',None,"Keempat, dengan cara yang sama, tidak lolos administrasi berarti berkas tidak lengkap. Jadi jawabannya A."),
+        ('B·D',"Berkas lengkap = melanggar rantai",'x',None,"Opsi B dan D salah. Kalau berkas lengkap, Dedi pasti lolos dan boleh ikut CAT."),
+        ('C·E',"Lolos adm = pasti boleh CAT",'x',None,"Opsi C dan E salah. Kalau lolos administrasi, Dedi pasti boleh ikut CAT.")],
+ n_ans="Jadi jawaban yang tepat adalah A.",
+ trik=[("Jika P maka Q: Q gagal, P pasti gagal",[]),("Jangan balik tanpa negasi!",[])],
+ n_trik=["Trik cepat!","Satu, jika P maka Q. Kalau Q tidak terjadi, P pasti tidak terjadi.","Dua, jangan membalik arah tanpa menegasikan. Q terjadi belum tentu P terjadi.","Jawabannya A, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Silogisme Jika-Maka HOTS CPNS 2026 | Dedi Tidak Boleh Ikut CAT, Apa yang Pasti?",
+ cap="Soal CPNS 2026 TIU silogisme jika-maka: berkas lengkap, lolos administrasi, boleh ikut CAT, Dedi tidak boleh ikut CAT, kesimpulan mana yang PASTI benar? Awas jebakan membalik arah premis! Latihan soal TIU silogisme kontraposisi lengkap dengan pembahasan dan trik balik panah balik negasi. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltiu #silogisme #kontraposisi #tiucpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattiu #fungsionalid",
+ ytags=["soal TIU","silogisme","kontraposisi","TIU CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TIU","trik cepat TIU"])

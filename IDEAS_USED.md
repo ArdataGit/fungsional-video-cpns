@@ -62,3 +62,5 @@
 - 14 Des 05.00 TIU Untung Rugi Berantai (d14_tiu1): pengepul untung 20% lalu grosir rugi 10%, toko bayar Rp118.800, harga beli awal Rp110.000; jebakan untung netto 10% (108.000), kunci pengali 1,2 x 0,9 = 1,08
 - 14 Des 16.30 TWK Empat Konsensus: daerah mau pisah karena beda budaya (d14_twk): yang paling langsung dilanggar = NKRI (bentuk negara); jebakan Bhinneka/Pancasila
 - 14 Des 22.00 TIU Himpunan Irisan Terkecil (d14_tiu2): 40 pegawai, Excel 28, Word 25, paling sedikit keduanya = 13 (28+25-40); jebakan 25 (irisan terbesar)
+- 15 Des 05.00 TIU Kerja Bersama (d15_tiu1): Andi 12 hari, Budi 6 hari, Andi mulai duluan 3 hari, sisa 3/4 : 1/4 = 3 hari setelah Budi bergabung; jebakan 4 hari (berdua dari awal) dan 6 hari
+- 15 Des 20.00 TIU Silogisme Jika-Maka / kontraposisi (d15_x2): berkas lengkap » lolos adm » boleh CAT, Dedi tidak boleh CAT = tidak lolos adm DAN berkas tidak lengkap; jebakan membalik arah premis. CTA baru: "Follow dan komen SOAL" (CTA di cfgs.py, CQ2)
