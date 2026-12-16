@@ -66,3 +66,5 @@
 - 15 Des 20.00 TIU Silogisme Jika-Maka / kontraposisi (d15_x2): berkas lengkap » lolos adm » boleh CAT, Dedi tidak boleh CAT = tidak lolos adm DAN berkas tidak lengkap; jebakan membalik arah premis. CTA baru: "Follow dan komen SOAL" (CTA di cfgs.py, CQ2)
 - 16 Des 05.00 TIU Menyusul (d16_tiu1): Rudi 08.00 60 km/jam, Sari 10.00 80 km/jam, menyusul 16.00; jebakan hitung dari 08.00 (14.00) atau 120:80 (11.30); kunci selisih jarak : selisih kecepatan dari jam berangkat yang belakang
 - 16 Des 20.00 TWK Empat Konsensus: dasar negara diganti ideologi satu golongan (d16_twk): paling langsung dilanggar = Pancasila (dasar negara); jebakan UUD/NKRI/Bhinneka
+- 17 Des 05.00 TIU Kadar Campuran (d17_tiu1): 30 L kadar 20% + 20 L kadar 45% = 30%; jebakan rata-rata biasa 32,5%, kunci total garam : total larutan
+- 17 Des 20.00 TWK Pancasila Ideologi Terbuka (d17_x2): nilai dasar (sila) tetap, nilai instrumental & praksis menyesuaikan zaman; jebakan "sila boleh diubah"
