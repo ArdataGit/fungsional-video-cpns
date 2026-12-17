@@ -68,3 +68,5 @@
 - 16 Des 20.00 TWK Empat Konsensus: dasar negara diganti ideologi satu golongan (d16_twk): paling langsung dilanggar = Pancasila (dasar negara); jebakan UUD/NKRI/Bhinneka
 - 17 Des 05.00 TIU Kadar Campuran (d17_tiu1): 30 L kadar 20% + 20 L kadar 45% = 30%; jebakan rata-rata biasa 32,5%, kunci total garam : total larutan
 - 17 Des 20.00 TWK Pancasila Ideologi Terbuka (d17_x2): nilai dasar (sila) tetap, nilai instrumental & praksis menyesuaikan zaman; jebakan "sila boleh diubah"
+- 18 Des 05.00 TIU Silogisme Sebagian (d18_tiu1): semua lulus seleksi = terlatih, sebagian terlatih = berprestasi; yang PASTI = sebagian berprestasi = terlatih (sebagian boleh dibalik); jebakan sebagian lulus berprestasi / semua
+- 18 Des 20.00 TWK Empat Konsensus: aturan di atas konstitusi (d18_x2): hukum dasar tertulis = UUD NRI 1945; jebakan Pancasila (dasar negara)
