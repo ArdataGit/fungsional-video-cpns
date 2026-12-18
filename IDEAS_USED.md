@@ -70,3 +70,5 @@
 - 17 Des 20.00 TWK Pancasila Ideologi Terbuka (d17_x2): nilai dasar (sila) tetap, nilai instrumental & praksis menyesuaikan zaman; jebakan "sila boleh diubah"
 - 18 Des 05.00 TIU Silogisme Sebagian (d18_tiu1): semua lulus seleksi = terlatih, sebagian terlatih = berprestasi; yang PASTI = sebagian berprestasi = terlatih (sebagian boleh dibalik); jebakan sebagian lulus berprestasi / semua
 - 18 Des 20.00 TWK Empat Konsensus: aturan di atas konstitusi (d18_x2): hukum dasar tertulis = UUD NRI 1945; jebakan Pancasila (dasar negara)
+- 19 Des 05.00 TIU Perahu & Arus Sungai (d19_tiu1): 36 km, searah 2 jam (18), melawan 3 jam (12), arus = (18-12)/2 = 3; jebakan 6 (selisih tanpa dibagi dua) dan 15 (kecepatan perahu)
+- 19 Des 20.00 TIU Silogisme Premis Negatif (d19_x2): tidak ada terlambat = teladan, sebagian senior = teladan; yang PASTI = sebagian senior bukan terlambat; jebakan semua/tidak ada senior terlambat. (FB Page expired, hanya IG/TikTok/YT terjadwal)
