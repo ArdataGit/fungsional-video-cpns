@@ -72,3 +72,5 @@
 - 18 Des 20.00 TWK Empat Konsensus: aturan di atas konstitusi (d18_x2): hukum dasar tertulis = UUD NRI 1945; jebakan Pancasila (dasar negara)
 - 19 Des 05.00 TIU Perahu & Arus Sungai (d19_tiu1): 36 km, searah 2 jam (18), melawan 3 jam (12), arus = (18-12)/2 = 3; jebakan 6 (selisih tanpa dibagi dua) dan 15 (kecepatan perahu)
 - 19 Des 20.00 TIU Silogisme Premis Negatif (d19_x2): tidak ada terlambat = teladan, sebagian senior = teladan; yang PASTI = sebagian senior bukan terlambat; jebakan semua/tidak ada senior terlambat. (FB Page expired, hanya IG/TikTok/YT terjadwal)
+- 20 Des 05.00 TIU Umur Ayah & Anak (d20_tiu1): jumlah 54, 6 th lalu Ayah 5x Dika, Dika = 13 (Ayah 41); jebakan 54:6 = 9; kunci mundurkan jumlah (54-12=42, 42:6=7, +6)
+- 20 Des 20.00 TWK Bhinneka Tunggal Ika (d20_x2): bupati wajibkan satu adat+bahasa agar bersatu; persatuan = hormati perbedaan, bukan seragam; jebakan A/E (seragam/hapus adat). (FB Page expired, hanya IG/TikTok/YT terjadwal)
