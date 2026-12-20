@@ -74,3 +74,5 @@
 - 19 Des 20.00 TIU Silogisme Premis Negatif (d19_x2): tidak ada terlambat = teladan, sebagian senior = teladan; yang PASTI = sebagian senior bukan terlambat; jebakan semua/tidak ada senior terlambat. (FB Page expired, hanya IG/TikTok/YT terjadwal)
 - 20 Des 05.00 TIU Umur Ayah & Anak (d20_tiu1): jumlah 54, 6 th lalu Ayah 5x Dika, Dika = 13 (Ayah 41); jebakan 54:6 = 9; kunci mundurkan jumlah (54-12=42, 42:6=7, +6)
 - 20 Des 20.00 TWK Bhinneka Tunggal Ika (d20_x2): bupati wajibkan satu adat+bahasa agar bersatu; persatuan = hormati perbedaan, bukan seragam; jebakan A/E (seragam/hapus adat). (FB Page expired, hanya IG/TikTok/YT terjadwal)
+- 21 Des 05.00 TIU Pekerja & Hari (d21_tiu1): 12 pekerja 20 hari, setelah 5 hari 3 keluar, sisa = 180 pekerja-hari : 9 = 20 hari; jebakan 15 (20-5) dan 25 (total hari). (hanya IG/TikTok/YT)
+- 21 Des 20.00 TIU Silogisme Dua Premis Sebagian (d21_x2): sebagian honorer = operator, sebagian operator = pelatihan; tidak ada kesimpulan yang pasti (D); jebakan A/C (mungkin, bukan pasti). (hanya IG/TikTok/YT)
