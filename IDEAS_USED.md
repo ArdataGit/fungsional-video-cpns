@@ -76,3 +76,5 @@
 - 20 Des 20.00 TWK Bhinneka Tunggal Ika (d20_x2): bupati wajibkan satu adat+bahasa agar bersatu; persatuan = hormati perbedaan, bukan seragam; jebakan A/E (seragam/hapus adat). (FB Page expired, hanya IG/TikTok/YT terjadwal)
 - 21 Des 05.00 TIU Pekerja & Hari (d21_tiu1): 12 pekerja 20 hari, setelah 5 hari 3 keluar, sisa = 180 pekerja-hari : 9 = 20 hari; jebakan 15 (20-5) dan 25 (total hari). (hanya IG/TikTok/YT)
 - 21 Des 20.00 TIU Silogisme Dua Premis Sebagian (d21_x2): sebagian honorer = operator, sebagian operator = pelatihan; tidak ada kesimpulan yang pasti (D); jebakan A/C (mungkin, bukan pasti). (hanya IG/TikTok/YT)
+- 22 Des 05.00 TIU Proyek Terhenti (d22_tiu1): 24 pekerja 30 hari, setelah 10 hari terhenti 4 hari, tambah 6 pekerja (480:16=30); jebakan 30 (total pekerja). (hanya IG/TikTok/YT)
+- 22 Des 20.00 TIU Silogisme Atau (d22_x2): lolos = komputer atau bahasa, bahasa » wawancara, Dimas tidak wawancara = pasti punya komputer (C). (hanya IG/TikTok/YT)
