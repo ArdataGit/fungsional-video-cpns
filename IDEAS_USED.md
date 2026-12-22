@@ -78,3 +78,5 @@
 - 21 Des 20.00 TIU Silogisme Dua Premis Sebagian (d21_x2): sebagian honorer = operator, sebagian operator = pelatihan; tidak ada kesimpulan yang pasti (D); jebakan A/C (mungkin, bukan pasti). (hanya IG/TikTok/YT)
 - 22 Des 05.00 TIU Proyek Terhenti (d22_tiu1): 24 pekerja 30 hari, setelah 10 hari terhenti 4 hari, tambah 6 pekerja (480:16=30); jebakan 30 (total pekerja). (hanya IG/TikTok/YT)
 - 22 Des 20.00 TIU Silogisme Atau (d22_x2): lolos = komputer atau bahasa, bahasa » wawancara, Dimas tidak wawancara = pasti punya komputer (C). (hanya IG/TikTok/YT)
+- 23 Des 05.00 TIU Silogisme Semua + Tidak Ada (d23_tiu1): semua peserta diklat bersertifikat, tidak ada bersertifikat ditolak promosi; PASTI = tidak ada peserta diklat ditolak promosi (C); jebakan membalik "semua" (A/D), E belum tentu. (hanya IG/TikTok/YT)
+- 23 Des 22.00 TWK Perubahan UUD 1945 Pasal 37 (d23_x2): usul diagendakan min 1/3 anggota MPR (B); jebakan 2/3 = kehadiran sidang, 50%+1 = putusan. (hanya IG/TikTok/YT)
