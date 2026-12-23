@@ -80,3 +80,5 @@
 - 22 Des 20.00 TIU Silogisme Atau (d22_x2): lolos = komputer atau bahasa, bahasa » wawancara, Dimas tidak wawancara = pasti punya komputer (C). (hanya IG/TikTok/YT)
 - 23 Des 05.00 TIU Silogisme Semua + Tidak Ada (d23_tiu1): semua peserta diklat bersertifikat, tidak ada bersertifikat ditolak promosi; PASTI = tidak ada peserta diklat ditolak promosi (C); jebakan membalik "semua" (A/D), E belum tentu. (hanya IG/TikTok/YT)
 - 23 Des 22.00 TWK Perubahan UUD 1945 Pasal 37 (d23_x2): usul diagendakan min 1/3 anggota MPR (B); jebakan 2/3 = kehadiran sidang, 50%+1 = putusan. (hanya IG/TikTok/YT)
+- 24 Des 05.00 TIU Rata-rata Gabungan (d24_tiu1): rata-rata 9 peserta 72, 10 peserta 74, nilai Rani = 740-648 = 92 (D); jebakan 76 (74+2) dan 90 (2 x 9 bukan 2 x 10). (hanya IG/TikTok/YT)
+- 24 Des 20.00 TIU Silogisme Semua + Sebagian Tidak (d24_x2): semua auditor teliti, sebagian pegawai tidak teliti; PASTI = sebagian pegawai bukan auditor (B) via kontraposisi; jebakan A membalik semua, E belum tentu. (hanya IG/TikTok/YT)
