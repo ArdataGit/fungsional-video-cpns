@@ -82,3 +82,5 @@
 - 23 Des 22.00 TWK Perubahan UUD 1945 Pasal 37 (d23_x2): usul diagendakan min 1/3 anggota MPR (B); jebakan 2/3 = kehadiran sidang, 50%+1 = putusan. (hanya IG/TikTok/YT)
 - 24 Des 05.00 TIU Rata-rata Gabungan (d24_tiu1): rata-rata 9 peserta 72, 10 peserta 74, nilai Rani = 740-648 = 92 (D); jebakan 76 (74+2) dan 90 (2 x 9 bukan 2 x 10). (hanya IG/TikTok/YT)
 - 24 Des 20.00 TIU Silogisme Semua + Sebagian Tidak (d24_x2): semua auditor teliti, sebagian pegawai tidak teliti; PASTI = sebagian pegawai bukan auditor (B) via kontraposisi; jebakan A membalik semua, E belum tentu. (hanya IG/TikTok/YT)
+- 25 Des (BELUM TERJADWAL: Tebar media storage penuh 10/10 GB saat unggah 24 Des 21.20) 05.00 TIU Pipa & Bak Bocor (d25_tiu1): A 6 jam, B 12 jam, bocor 36 jam, 1/6+1/12-1/36 = 2/9 = 4,5 jam (C); jebakan 4 jam (lupa bocor), 3,6 jam (bocor dijumlah)
+- 25 Des (BELUM TERJADWAL, sama) 20.00 TWK Fungsi 4 Konsensus (d25_x2): Pancasila dasar negara, UUD hukum dasar tertulis, NKRI bentuk negara, Bhinneka semboyan; jawaban C (NKRI - bentuk negara); jebakan Pancasila/UUD tertukar. Entri sudah ada di cfgs.py: render ulang + jadwalkan setelah storage Tebar lega.
