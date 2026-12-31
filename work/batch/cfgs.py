@@ -1614,3 +1614,6 @@ V['d31_x2'] = dict(
  cap="Soal CPNS 2026 TWK UUD 1945: MPR 600 anggota memutus usul pemberhentian Presiden, berapa suara setuju paling sedikit? Awas jebakan 2/3 dari seluruh anggota! Latihan soal TWK UUD 1945 Pasal 7B HOTS lengkap dengan pembahasan dan trik cepat. Tulis jawabanmu di komentar! 👇",
  tags="#soaltwk #uud1945 #pasal7b #mpr #twkcpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattwk #fungsionalid",
  ytags=["soal TWK","UUD 1945","Pasal 7B","MPR","TWK CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TWK"])
+
+V['d01_tiu1'] = dict(V['d28_tiu1'])
+V['d01_x2'] = dict(V['d28_x2'])
