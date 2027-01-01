@@ -1617,3 +1617,51 @@ V['d31_x2'] = dict(
 
 V['d01_tiu1'] = dict(V['d28_tiu1'])
 V['d01_x2'] = dict(V['d28_x2'])
+
+V['d02_tiu1'] = dict(
+ header="SOAL CPNS TIU", paket="Paket Soal CPNS TIU", cta_q=CQ2,
+ hook=("RATA-RATA • TIU", "PESERTA BARU MASUK", "NILAINYA BERAPA?", "Soal HOTS CPNS 2026: awas jebakan 67!",
+       [("7 peserta","rata 64",'BLUE'),("Masuk 1","rata naik 3",'PINK'),("Nilai baru","berapa?",'GREEN')]),
+ n_hook="Soal TIU hitung cepat rata-rata. Tujuh peserta punya rata-rata enam puluh empat. Satu peserta baru masuk, rata-rata naik tiga. Berapa nilai peserta baru? Awas jebakan! Coba jawab dulu!",
+ n_soal="Rata-rata nilai tujuh peserta tryout adalah enam puluh empat. Setelah satu peserta baru bergabung, rata-rata seluruh peserta naik tiga. Berapa nilai peserta baru itu? Waktumu lima belas detik!",
+ qtext="Rata-rata nilai 7 peserta adalah 64. Setelah satu peserta baru bergabung, rata-rata naik 3. Nilai peserta baru adalah ...",
+ opts=[('A',"67"),('B',"76"),('C',"85"),('D',"88"),('E',"91")], ans='D',
+ bahas_title="BANDINGKAN TOTAL LAMA DAN BARU", ans_text="JAWABAN: D",
+ intro="Pembahasan.",
+ items=[('1',"Total lama = 7 x 64 = 448",'n',None,"Pertama, total nilai tujuh peserta sama dengan tujuh kali enam puluh empat, yaitu empat ratus empat puluh delapan."),
+        ('2',"Rata-rata baru = 64 + 3 = 67, peserta jadi 8",'n',None,"Kedua, rata-rata baru enam puluh tujuh, dan pesertanya sekarang delapan orang."),
+        ('3',"Total baru = 8 x 67 = 536 -> 536 - 448 = 88",'k',None,"Ketiga, total baru delapan kali enam puluh tujuh sama dengan lima ratus tiga puluh enam. Dikurangi total lama, nilai peserta baru delapan puluh delapan. Itu opsi D."),
+        ('A',"Jebakan: 67 (rata-rata baru, bukan nilainya)",'x',None,"Opsi A jebakan. Enam puluh tujuh itu rata-rata barunya, bukan nilai peserta baru."),
+        ('C',"Jebakan: 85 (kenaikan dikali 7)",'x',None,"Opsi C jebakan. Delapan puluh lima muncul kalau kenaikan dikali tujuh, padahal yang naik rata-ratanya delapan orang."),
+        ('B·E',"76 dan 91 tidak ada dasarnya",'x',None,"Opsi B dan E tidak ada dasarnya.")],
+ n_ans="Jadi jawaban yang tepat adalah D.",
+ trik=[("Nilai baru = rata lama + kenaikan x jumlah BARU",[]),("64 + 3 x 8 = 88",[])],
+ n_trik=["Trik cepat!","Satu, nilai orang baru sama dengan rata-rata lama ditambah kenaikan dikali jumlah orang yang baru, bukan yang lama.","Dua, enam puluh empat tambah tiga kali delapan sama dengan delapan puluh delapan.","Jawabannya D, selesai dalam sepuluh detik!"],
+ yt="Soal TIU Rata-rata HOTS CPNS 2026 | Peserta Baru Masuk, Nilainya Berapa?",
+ cap="Soal CPNS 2026 TIU hitung cepat rata-rata: rata-rata 7 peserta 64, satu peserta baru masuk dan rata-rata naik 3. Berapa nilai peserta baru? Awas jebakan 67! Latihan soal TIU rata-rata HOTS lengkap dengan pembahasan dan trik cepat. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltiu #ratarata #hitungcepat #tiucpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattiu #fungsionalid",
+ ytags=["soal TIU","rata-rata","hitung cepat","TIU CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TIU","trik cepat TIU"])
+
+V['d02_x2'] = dict(
+ header="SOAL CPNS TWK", paket="Paket Soal CPNS TWK", cta_q=CQ2,
+ hook=("UUD 1945 • TWK", "PASAL 7B AYAT 3", "BERAPA DUKUNGAN?", "Soal HOTS TWK CPNS 2026: awas tertukar!",
+       [("DPR","570 orang",'BLUE'),("Hadir","480",'PINK'),("Dukung","min 2/3",'GREEN')]),
+ n_hook="Soal TWK UUD Dua Lima Empat Lima. DPR meminta Mahkamah Konstitusi memeriksa dugaan pelanggaran Presiden. Berapa dukungan paling sedikit? Coba jawab dulu!",
+ n_soal="Misalkan anggota DPR berjumlah lima ratus tujuh puluh orang. Sidang dihadiri empat ratus delapan puluh, kuorum terpenuhi. Paling sedikit berapa anggota yang harus mendukung? Waktumu lima belas detik!",
+ qtext="Anggota DPR dimisalkan 570 orang. Sidang paripurna dihadiri 480 anggota dan kuorum terpenuhi. Permintaan kepada MK sah bila didukung paling sedikit ... anggota.",
+ opts=[('A',"241 anggota"),('B',"285 anggota"),('C',"320 anggota"),('D',"380 anggota"),('E',"480 anggota")], ans='C',
+ bahas_title="PASAL 7B AYAT 3", ans_text="JAWABAN: C",
+ intro="Pembahasan.",
+ items=[('1',"Kuorum: hadir min 2/3 x 570 = 380",'n',None,"Pertama, sidang sah bila dihadiri dua pertiga anggota. Dua pertiga dari lima ratus tujuh puluh sama dengan tiga ratus delapan puluh. Yang hadir empat ratus delapan puluh, jadi sah."),
+        ('2',"Dukungan: min 2/3 dari yang HADIR",'k',None,"Kedua, dukungan minimal dua pertiga dari yang hadir, bukan dari seluruh anggota."),
+        ('3',"2/3 x 480 = 320",'k',None,"Ketiga, dua pertiga dari empat ratus delapan puluh sama dengan tiga ratus dua puluh. Itu opsi C."),
+        ('D',"Jebakan: 380 = syarat kehadiran",'x',None,"Opsi D jebakan, itu syarat kehadiran."),
+        ('B',"Jebakan: 285 = separuh seluruh anggota",'x',None,"Opsi B jebakan, separuh dari seluruh anggota."),
+        ('A·E',"241 dan 480 tidak ada dasarnya",'x',None,"Opsi A dan E tidak ada dasarnya.")],
+ n_ans="Jadi jawaban yang tepat adalah C.",
+ trik=[("Hadir = 2/3 seluruh · Dukung = 2/3 yang HADIR",[]),("570 -> 380 (sah) · 480 -> 320",[])],
+ n_trik=["Trik cepat!","Satu, pisahkan dua syarat. Kehadiran dua pertiga dari seluruh anggota, dukungan dua pertiga dari yang hadir.","Dua, cek dulu kuorum, lalu hitung dua pertiga dari yang hadir. Empat ratus delapan puluh jadi tiga ratus dua puluh.","Jawabannya C, selesai dalam sepuluh detik!"],
+ yt="Soal TWK UUD 1945 HOTS CPNS 2026 | Pasal 7B: Berapa Dukungan DPR ke MK?",
+ cap="Soal CPNS 2026 TWK UUD 1945: DPR 570 anggota, sidang paripurna dihadiri 480, berapa dukungan paling sedikit untuk meminta MK memeriksa dugaan pelanggaran Presiden? Awas jebakan 2/3 dari seluruh anggota! Latihan soal TWK UUD 1945 Pasal 7B HOTS lengkap dengan pembahasan dan trik cepat. Tulis jawabanmu di komentar! 👇",
+ tags="#soaltwk #uud1945 #pasal7b #dpr #twkcpns #cpns2026 #skdcpns #latihansoalcpns #soalhots #trikcepattwk #fungsionalid",
+ ytags=["soal TWK","UUD 1945","Pasal 7B","DPR","TWK CPNS 2026","SKD CPNS 2026","latihan soal CPNS","soal HOTS TWK"])
